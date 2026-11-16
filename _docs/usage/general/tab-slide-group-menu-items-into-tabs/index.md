@@ -100,11 +100,11 @@ Each Tab marker can be styled independently:
 
 Tab Slide works with **all Navi+ menu types**:
 
-* ✅ Tab Bar
-* ✅ Slide Menu
+* ✅ Bottom Tab Bar
+* ✅ Hamburger Menu
 * ✅ Mega Menu
-* ✅ FAB Menu
-* ✅ Grid menu
+* ✅ Floating Button
+* ✅ Category Grid
 
 It also works at **any menu level** — not just the main menu, but inside submenus too (level 2, level 3).
 

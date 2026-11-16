@@ -1,5 +1,5 @@
 ---
-description: Learn why Navi+ is the no-code menu builder for Shopify, WordPress and Wix. Build beautiful Mega Menu, Tab Bar, FAB, Slide Menu and Grid Menu — no developer required.
+description: Learn why Navi+ is the no-code menu builder for Shopify, WordPress and Wix. Build beautiful Mega Menu, Bottom Tab Bar, Floating Button, Hamburger Menu and Category Grid — no developer required.
 layout: default
 permalink: /docs/getting-started/why-navi/
 title: Why Navi+? — No-code menu builder
@@ -44,7 +44,7 @@ A professional menu isn't just about "looking nicer." It has to meet a demanding
 
 ### 1. Capable — and able to tell a story
 
-A professional menu needs enough presentation formats to match each context: **Mega Menu** for desktop when you have many categories, **Tab Bar** for mobile so shoppers navigate like they're using a native app, **Slide Menu** for a clean hamburger panel, **FAB** for urgent actions (chat, call, book), **Grid Menu** for visual landing pages.
+A professional menu needs enough presentation formats to match each context: **Mega Menu** for desktop when you have many categories, **Bottom Tab Bar** for mobile so shoppers navigate like they're using a native app, **Hamburger Menu** for a clean hamburger panel, **Floating Button** for urgent actions (chat, call, book), **Category Grid** for visual landing pages.
 
 More importantly, the menu must **guide the purchase journey** — not just list categories, but suggest target audiences, use cases, occasions, and best-sellers. The menu should be a silent salesperson, not a table of contents.
 
@@ -124,10 +124,10 @@ Navi+ assets are delivered via **Cloudflare CDN** at ~52ms average load time —
 You don't have to choose between "this menu or that one" — Navi+ gives you all five, and you combine them as needed:
 
 - **Mega Menu** — multi-column dropdowns with images, banners, and badges, designed for desktop when you have many categories to present visually.
-- **Tab Bar** — a sticky bottom navigation bar for mobile, giving visitors the feel of a native app instead of a website.
-- **Slide Menu** — a hamburger panel that slides in from the side, clean and familiar, supporting unlimited nesting levels.
-- **FAB (Floating Action Button)** — a floating button for urgent actions like chat, phone call, "back to top," or booking.
-- **Grid Menu** — a visual image grid for homepages, landing pages, or as a visual alternative to traditional menus.
+- **Bottom Tab Bar** — a sticky bottom navigation bar for mobile, giving visitors the feel of a native app instead of a website.
+- **Hamburger Menu** — a hamburger panel that slides in from the side, clean and familiar, supporting unlimited nesting levels.
+- **Floating Button** — a floating button for urgent actions like chat, phone call, "back to top," or booking.
+- **Category Grid** — a visual image grid for homepages, landing pages, or as a visual alternative to traditional menus.
 
 Everything is designed through a **drag-and-drop interface** — no code, no developer required.
 

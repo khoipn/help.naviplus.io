@@ -19,6 +19,8 @@ Visibility Rules are a set of conditions that determine whether a **menu** or a 
 
 From here on, all conditions, syntax, and how they combine are **shared** for both levels — only the location differs.
 
+> **Two menus, one selector (e.g. a retail menu and a B2B menu targeting the same header element):** give the B2B menu **Only show in market** = `practices`, and give the retail menu **Hide in market** = `practices`. The two menus then exclude each other, so exactly one renders in every market. Setting a rule on only one side is not enough — the menu without a rule still renders everywhere.
+
 > Market / Customer tag / B2B apply only to **Shopify**, and are currently freeform text fields (no preset dropdown) — each field has a link **"View your Markets"** / **"Manage customer tags"** / **"Manage B2B companies"** that takes you directly to the corresponding Shopify Admin page to verify the exact value before typing.
 
 ---
@@ -28,10 +30,10 @@ From here on, all conditions, syntax, and how they combine are **shared** for bo
 | Condition | Plan | Show when | Input value |
 |---|---|---|---|
 | **Device** | Business and up | Matches the selected device | `All devices` / `Mobile only` / `Desktop only` |
-| **Page / URL** | Business and up | Correct page type, or URL contains/lacks a keyword | Tick page types (Home/Products/Collections/Pages/Blogs/Others) + 2 keyword fields |
+| **Page / URL** | All plans | Correct page type, or URL contains/lacks a keyword | Tick page types (Home/Products/Collections/Pages/Blogs/Others) + 2 keyword fields |
 | **Cart contents** | Business and up | Cart has N or more products (or fewer than N, with "hide when below" flipped) | Integer, e.g. `1` |
 | **Schedule** | Business and up | Within the set date + time range | Start → end date-time, entered in **UTC** (convert from local time before typing), compared against the visitor's device clock |
-| **Market / Country** | Elite | Visitor browsing under the selected market | Market handle, multiple values comma-separated: `us, ca` |
+| **Market / Country** | Elite | Visitor browsing under the selected market (**Only show in market**), or NOT under the listed market (**Hide in market**) | Market handle, multiple values comma-separated: `us, ca` |
 | **Customer tag** | Elite | Logged-in visitor has the tag | Single tag, e.g. `vip` |
 | **B2B customer** | Elite | Logged-in visitor using a B2B account | On/off toggle |
 
@@ -118,16 +120,16 @@ You want a menu item "VIP Perks" visible only to VIP-tagged customers, while reg
 
 **How to do it:** Tag the VIP customer group via Shopify Flow/Customer Segment (Segment → Flow "Customer enters segment" → apply tag). On the item, click **Setup the Visibility rules** → enable **Customer tag** = `vip`.
 
-### 4. Premium Tab Bar for VIP customers (menu level)
+### 4. Premium Bottom Tab Bar for VIP customers (menu level)
 
 Your shop wants VIP customers to have a different navigation experience — dark background, glowing effects, premium feel — instead of sharing the standard interface with everyone else.
 
-**How to do it:** Build a separate Tab Bar with a premium dark template, publish it to the same Tab Bar position your shop uses by default. Go to **Setting → Visibility Rules**, enable **Customer tag** = `vip` (tag via Shopify Flow/Customer Segment as in example 3). Result: VIP-tagged customers see the premium Tab Bar; regular customers still see your standard Tab Bar. *(Mobile Menu uses the same approach.)*
+**How to do it:** Build a separate Bottom Tab Bar with a premium dark template, publish it to the same Bottom Tab Bar position your shop uses by default. Go to **Setting → Visibility Rules**, enable **Customer tag** = `vip` (tag via Shopify Flow/Customer Segment as in example 3). Result: VIP-tagged customers see the premium Bottom Tab Bar; regular customers still see your standard Bottom Tab Bar. *(Mobile Menu uses the same approach.)*
 
-### 5. FAB prompts upsell right when customer adds first item (menu level)
+### 5. Floating Button prompts upsell right when customer adds first item (menu level)
 
-Customer just added their first product to cart — the deciding moment — and you want a floating button (FAB) with promo info to pop up ("buy more to unlock free shipping", free gift...) to push them toward checkout faster, instead of the FAB always showing and cluttering the view from the start.
+Customer just added their first product to cart — the deciding moment — and you want a floating button (FAB) with promo info to pop up ("buy more to unlock free shipping", free gift...) to push them toward checkout faster, instead of the Floating Button always showing and cluttering the view from the start.
 
-**How to do it:** Build a FAB (Floating Button) with promo content. Go to **Setting → Visibility Rules**, enable **Cart contents** = `1` (show only when cart has 1+ products). Result: the FAB stays hidden until a customer adds the first product to their cart. *Note: the condition only checks the NUMBER of products in cart, not order value — "$100+ unlocks free shipping" is marketing copy you write inside the FAB itself, not a Visibility Rule that calculates by price.*
+**How to do it:** Build a Floating Button with promo content. Go to **Setting → Visibility Rules**, enable **Cart contents** = `1` (show only when cart has 1+ products). Result: the Floating Button stays hidden until a customer adds the first product to their cart. *Note: the condition only checks the NUMBER of products in cart, not order value — "$100+ unlocks free shipping" is marketing copy you write inside the Floating Button itself, not a Visibility Rule that calculates by price.*
 
 ---

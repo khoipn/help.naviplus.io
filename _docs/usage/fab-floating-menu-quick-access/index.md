@@ -2,9 +2,9 @@
 description: '- How to use?'
 layout: default
 permalink: /docs/usage/fab-floating-menu-quick-access/
-title: FAB - Floating Menu / Quick Access
+title: Floating Button
 ---
-# FAB - Floating Menu / Quick Access
+# Floating Button
 
 - [How to use?](https://help.shopifas.com/manual/website/help.naviplus.io/usage/fab-floating-menu-quick-access/how-to-use.md "How to use?")
 - [Publishing on Shopify](https://help.shopifas.com/manual/website/help.naviplus.io/usage/fab-floating-menu-quick-access/publishing-on-shopify.md "Publishing on Shopify")

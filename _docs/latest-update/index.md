@@ -19,7 +19,7 @@ title: Changelog / Release Notes
 ### March 2026
 
 - **Section headers** can now both link to a page and expand children at the same time — tap to expand, click the arrow to navigate.
-- **Grid Menu** layout edge cases on small screens fixed for consistent rendering across all phone sizes.
+- **Category Grid** layout edge cases on small screens fixed for consistent rendering across all phone sizes.
 - **Custom separator colors** — separator lines and touch-highlight colors inside menus can now be set to any color.
 
 ---

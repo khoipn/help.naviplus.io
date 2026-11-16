@@ -38,13 +38,13 @@ Navi+ also support you define the class and attribute assignments (even in the f
 
 ### 4. Communication Between Navi+ Menus
 
-From a Navi+ menu item, you can call to open another Navi+ Slide menu using the syntax: `open:NaviMenu.`\
+From a Navi+ menu item, you can call to open another Navi+ Hamburger Menu using the syntax: `open:NaviMenu.`\
 With this syntax, you can infinitely expand menu levels by having slide menus call other slide menus.
 
-### 5. Open a Slide Menu from anywhere on your website
+### 5. Open a Hamburger Menu from anywhere on your website
 
 With slide menus, in addition to opening them via menu items from other Navi+ menus, you can also trigger a Navi+ slide menu by calling the JavaScript function: `naviman.openNaviMenu()`.\
-For example: Create a floating button using HTML and CSS, then assign its click action to open a Navi+ Slide menu – you'll instantly have a professional-looking menu.
+For example: Create a floating button using HTML and CSS, then assign its click action to open a Navi+ Hamburger Menu – you'll instantly have a professional-looking menu.
 
 ### 6. Simulate user actions (click, focus, scroll, etc.)
 

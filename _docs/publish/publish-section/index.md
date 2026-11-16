@@ -1,12 +1,12 @@
 ---
-description: Publish Section menus (Mega Menu, Grid) in Navi+ — Insert/Replace with CSS Selector or App Block on Shopify.
+description: Publish Section menus (Desktop Mega Menu, Top Tab Bar, Category Grid) in Navi+ — Insert/Replace with CSS Selector or App Block on Shopify.
 layout: default
 permalink: /docs/publish/publish-section/
-title: Publish section — Mega menu & grid
+title: Publish section — Mega Menu, Top Tab Bar & Category Grid
 ---
-# Publish Section — Mega Menu & Grid
+# Publish Section — Mega Menu, Top Tab Bar & Category Grid
 
-Applies to: **Mobile Mega Menu**, **Mobile Grid**, **Desktop Mega Menu**
+Applies to: **Top Tab Bar**, **Category Grid**, **Desktop Mega Menu**
 
 Section menus are **not floating** — they are inserted at a specific position in the page layout. There are two deploy methods, which can be used together:
 
@@ -55,9 +55,9 @@ Enter **one** CSS Selector. The menu will be placed relative to the matched elem
 
 | Menu type | Purpose | Suggested CSS Selector |
 |---|---|---|
-| Desktop Mega | Replace desktop navigation | `nav.header__inline-menu ul.list-menu` |
-| Desktop Mega | Insert below header | `header` |
-| Mobile Mega | Insert below mobile header | `header` |
+| Desktop Mega Menu | Replace desktop navigation | `nav.header__inline-menu ul.list-menu` |
+| Desktop Mega Menu | Insert below header | `header` |
+| Top Tab Bar | Insert below mobile header | `header` |
 
 ### Step 4: Choose placement (Insert/Replace)
 
@@ -84,7 +84,7 @@ Enter **one** CSS Selector. The menu will be placed relative to the matched elem
 
 Toggle to pin the Section menu at the top of the page while scrolling.
 
-**When to use:** If the theme doesn't have a built-in sticky header, enable this so the Desktop Mega menu stays visible as users scroll down.
+**When to use:** If the theme doesn't have a built-in sticky header, enable this so the Desktop Mega Menu stays visible as users scroll down.
 
 ---
 
@@ -102,10 +102,10 @@ Typically only one method is needed.
 
 | Menu | Device | Notes |
 |---|---|---|
-| Mobile Mega Menu | Desktop toggle disabled | Mobile only |
+| Top Tab Bar | Desktop toggle disabled | Mobile only |
 | Mobile Header | Desktop toggle disabled | Mobile only |
 | Desktop Mega Menu | Mobile toggle disabled | Desktop only |
-| Mobile Grid | Both | No restrictions |
+| Category Grid | Both | No restrictions |
 
 ---
 

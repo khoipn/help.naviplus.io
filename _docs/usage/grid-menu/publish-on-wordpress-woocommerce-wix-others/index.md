@@ -16,7 +16,7 @@ This page covers the **manual script embed** method, which is the right path for
 
 ### 1. Embed Navi+ on Your Website
 
-This implementation method is suitable for all menu types that Navi+ currently supports, including: Tabbar, Mega menu, Slide menu, FAB, and Grid menu. This code only needs to be used once for all menus.
+This implementation method is suitable for all menu types that Navi+ currently supports, including: Bottom Tab Bar, Mega Menu, Hamburger Menu, Floating Button and Category Grid. This code only needs to be used once for all menus.
 
 ```html
 <!-- Insert this code to the <head> of website. (c) naviplus.io -->
@@ -80,8 +80,8 @@ Step 3: Enter your CSS Selector and choose one of the three publishing options b
 
 <details><summary>Option 1: Insert Before</summary>
 <p>Inserts the Navi+ menu immediately <strong>before</strong> the selected element.</p>
-<p><strong>Example:</strong> CSS Selector <code>main</code> → the Grid Menu appears above the page's main content area, displayed as a full section.</p>
-<p>This is the most common setup for a Grid Menu on non-Shopify platforms.</p>
+<p><strong>Example:</strong> CSS Selector <code>main</code> → the Category Grid appears above the page's main content area, displayed as a full section.</p>
+<p>This is the most common setup for a Category Grid on non-Shopify platforms.</p>
 <p>Common CSS selectors for this option:</p>
 <ul>
 <li><code>main</code> — works on most platforms (Webflow, Magento, custom sites)</li>
@@ -93,7 +93,7 @@ Step 3: Enter your CSS Selector and choose one of the three publishing options b
 
 <details><summary>Option 2: Insert After</summary>
 <p>Inserts the Navi+ menu immediately <strong>after</strong> the selected element.</p>
-<p><strong>Example:</strong> CSS Selector <code>header</code> → the Grid Menu appears just below the header.</p>
+<p><strong>Example:</strong> CSS Selector <code>header</code> → the Category Grid appears just below the header.</p>
 <p>Common CSS selectors for this option:</p>
 <ul>
 <li><code>header</code> — works on most platforms</li>
@@ -105,7 +105,7 @@ Step 3: Enter your CSS Selector and choose one of the three publishing options b
 
 <details><summary>Option 3: Replace</summary>
 <p>Replaces the selected element entirely with the Navi+ menu. The original element is hidden and Navi+ takes its place.</p>
-<p>Most platforms do not have a built-in Grid Menu, so Replace mode is rarely applicable for this menu type. Insert Before <code>main</code> is the recommended approach.</p>
+<p>Most platforms do not have a built-in Category Grid, so Replace mode is rarely applicable for this menu type. Insert Before <code>main</code> is the recommended approach.</p>
 <p>If your platform does have a grid-style navigation element you want to replace, use <a href="/docs/usage/debug-mode-find-css-selectors/">Debug Mode</a> or <a href="/docs/usage/general/find-css-selector/">Browser DevTools</a> to find its CSS Selector.</p>
 </details>
 
@@ -124,7 +124,7 @@ You can control whether the CSS Selector applies on mobile, desktop, or both by 
 - `main(M)` — inserts only on mobile
 - `main` — inserts on both platforms
 
-This is useful when you want the Grid Menu to appear only on certain devices, or when you need different placement on mobile vs. desktop.
+This is useful when you want the Category Grid to appear only on certain devices, or when you need different placement on mobile vs. desktop.
 
 ***
 

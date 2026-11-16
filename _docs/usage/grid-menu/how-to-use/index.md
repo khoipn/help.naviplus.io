@@ -1,14 +1,14 @@
 ---
-description: '**Grid Menu** is a popular menu type used on many apps and e-commerce websites. It typically displays catalogs or key features and is often shown on the home...'
+description: '**Category Grid** (grid menu) is a popular menu type used on many apps and e-commerce websites. It typically displays catalogs or key features and is often shown on the home...'
 layout: default
 permalink: /docs/usage/grid-menu/how-to-use/
 title: How to use?
 ---
 # How to use?
 
-**Grid Menu** is a popular menu type used on many apps and e-commerce websites. It typically displays catalogs or key features and is often shown on the homepage.
+**Category Grid** (grid menu) is a popular menu type used on many apps and e-commerce websites. It typically displays catalogs or key features and is often shown on the homepage.
 
-Mobile Grid menu take up screen space since they float on the screen. As a section menu, they scroll along with the page.
+Category Grids take up screen space since they float on the screen. As a section menu, they scroll along with the page.
 
 **Key Benefits:**
 
@@ -57,7 +57,7 @@ Products
 ... 
 ```
 
-This is a 1 level menu tree. Grid Menus do not support multiple menu levels to maintain simplicity..
+This is a 1 level menu tree. Category Grids do not support multiple menu levels to maintain simplicity..
 
 You’ll spend most of your time building this menu tree for your website, helping customers find the content they’re looking for.
 

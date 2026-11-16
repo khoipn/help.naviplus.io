@@ -61,10 +61,10 @@ Step 2: Turn on toggle "Publish menu by Insert/Replace method".
 
 Step 3: Enter your CSS Selector and choose one of the three publishing options below.
 
-<details><summary>Option 1: Insert Before (most common for Grid Menu)</summary>
+<details><summary>Option 1: Insert Before (most common for Category Grid)</summary>
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2FFdsoRiQZP0I26RofqljL%2FHelp.MenuTree.1.4.2.png?alt=media&#x26;token=51fec431-31e7-4bce-8c22-50a84664ee65" alt=""><figcaption></figcaption></figure>
 <p>Inserts the Navi+ menu immediately <strong>before</strong> the selected element.</p>
-<p><strong>Example:</strong> CSS Selector <code>main</code> → the Grid Menu appears above the page's main content area.</p>
+<p><strong>Example:</strong> CSS Selector <code>main</code> → the Category Grid appears above the page's main content area.</p>
 <p>Common CSS selectors for Shopify themes (Dawn, Sense, Savor, Horizon):</p>
 <ul>
 <li><code>main</code> — most Shopify themes</li>
@@ -75,7 +75,7 @@ Step 3: Enter your CSS Selector and choose one of the three publishing options b
 
 <details><summary>Option 2: Insert After</summary>
 <p>Inserts the Navi+ menu immediately <strong>after</strong> the selected element.</p>
-<p><strong>Example:</strong> CSS Selector <code>header</code> → the Grid Menu appears just below the header.</p>
+<p><strong>Example:</strong> CSS Selector <code>header</code> → the Category Grid appears just below the header.</p>
 <p>Common CSS selectors for Shopify themes (Dawn, Sense, Savor, Horizon):</p>
 <ul>
 <li><code>header</code> — most Shopify themes</li>
@@ -85,7 +85,7 @@ Step 3: Enter your CSS Selector and choose one of the three publishing options b
 </details>
 
 <details><summary>Option 3: Replace</summary>
-<p>On most Shopify stores, there's no built-in Grid Menu element to replace. Insert Before <code>main</code> is the recommended approach.</p>
+<p>On most Shopify stores, there's no built-in Category Grid element to replace. Insert Before <code>main</code> is the recommended approach.</p>
 <p>If your theme does have a grid-style element you want to replace, use <a href="/docs/usage/debug-mode-find-css-selectors/">Debug Mode</a> or <a href="/docs/usage/general/find-css-selector/">Browser DevTools</a> to find its selector.</p>
 </details>
 
@@ -113,7 +113,7 @@ Copy Embed ID of this menu, then insert to block named "Menu in Section" on Them
 
 <details><summary>Guide to add this menu as a section/block in the Shopify theme</summary>
 <p>Below is a detailed guide on inserting a Navi+ menu as a section/block in your Shopify theme. This method allows you to add the menu in a standard, Shopify-supported way, though it is not as flexible as the other methods provided by Navi+.</p>
-<p>This method applies to <strong>Mega Menus</strong> and <strong>Grid Menus</strong>. It <strong>DOES NOT</strong> apply to <strong>Tabbar</strong>, <strong>FAB</strong>, or <strong>Slide Menus</strong>.</p>
+<p>This method applies to <strong>Mega Menus</strong> and <strong>Category Grids</strong>. It <strong>DOES NOT</strong> apply to <strong>Bottom Tab Bar</strong>, <strong>Floating Button</strong>, or <strong>Hamburger Menus</strong>.</p>
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2FcdnKqInMqe14B9NBOTqr%2FHelp.MenuTree.1.1.7.png?alt=media&#x26;token=dcac5183-9433-4a11-bf2e-6508101ab089" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2FF5RAjnmtKv4kXRhIMxaV%2FHelp.MenuTree.1.1.8.png?alt=media&#x26;token=8eb3748c-16c6-4508-aebe-781d00c2a8d0" alt=""><figcaption></figcaption></figure>

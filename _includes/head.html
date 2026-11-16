@@ -237,12 +237,23 @@
 </script>
 
 <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-1PWVMJYX4Z"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-HZDB0E0C45"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag() { dataLayer.push(arguments); }
   gtag("js", new Date());
-  gtag("config", "G-1PWVMJYX4Z");
+  gtag("config", "G-HZDB0E0C45", { "navi_surface": "help" });
+  document.addEventListener("click", function(event) {
+    var link = event.target.closest('a[href*="apps.shopify.com"]');
+    if (!link) return;
+    gtag("event", "shopify_app_store_click", {
+      link_url: link.href,
+      link_text: (link.textContent || "").trim().slice(0, 100),
+      page_path: window.location.pathname,
+      cta_location: link.dataset.ctaLocation || "help",
+      navi_surface: "help"
+    });
+  });
 </script>
 
 <!-- Công cụ hỗ trợ dùng chat NS (Inbox+) — nhúng ở footer (ns-chat.html).

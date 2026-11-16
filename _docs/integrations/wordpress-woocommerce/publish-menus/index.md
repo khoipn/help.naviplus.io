@@ -10,18 +10,18 @@ Navi+ has two publish modes — **sticky** and **section** — and the WordPress
 
 | Menu type | Mode | Where it appears |
 | --- | --- | --- |
-| Tab Bar | Sticky | Anchored to the viewport, site-wide |
-| FAB | Sticky | Floating button, site-wide |
-| Slide Menu | Sticky / contextual | Triggered by tapping any element |
-| Mega Menu (Desktop) | Section | At the position where you embed it |
-| Mega Menu (Mobile) | Section | At the position where you embed it |
-| Grid Menu | Section | At the position where you embed it |
+| Bottom Tab Bar | Sticky | Anchored to the viewport, site-wide |
+| Floating Button | Sticky | Floating button, site-wide |
+| Hamburger Menu | Sticky / contextual | Triggered by tapping any element |
+| Desktop Mega Menu | Section | At the position where you embed it |
+| Top Tab Bar | Section | At the position where you embed it |
+| Category Grid | Section | At the position where you embed it |
 
 See [Publish overview]({{ site.baseurl }}/docs/publish/publish-overview/) for the full sticky-vs-section comparison.
 
 ---
 
-## Sticky menus — Tab Bar, FAB, Slide
+## Sticky menus — Bottom Tab Bar, Floating Button, Hamburger Menu
 
 With the plugin installed and your first menu saved, sticky menus marked **Published** in the editor render automatically on every page of your site.
 

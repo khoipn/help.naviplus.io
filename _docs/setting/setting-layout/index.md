@@ -20,7 +20,7 @@ Controls the outer and inner spacing of the **entire menu container** — differ
 | **Padding Top / Right / Bottom / Left (px)** | Space inside the menu container, before items are displayed |
 
 **When to use:**
-- Push a Tabbar above the browser navigation bar on iOS: `Margin Bottom = 34`
+- Push a Bottom Tab Bar above the browser navigation bar on iOS: `Margin Bottom = 34`
 - Add space between a Mega Menu and the header: `Margin Top = 8`
 
 ---
@@ -43,7 +43,7 @@ Common reference values: theme headers are usually `1000–9999`; chat widgets a
 
 ## Submenu Width
 
-Applies to dropdown submenus (Tabbar, single-column Mega Menu).
+Applies to dropdown submenus (Bottom Tab Bar, single-column Mega Menu).
 
 | Field | Description | Default |
 |---|---|---|

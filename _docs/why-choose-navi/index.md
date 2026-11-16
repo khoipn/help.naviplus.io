@@ -42,11 +42,11 @@ Navi+ includes five navigation formats you can use independently or together:
 
 | Type           | Best for                                                        |
 | -------------- | --------------------------------------------------------------- |
-| **Tab Bar**    | Fixed bottom nav for mobile — always visible, always accessible |
+| **Bottom Tab Bar**    | Fixed bottom nav for mobile — always visible, always accessible |
 | **Mega Menu**  | Rich desktop menus with columns, images, and featured links     |
-| **Slide Menu** | Multi-level panels for deep catalogs and complex hierarchies    |
-| **Grid Menu**  | Visual browsing for category-heavy or image-first stores        |
-| **FAB**        | Floating quick access — chat, WhatsApp, support, custom actions |
+| **Hamburger Menu** | Multi-level panels for deep catalogs and complex hierarchies    |
+| **Category Grid**  | Visual browsing for category-heavy or image-first stores        |
+| **Floating Button**        | Floating quick access — chat, WhatsApp, support, custom actions |
 
 Not "pick one and live with it." Use them together — matched to the right context, the right device, the right customer.
 

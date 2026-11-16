@@ -23,7 +23,7 @@ Icons are vector symbols from the integrated **Remixicon** library. They are cri
 
 ### When to use icons
 
-- Items in a **Tab Bar** — icons are the standard way to label tabs.
+- Items in a **Bottom Tab Bar** — icons are the standard way to label tabs.
 - When you want a clean, consistent look.
 - When you don't have custom images ready.
 
@@ -50,7 +50,7 @@ Use your own photo, logo, or graphic instead of a library icon.
 
 ### Image tips
 
-- Use **square (1:1)** images for Tab Bar icons.
+- Use **square (1:1)** images for Bottom Tab Bar icons.
 - Use **landscape** images for Big Image items.
 - **PNG with transparent background** works best for logos and symbols.
 - Keep file size small — heavy images slow down the menu on mobile.

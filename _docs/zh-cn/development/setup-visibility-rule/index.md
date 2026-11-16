@@ -29,7 +29,7 @@ title: 设置可见性规则
 | 条件 | 套餐 | 显示时机 | 输入值 |
 |---|---|---|---|
 | **Device** | Business 及以上 | 与选定的设备匹配 | `All devices` / `Mobile only` / `Desktop only` |
-| **Page / URL** | Business 及以上 | 正确的页面类型，或 URL 包含/不包含关键词 | 勾选页面类型（Home/Products/Collections/Pages/Blogs/Others）+ 2 个关键词字段 |
+| **Page / URL** | 所有套餐 | 正确的页面类型，或 URL 包含/不包含关键词 | 勾选页面类型（Home/Products/Collections/Pages/Blogs/Others）+ 2 个关键词字段 |
 | **Cart contents** | Business 及以上 | 购物车有 N 个或更多产品（或启用"低于时隐藏"反转后，少于 N 个） | 整数，例如 `1` |
 | **Schedule** | Business 及以上 | 在设定的日期+时间范围内 | 开始 → 结束的日期时间，按 **UTC** 输入（输入前从本地时间换算），与访问者设备时钟比较 |
 | **Market / Country** | Elite | 访问者在选定的市场下浏览 | 市场句柄，多个值用逗号分隔：`us, ca` |

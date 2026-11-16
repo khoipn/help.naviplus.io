@@ -26,8 +26,8 @@ Please pay attention to the keyboard shortcuts below to work more efficiently.
 
 You can then paste it into the **Publish Menu** settings for:
 
-* Mega Menu / Grid Menu: to insert the menu before, after, or replace the target CSS selector
-* Slide Menu: to trigger the slide menu when the target CSS selector is clicked or tapped
+* Mega Menu / Category Grid: to insert the menu before, after, or replace the target CSS selector
+* Hamburger Menu: to trigger the slide menu when the target CSS selector is clicked or tapped
 
 **Shortcut 2.** Navigating between selector levels
 

@@ -6,7 +6,7 @@ title: Publish on Squarespace / Others
 ---
 # Publish on Squarespace / Others
 
-> **On WordPress?** Use the dedicated [Naviplus Menu Builder plugin]({{ site.baseurl }}/docs/usage/tabbar-bottom-navigation/publish-on-wordpress/) instead of the manual embed below — no theme edits, no shortcode for the Tab Bar.
+> **On WordPress?** Use the dedicated [Naviplus Menu Builder plugin]({{ site.baseurl }}/docs/usage/tabbar-bottom-navigation/publish-on-wordpress/) instead of the manual embed below — no theme edits, no shortcode for the Bottom Tab Bar.
 
 > **On Shopify?** Install the dedicated [Shopify app](https://apps.shopify.com/pronavi-navigation-design) — it's optimised for the platform with built-in publish options.
 
@@ -16,7 +16,7 @@ This page covers the **manual script embed** method, which is the right path for
 
 ### 1. Embed Navi+ on Your Website
 
-This implementation method is suitable for all menu types that Navi+ currently supports, including: Tabbar, Mega menu, Slide menu, FAB, and Grid menu. This code only needs to be used once for all menus.
+This implementation method is suitable for all menu types that Navi+ currently supports, including: Bottom Tab Bar, Mega Menu, Hamburger Menu, Floating Button and Category Grid. This code only needs to be used once for all menus.
 
 ```html
 <!-- Insert this code to the <head> of website. (c) naviplus.io -->

@@ -16,7 +16,7 @@ This page covers the **manual script embed** method, which is the right path for
 
 ### 1. Embed Navi+ on Your Website
 
-This implementation method is suitable for all menu types that Navi+ currently supports, including: Tabbar, Mega menu, Slide menu, FAB, and Grid menu. This code only needs to be used once for all menus.
+This implementation method is suitable for all menu types that Navi+ currently supports, including: Bottom Tab Bar, Mega Menu, Hamburger Menu, Floating Button and Category Grid. This code only needs to be used once for all menus.
 
 ```html
 <!-- Insert this code to the <head> of website. (c) naviplus.io -->

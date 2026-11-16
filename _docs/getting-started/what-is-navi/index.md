@@ -16,11 +16,11 @@ Choose the right menu for your use case:
 
 | Menu Type | Best For |
 | --- | --- |
-| **Tab Bar** | Mobile-first navigation, feels like a native app |
+| **Bottom Tab Bar** | Mobile-first navigation, feels like a native app |
 | **Mega Menu** | Rich dropdowns with images, columns & links — has separate Desktop and Mobile versions |
-| **Slide Menu** | Hamburger menus with multi-level support |
-| **Grid Menu** | Visual category browsing — great for e-commerce |
-| **FAB** | Quick-access floating button, always within reach |
+| **Hamburger Menu** | Hamburger menus with multi-level support |
+| **Category Grid** | Visual category browsing — great for e-commerce |
+| **Floating Button** | Quick-access floating button, always within reach |
 
 You can use multiple menu types together on the same site.
 

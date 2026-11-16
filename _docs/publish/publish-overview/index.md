@@ -10,9 +10,9 @@ Navi+ menus are divided into 3 deploy groups, determined automatically by the me
 
 | Group | Menu types | Method |
 |---|---|---|
-| **Sticky** | Tabbar, Mobile Header, FAB | App Embeds (Shopify) or `<head>` code (Global) → enable toggle |
+| **Sticky** | Bottom Tab Bar, Mobile Header, Floating Button | App Embeds (Shopify) or `<head>` code (Global) → enable toggle |
 | **Slide** | Context Slide | App Embeds / `<head>` → enable toggle → configure trigger |
-| **Section** | Mobile Mega Menu, Mobile Grid, Desktop Mega Menu | Insert/Replace (CSS Selector) and/or App Block (Shopify) |
+| **Section** | Top Tab Bar, Category Grid, Desktop Mega Menu | Insert/Replace (CSS Selector) and/or App Block (Shopify) |
 
 ---
 

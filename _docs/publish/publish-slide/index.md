@@ -2,13 +2,13 @@
 description: Publish Slide (Context) menus in Navi+ — enable toggle then configure a trigger to open the menu.
 layout: default
 permalink: /docs/publish/publish-slide/
-title: Publish slide — Context slide menu
+title: Publish slide — Hamburger Menu
 ---
-# Publish Slide — Context Slide Menu
+# Publish Slide — Hamburger Menu
 
-Applies to: **Context Slide menu**
+Applies to: **Hamburger Menu**
 
-Slide menus are **different from Sticky**: after publishing, the menu does **not appear automatically** on the page. It only opens when triggered by an action. This is the key distinction from Sticky menus.
+Hamburger Menus are **different from Sticky**: after publishing, the menu does **not appear automatically** on the page. It only opens when triggered by an action. This is the key distinction from Sticky menus.
 
 ---
 
@@ -44,7 +44,7 @@ After Step 2, the menu is loaded on the website but **in a hidden state**. Step 
 
 Enable the **"Publish this menu"** toggle in the Publish modal.
 
-> After this step, the menu **will not appear** on the website yet. This is expected — Slide menus require a trigger to open.
+> After this step, the menu **will not appear** on the website yet. This is expected — Hamburger Menus require a trigger to open.
 
 ---
 
@@ -65,15 +65,15 @@ open:NaviMenu(ABC123)
 Requires **Business plan or above** (needs 2+ menus).
 
 **Mobile — common use cases:**
-- A Tabbar with a first item like "☰ Menu" that opens the Slide menu — **the most common setup**
-- A FAB & Support menu with a single item that opens the Slide menu
-- A Mobile Mega menu with a "☰ Menu" item under the header
+- A Bottom Tab Bar with a first item like "☰ Menu" that opens the Hamburger Menu — **the most common setup**
+- A Floating Button menu with a single item that opens the Hamburger Menu
+- A Top Tab Bar with a "☰ Menu" item under the header
 
 **Desktop — common use cases:**
-- A Desktop Mega menu with a "☰ Menu" item — keeps a consistent experience with mobile
-- A Desktop Mega menu with a single "☰" item placed before the logo — mirrors the mobile hamburger on desktop (requires some CSS; [contact us](mailto:support@naviplus.io) if you need help)
-- A FAB & Support menu with a single item that opens the Slide menu
-- A Tabbar with a "☰ Menu" item
+- A Desktop Mega Menu with a "☰ Menu" item — keeps a consistent experience with mobile
+- A Desktop Mega Menu with a single "☰" item placed before the logo — mirrors the mobile hamburger on desktop (requires some CSS; [contact us](mailto:support@naviplus.io) if you need help)
+- A Floating Button menu with a single item that opens the Hamburger Menu
+- A Bottom Tab Bar with a "☰ Menu" item
 
 ---
 
@@ -106,7 +106,7 @@ Once set up, add a loading indicator to the replaced element to avoid layout fla
 
 ### Advanced (Desktop): Fixed Sidebar
 
-Instead of open/close, the Slide menu can display as an always-visible sidebar on desktop.
+Instead of open/close, the Hamburger Menu can display as an always-visible sidebar on desktop.
 
 **How to enable:** Go to **Advanced** → **Slide-in direction** → select the Fixed Sidebar option → enable "Display a fixed menu on desktop".
 
@@ -122,19 +122,19 @@ Call this function from anywhere in the page code:
 naviman.openNaviMenu('EMBED_ID')
 ```
 
-Suitable for integrating the Slide menu into custom UI without a fixed selector.
+Suitable for integrating the Hamburger Menu into custom UI without a fixed selector.
 
 ---
 
 ## Troubleshooting
 
 **Toggle enabled but menu doesn't appear?**
-→ Correct behavior. Slide menus need a trigger (Step 3). Check that at least one method is configured.
+→ Correct behavior. Hamburger Menus need a trigger (Step 3). Check that at least one method is configured.
 
 **CSS Selector not working?**
 1. Use **Navi+ Debug Mode** to find the exact selector for the element.
 2. Check that the element actually exists on the page (some themes hide/remove elements at certain breakpoints).
 3. Try adding `(M)` or `(D)` suffix to separate by device.
 
-**Want multiple Slide menus on the same page?**
+**Want multiple Hamburger Menus on the same page?**
 → Create separate menus, each with a different `embed_id`, using different triggers.

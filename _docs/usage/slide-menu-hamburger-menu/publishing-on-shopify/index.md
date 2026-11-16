@@ -41,7 +41,7 @@ Step 3: Select display method
 
 **Method 1: Open this menu from another Navi+ menu item using the syntax open:NaviMenu**
 
-This method allows you to open a slide menu when the user clicks or taps a menu item from another Navi+ menu (for example: on a tab bar, a FAB in the bottom corner of the screen, or a mega menu). Main purposes of this method:
+This method allows you to open a slide menu when the user clicks or taps a menu item from another Navi+ menu (for example: on a tab bar, a Floating Button in the bottom corner of the screen, or a mega menu). Main purposes of this method:
 
 <details><summary>Purpose 1: Improved visibility and user experience by showing the full site map in the slide menu while keeping it easy to access.</summary>
 <p>The slide menu is ideal for displaying your full site map thanks to its large space and flexible layout, making it perfect for showing the entire product catalog, links to key pages, blogs, support tools, etc. However, the slide menu is often less visible by default. To improve discoverability, you can use another Navi+ menu (such as a tab bar) to present your most important and recognizable links, and place a highlighted menu item that triggers the slide menu. This ensures better visibility and user engagement for the slide menu.</p>
@@ -53,12 +53,12 @@ This method allows you to open a slide menu when the user clicks or taps a menu 
 
 **Method 2: When a UI element (defined by a CSS selector such as #id\_of\_element or .class\_name) is clicked or tapped, this menu will be displayed.**
 
-This is arguably the best and most commonly used method with the Slide Menu.\
+This is arguably the best and most commonly used method with the Hamburger Menu.\
 In this guide, we’ll focus on replacing the website’s default hamburger menu on mobile.\
 You can also apply this method creatively by finding and using other CSS selectors to trigger the menu.
 
-<details><summary>How to replace your website’s default hambuger menu with the Navi+ Slide Menu (<strong>Popular guide)?</strong></summary>
-<p>On most Shopify websites, the default hamburger menu is generated from the desktop version via responsive design. As a result, it’s usually very simple, has shallow depth, and lacks support for icons, images, or advanced layouts. Replacing it with a Navi+ Slide Menu is a common and practical choice to take advantage of Navi+’s advanced features.</p>
+<details><summary>How to replace your website’s default hambuger menu with the Navi+ Hamburger Menu (<strong>Popular guide)?</strong></summary>
+<p>On most Shopify websites, the default hamburger menu is generated from the desktop version via responsive design. As a result, it’s usually very simple, has shallow depth, and lacks support for icons, images, or advanced layouts. Replacing it with a Navi+ Hamburger Menu is a common and practical choice to take advantage of Navi+’s advanced features.</p>
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2FIB9UqVXh9bL1z4AuHAQj%2FHelp.MenuTree.1.1.4.png?alt=media&#x26;token=1bef8174-8a59-4765-b2ea-e669c1d12fd6" alt=""><figcaption></figcaption></figure>
 
 <p>To do this, simply identify the CSS selector of your website’s hamburger menu icon and enter it into the textbox. We’ve already found the CSS selectors for some of the most popular themes for you, listed below.</p>
@@ -114,8 +114,8 @@ It’s not something you need to fix right away, but in the long run it’s impo
 <hr />
 <h4>What is my solution?</h4>
 <p>Currently, Navi+ has high priority when loading on Shopify websites. However, there is still a certain delay. We will address these issues one by one here:</p>
-<p><strong>Slide Menu: Add a loading effect and lock the trigger selector</strong></p>
-<p>Very simple: just enter the CSS selector you use for the Slide Menu into the embed section of the Navi+ app (see image below).</p>
+<p><strong>Hamburger Menu: Add a loading effect and lock the trigger selector</strong></p>
+<p>Very simple: just enter the CSS selector you use for the Hamburger Menu into the embed section of the Navi+ app (see image below).</p>
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2FYlq4CLWLSuRLKnmYmBHj%2F1.1.png?alt=media&#x26;token=c806da22-bcf7-4bfe-b88c-b5e17d95803b" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2FEIocXFLDBcobQR68F7QI%2F1.2.png?alt=media&#x26;token=f7fc10da-d538-4e33-aa46-55b40223f417" alt=""><figcaption></figcaption></figure>
@@ -129,7 +129,7 @@ It’s not something you need to fix right away, but in the long run it’s impo
 <li>Leave no suffix if you want it to apply on both platforms.</li>
 </ul>
 <p><strong>Update: Instant loading skeleton preview</strong></p>
-<p>As soon as the user taps the trigger while Navi+ is still loading, a lightweight skeleton drawer appears immediately — a placeholder panel with animated shimmer bars — instead of leaving the tap with no visible feedback. It fades out automatically and hands off to the real Slide Menu the moment Navi+ finishes loading. Tapping the close button or the dimmed background cancels the pending tap, so the menu won't suddenly pop open on its own afterward.</p>
+<p>As soon as the user taps the trigger while Navi+ is still loading, a lightweight skeleton drawer appears immediately — a placeholder panel with animated shimmer bars — instead of leaving the tap with no visible feedback. It fades out automatically and hands off to the real Hamburger Menu the moment Navi+ finishes loading. Tapping the close button or the dimmed background cancels the pending tap, so the menu won't suddenly pop open on its own afterward.</p>
 <p>You can customize the skeleton's appearance by adding extra options inside the same parentheses used for <strong>(M)</strong>/<strong>(D)</strong> above, separated by <code>|</code>:</p>
 <pre class="codehilite"><code>.your-hamburger-selector (Device:M,D | Color:#1a1a1a | Direction:left | Width:85%)
 </code></pre>

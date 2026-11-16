@@ -6,7 +6,7 @@ title: Plans & Pricing comparison
 ---
 # Plans & Pricing comparison
 
-All plans include every menu type — Tab Bar, Mega Menu, Slide Menu, Grid Menu, and FAB.
+All plans include every menu type — Bottom Tab Bar, Mega Menu, Hamburger Menu, Category Grid, and Floating Button.
 
 <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin:1.75rem 0">
 
@@ -72,7 +72,7 @@ All plans include every menu type — Tab Bar, Mega Menu, Slide Menu, Grid Menu,
 ## Starter — Free
 
 - Lifetime usage — $0/month, no credit card needed
-- 1 Navi+ menu (any type: Tab Bar, Mega Menu, Slide Menu, Grid, FAB)
+- 1 Navi+ menu (any type: Bottom Tab Bar, Mega Menu, Hamburger Menu, Grid, Floating Button)
 - Up to 50,000 Navi+ views
 - Data analytics available for 30 days
 - Infrastructure SLA 99.00%

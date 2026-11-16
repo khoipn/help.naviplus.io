@@ -23,9 +23,9 @@ title: Install Navi+
 
 Navi+ uses **three different deployment methods** depending on the menu type. Understanding this upfront saves time during setup.
 
-### 1. Floating menus — Tab Bar & FAB
+### 1. Floating menus — Bottom Tab Bar & Floating Button
 
-Tab Bar and FAB are **sticky menus** that float on top of your page at a fixed position. They never scroll away.
+Bottom Tab Bar and Floating Button are **sticky menus** that float on top of your page at a fixed position. They never scroll away.
 
 <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:0.75rem;margin:1.25rem 0">
   <div style="background:#fff;border:1px solid var(--color-border);border-radius:var(--radius-md);padding:0.875rem 1rem">
@@ -44,9 +44,9 @@ Tab Bar and FAB are **sticky menus** that float on top of your page at a fixed p
 
 **A common use case:** consolidate other floating elements — WhatsApp, Crisp, Messenger, live chat widgets — into Navi+ menu items. This frees up screen space and removes the clutter of multiple floating icons stacking on top of each other.
 
-### 2. Positioned menus — Mega Menu & Grid Menu
+### 2. Positioned menus — Mega Menu & Category Grid
 
-Mega Menu and Grid Menu need to be **placed at a specific location** on your page. There are several ways to do this:
+Mega Menu and Category Grid need to be **placed at a specific location** on your page. There are several ways to do this:
 
 <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:0.75rem;margin:1.25rem 0">
   <div style="background:#fff;border:1px solid var(--color-border);border-radius:var(--radius-md);padding:0.875rem 1rem">
@@ -65,9 +65,9 @@ Mega Menu and Grid Menu need to be **placed at a specific location** on your pag
 
 > **CSS Selector** is a way to identify any point on a webpage — it's how browsers target specific elements. Navi+ uses it to know exactly where to inject your menu. You don't need to write CSS yourself; Navi+ has a visual picker that finds the selector for you.
 
-### 3. Triggered menus — Slide Menu
+### 3. Triggered menus — Hamburger Menu
 
-Slide Menu **does not appear on its own**. It stays hidden until something triggers it:
+Hamburger Menu **does not appear on its own**. It stays hidden until something triggers it:
 
 <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:0.75rem;margin:1.25rem 0">
   <div style="background:#fff;border:1px solid var(--color-border);border-radius:var(--radius-md);padding:0.875rem 1rem">
@@ -80,11 +80,11 @@ Slide Menu **does not appear on its own**. It stays hidden until something trigg
   </div>
   <div style="background:#fff;border:1px solid var(--color-border);border-radius:var(--radius-md);padding:0.875rem 1rem">
     <div style="font-size:1.4rem;margin-bottom:0.4rem">🔗</div>
-    <strong>Another Navi+ menu</strong><br>A Tab Bar or FAB item that opens the Slide Menu when clicked
+    <strong>Another Navi+ menu</strong><br>A Bottom Tab Bar or Floating Button item that opens the Hamburger Menu when clicked
   </div>
 </div>
 
-This makes Slide Menu flexible — it can replace your existing navigation without visually adding anything new to the page.
+This makes Hamburger Menu flexible — it can replace your existing navigation without visually adding anything new to the page.
 
 ---
 

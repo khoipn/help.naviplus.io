@@ -15,8 +15,8 @@ The **Publish** section controls how your menu appears on your live website: tog
 | # | Topic | |
 |---|---|---|
 | 1 | Menu types and deploy methods overview | [Publish Overview](/docs/publish/publish-overview/) |
-| 2 | Sticky / FAB — App Embeds (Shopify) or `<head>` (Global) | [Publish Sticky](/docs/publish/publish-sticky/) |
-| 3 | Slide menu — trigger-based activation | [Publish Slide](/docs/publish/publish-slide/) |
+| 2 | Sticky / Floating Button — App Embeds (Shopify) or `<head>` (Global) | [Publish Sticky](/docs/publish/publish-sticky/) |
+| 3 | Hamburger Menu — trigger-based activation | [Publish Slide](/docs/publish/publish-slide/) |
 | 4 | Section / Mega / Grid — Insert/Replace and App Block | [Publish Section](/docs/publish/publish-section/) |
 | 5 | Filter by device and URL keyword | [Publish Filter](/docs/publish/publish-filter/) |
 | 6 | Optimize speed and UX after publishing | [Publish Optimize](/docs/publish/publish-optimize/) |

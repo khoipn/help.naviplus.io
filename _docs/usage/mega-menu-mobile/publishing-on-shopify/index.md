@@ -72,7 +72,7 @@ Step 3: Enter your CSS Selector and choose one of the three publishing options b
 <p>Not in this list? Chat with a Navi+ supporter, or use <a href="/docs/usage/debug-mode-find-css-selectors/">Debug Mode</a> or <a href="/docs/usage/general/find-css-selector/">Browser DevTools</a>.</p>
 </details>
 
-<details><summary>Option 2: Insert After (most common for mobile Mega Menu)</summary>
+<details><summary>Option 2: Insert After (most common for Top Tab Bar)</summary>
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2Fxnqh5jYfeS6e8oOaI0Hv%2FHelp.MenuTree.1.4.2.png?alt=media&#x26;token=0fa38175-0ca5-4b68-bcb3-b9e082aefecc" alt=""><figcaption></figcaption></figure>
 <p>Inserts the Navi+ menu immediately <strong>after</strong> the selected element.</p>
 <p><strong>Example:</strong> CSS Selector <code>header</code> → the menu appears just below the header.</p>
@@ -115,7 +115,7 @@ Copy Embed ID of this menu, then insert to block named "Menu in Section" on Them
 
 <details><summary>Guide to add this menu as a section/block in the Shopify theme</summary>
 <p>Below is a detailed guide on inserting a Navi+ menu as a section/block in your Shopify theme. This method allows you to add the menu in a standard, Shopify-supported way, though it is not as flexible as the other methods provided by Navi+.</p>
-<p>This method applies to <strong>Mega Menus</strong> and <strong>Grid Menus</strong>. It <strong>DOES NOT</strong> apply to <strong>Tabbar</strong>, <strong>FAB</strong>, or <strong>Slide Menus</strong>.</p>
+<p>This method applies to <strong>Mega Menus</strong> and <strong>Category Grids</strong>. It <strong>DOES NOT</strong> apply to <strong>Bottom Tab Bar</strong>, <strong>Floating Button</strong>, or <strong>Hamburger Menus</strong>.</p>
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2FcdnKqInMqe14B9NBOTqr%2FHelp.MenuTree.1.1.7.png?alt=media&#x26;token=dcac5183-9433-4a11-bf2e-6508101ab089" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2FF5RAjnmtKv4kXRhIMxaV%2FHelp.MenuTree.1.1.8.png?alt=media&#x26;token=8eb3748c-16c6-4508-aebe-781d00c2a8d0" alt=""><figcaption></figcaption></figure>

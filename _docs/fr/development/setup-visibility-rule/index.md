@@ -29,7 +29,7 @@ Les Visibility Rules sont un ensemble de conditions qui détermine si un **menu*
 | Condition | Plan | Afficher quand | Valeur d''entrée |
 |---|---|---|---|
 | **Device** | Business et supérieur | Correspond au dispositif sélectionné | `All devices` / `Mobile only` / `Desktop only` |
-| **Page / URL** | Business et supérieur | Type de page correct ou URL contient/ne contient pas de mot-clé | Cochez les types de page (Home/Products/Collections/Pages/Blogs/Others) + 2 champs de mot-clé |
+| **Page / URL** | Tous les forfaits | Type de page correct ou URL contient/ne contient pas de mot-clé | Cochez les types de page (Home/Products/Collections/Pages/Blogs/Others) + 2 champs de mot-clé |
 | **Cart contents** | Business et supérieur | Le panier contient N produits ou plus (ou moins de N, avec l''inversion "masquer en dessous" activée) | Nombre entier, par ex. `1` |
 | **Schedule** | Business et supérieur | Dans la plage de date + heure définie | Date/heure de début → fin, saisies en **UTC** (convertir depuis l''heure locale avant de saisir), comparées à l''horloge du dispositif du visiteur |
 | **Market / Country** | Elite | Le visiteur navigue sous le marché sélectionné | Handle du marché, plusieurs valeurs séparées par des virgules : `us, ca` |

@@ -44,7 +44,7 @@ The Google App uses a special way of rendering websites (Apple’s WebView). Thi
 
 When these conditions occur, Google App may miscalculate the actual viewport height and create a **fake bottom padding**.
 
-➡️ This is why the issue appears more frequently on Shopify websites using Navi+ or other bottom bar/FAB apps.
+➡️ This is why the issue appears more frequently on Shopify websites using Navi+ or other bottom bar/Floating Button apps.
 
 ***
 
@@ -53,13 +53,13 @@ When these conditions occur, Google App may miscalculate the actual viewport hei
 No.\
 This is an inherent bug of the **Google App on iPhone**, and it has existed for many years.
 
-Even if Navi+ is disabled, other Shopify apps that display bottom bars or FABs still experience the same issue inside the Google App.
+Even if Navi+ is disabled, other Shopify apps that display bottom bars or Floating Buttons still experience the same issue inside the Google App.
 
 ***
 
 ### 4. Evidence that this issue cannot be fully fixed
 
-* Many Shopify apps that include a bottom bar or FAB experience the exact same issue.
+* Many Shopify apps that include a bottom bar or Floating Button experience the exact same issue.
 * Even some built-in Shopify features show similar behavior inside the Google App.
 * This is a well-known problem in the developer community, but the Google App has not addressed it.
 * The issue disappears as soon as the user **taps anywhere on the screen** → Google App forces a re-render and recalculates the correct height.

@@ -11,7 +11,7 @@ If your site runs on **WordPress** or **WooCommerce**, the recommended way to pu
 > Plugin page: <https://wordpress.org/plugins/naviplus-menu-builder/>
 > Support forum: <https://wordpress.org/support/plugin/naviplus-menu-builder/>
 
-This page is the entry point: install the plugin, enable site-wide menus or embed menus by position, and pick layouts that work well on mobile (Tab Bar, Slide / hamburger, FAB).
+This page is the entry point: install the plugin, enable site-wide menus or embed menus by position, and pick layouts that work well on mobile (Bottom Tab Bar, Hamburger Menu, Floating Button).
 
 ---
 
@@ -49,22 +49,22 @@ Navi+ supports several menu types. For mobile-first sites, these usually work be
 
 | Layout | When to use |
 | --- | --- |
-| **Tab Bar** | Quick access to 3–5 primary destinations, anchored near the bottom of the viewport (or wherever you place it in the editor). |
-| **Slide Menu (hamburger)** | Many items or deep categories — saves space on small screens. |
+| **Bottom Tab Bar** | Quick access to 3–5 primary destinations, anchored near the bottom of the viewport (or wherever you place it in the editor). |
+| **Hamburger Menu** | Many items or deep categories — saves space on small screens. |
 | **Mega Menu** | Rich content menus — great on desktop; on mobile, double-check tap targets and scroll behaviour in the editor. |
-| **Grid Menu** | Category shortcuts and hub pages. |
-| **FAB (floating button)** | Quick actions (support, contact) that shouldn't take up header space. |
+| **Category Grid** | Category shortcuts and hub pages. |
+| **Floating Button** | Quick actions (support, contact) that shouldn't take up header space. |
 
 After tuning the layout, **always test on a real device** — or at least the browser's responsive mode.
 
 For menu-type-specific WordPress instructions:
 
-- **[Tab Bar — Publish on WordPress]({{ site.baseurl }}/docs/usage/tabbar-bottom-navigation/publish-on-wordpress/)**
-- **[Mega Menu (Desktop) — Publish on WordPress]({{ site.baseurl }}/docs/usage/mega-menu-desktop/publish-on-wordpress/)**
-- **[Mega Menu (Mobile) — Publish on WordPress]({{ site.baseurl }}/docs/usage/mega-menu-mobile/publish-on-wordpress/)**
-- **[Slide Menu — Publish on WordPress]({{ site.baseurl }}/docs/usage/slide-menu-hamburger-menu/publish-on-wordpress/)**
-- **[FAB — Publish on WordPress]({{ site.baseurl }}/docs/usage/fab-floating-menu-quick-access/publish-on-wordpress/)**
-- **[Grid Menu — Publish on WordPress]({{ site.baseurl }}/docs/usage/grid-menu/publish-on-wordpress/)**
+- **[Bottom Tab Bar — Publish on WordPress]({{ site.baseurl }}/docs/usage/tabbar-bottom-navigation/publish-on-wordpress/)**
+- **[Desktop Mega Menu — Publish on WordPress]({{ site.baseurl }}/docs/usage/mega-menu-desktop/publish-on-wordpress/)**
+- **[Top Tab Bar — Publish on WordPress]({{ site.baseurl }}/docs/usage/mega-menu-mobile/publish-on-wordpress/)**
+- **[Hamburger Menu — Publish on WordPress]({{ site.baseurl }}/docs/usage/slide-menu-hamburger-menu/publish-on-wordpress/)**
+- **[Floating Button — Publish on WordPress]({{ site.baseurl }}/docs/usage/fab-floating-menu-quick-access/publish-on-wordpress/)**
+- **[Category Grid — Publish on WordPress]({{ site.baseurl }}/docs/usage/grid-menu/publish-on-wordpress/)**
 
 For a full comparison see **[Overview: Choose the right menu]({{ site.baseurl }}/docs/usage/explore-common-menus/)**.
 
@@ -72,7 +72,7 @@ For a full comparison see **[Overview: Choose the right menu]({{ site.baseurl }}
 
 ## 5. Display menus across the whole site
 
-- In the plugin admin, you can **enable site-wide embedding** (global embed). When on, the runtime is injected into every page and sticky menus (Tab Bar, FAB, Slide) render automatically across the site.
+- In the plugin admin, you can **enable site-wide embedding** (global embed). When on, the runtime is injected into every page and sticky menus (Bottom Tab Bar, Floating Button, Hamburger Menu) render automatically across the site.
 - If you only want menus on a few pages (e.g. mobile-only landing pages), **turn site-wide embed off** and use the shortcode (section 6).
 
 The exact label and position of the toggle can vary by plugin version — look on the plugin's settings screen under **Appearance → Naviplus Menu Builder**.
@@ -141,7 +141,7 @@ If you operate under a privacy framework that requires disclosing third-party se
 
 1. **Install & activate** from WordPress.org or a ZIP upload.
 2. Open **Appearance → Naviplus Menu Builder** → create your menu and design it in the Navi+ editor.
-3. Pick a layout suited to mobile: **Tab Bar** / **hamburger** / **FAB**.
+3. Pick a layout suited to mobile: **Bottom Tab Bar** / **hamburger** / **Floating Button**.
 4. Choose **site-wide** display or `[naviwp embed_id="..."]` for specific pages.
 5. **Test on a real device** before going live.
 

@@ -55,37 +55,37 @@ title: 'Navi+ Help Center'
   <!-- Menu types -->
   <section class="home-section">
     <h2 class="home-section-label">What you can build</h2>
-    <h3 class="home-section-title">Six powerful menu types, one app</h3>
+    <h3 class="home-section-title">10+ menu types, one app</h3>
     <p class="home-section-desc">Pick the right menu for your layout. Mix and match across devices for the best experience.</p>
     <div class="home-menu-grid">
       <a href="/docs/usage/tabbar-bottom-navigation/how-to-use/" class="home-menu-card">
         <span class="home-menu-icon"><i class="ri-layout-bottom-2-line"></i></span>
-        <span class="home-menu-name">Tabbar</span>
+        <span class="home-menu-name">Bottom Tab Bar</span>
         <span class="home-menu-desc">Bottom navigation bar — the standard for mobile-first sites and apps.</span>
       </a>
       <a href="/docs/usage/mega-menu-desktop/how-to-use/" class="home-menu-card">
         <span class="home-menu-icon"><i class="ri-layout-grid-line"></i></span>
-        <span class="home-menu-name">Mega Menu</span>
+        <span class="home-menu-name">Desktop Mega Menu</span>
         <span class="home-menu-desc">Rich dropdown with images, columns and custom content. Built for desktop.</span>
       </a>
       <a href="/docs/usage/slide-menu-hamburger-menu/how-to-use/" class="home-menu-card">
         <span class="home-menu-icon"><i class="ri-menu-line"></i></span>
-        <span class="home-menu-name">Slide Menu</span>
+        <span class="home-menu-name">Hamburger Menu</span>
         <span class="home-menu-desc">Classic hamburger panel that slides in from the side. Clean and familiar.</span>
       </a>
       <a href="/docs/usage/fab-floating-menu-quick-access/how-to-use/" class="home-menu-card">
         <span class="home-menu-icon"><i class="ri-add-circle-line"></i></span>
-        <span class="home-menu-name">FAB Menu</span>
+        <span class="home-menu-name">Floating Button</span>
         <span class="home-menu-desc">Floating action button that gives quick access to key pages anywhere on screen.</span>
       </a>
       <a href="/docs/usage/grid-menu/how-to-use/" class="home-menu-card">
         <span class="home-menu-icon"><i class="ri-apps-line"></i></span>
-        <span class="home-menu-name">Grid Menu</span>
+        <span class="home-menu-name">Category Grid</span>
         <span class="home-menu-desc">Visual grid of categories or products — great for home pages and landing pages.</span>
       </a>
       <a href="/docs/usage/mega-menu-mobile/how-to-use/" class="home-menu-card">
         <span class="home-menu-icon"><i class="ri-smartphone-line"></i></span>
-        <span class="home-menu-name">Mega Menu Mobile</span>
+        <span class="home-menu-name">Top Tab Bar</span>
         <span class="home-menu-desc">Full-featured mega menu optimized for touch screens and small viewports.</span>
       </a>
     </div>
@@ -108,7 +108,7 @@ title: 'Navi+ Help Center'
       </a>
       <a href="/docs/usage/tabbar-bottom-navigation/publishing-on-shopify/" class="home-guide-item">
         <i class="ri-store-2-line"></i>
-        <span>Publishing Tabbar on Shopify</span>
+        <span>Publishing Bottom Tab Bar on Shopify</span>
         <i class="ri-arrow-right-s-line home-guide-arrow"></i>
       </a>
       <a href="/docs/usage/general/z-index/" class="home-guide-item">

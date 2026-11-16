@@ -29,7 +29,7 @@ title: 表示ルールの設定
 | 条件 | プラン | 表示される条件 | 入力値 |
 |---|---|---|---|
 | **Device** | Business 以上 | 選択されたデバイスに一致 | `All devices` / `Mobile only` / `Desktop only` |
-| **Page / URL** | Business 以上 | 正しいページタイプ、または URL がキーワードを含む/含まない | ページタイプをチェック（Home/Products/Collections/Pages/Blogs/Others）+ 2 つのキーワードフィールド |
+| **Page / URL** | すべてのプラン | 正しいページタイプ、または URL がキーワードを含む/含まない | ページタイプをチェック（Home/Products/Collections/Pages/Blogs/Others）+ 2 つのキーワードフィールド |
 | **Cart contents** | Business 以上 | カートに N 個以上の商品がある（または「下回ったら非表示」を有効にした場合は N 未満） | 整数、例 `1` |
 | **Schedule** | Business 以上 | 設定した日付＋時刻の範囲内 | 開始 → 終了の日時を **UTC** で入力（入力前にローカル時間から変換）、訪問者のデバイス時計と比較 |
 | **Market / Country** | Elite | 選択された市場の下で訪問者が閲覧している | 市場ハンドル、複数の値はコンマ区切り: `us, ca` |

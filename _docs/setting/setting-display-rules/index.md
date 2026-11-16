@@ -53,7 +53,7 @@ checkout, account/login
 
 Menu is hidden on checkout and login pages; visible everywhere else.
 
-**Example:** Hide the Tabbar during checkout to avoid distracting the customer.
+**Example:** Hide the Bottom Tab Bar during checkout to avoid distracting the customer.
 
 ---
 

@@ -29,7 +29,7 @@ Von hier an sind alle Bedingungen, Syntax und wie sie sich kombinieren, **gemein
 | Bedingung | Plan | Anzeige wenn | Eingabewert |
 |---|---|---|---|
 | **Device** | Business und höher | Passt zum ausgewählten Gerät | `All devices` / `Mobile only` / `Desktop only` |
-| **Page / URL** | Business und höher | Richtige Seitentyp oder URL enthält/enthält kein Schlüsselwort | Seitentypen aktivieren (Home/Products/Collections/Pages/Blogs/Others) + 2 Schlüsselwortfelder |
+| **Page / URL** | Alle Tarife | Richtige Seitentyp oder URL enthält/enthält kein Schlüsselwort | Seitentypen aktivieren (Home/Products/Collections/Pages/Blogs/Others) + 2 Schlüsselwortfelder |
 | **Cart contents** | Business und höher | Warenkorb hat N oder mehr Produkte (oder weniger als N, bei aktivierter Umkehrung „ausblenden wenn weniger") | Ganzzahl, z.B. `1` |
 | **Schedule** | Business und höher | Innerhalb des festgelegten Datums- + Uhrzeitbereichs | Start- → Enddatum/-uhrzeit, eingegeben in **UTC** (vor der Eingabe von lokaler Zeit umrechnen), verglichen mit der Geräteuhr des Besuchers |
 | **Market / Country** | Elite | Besucher browsert auf dem ausgewählten Markt | Market Handle, mehrere Werte durch Komma getrennt: `us, ca` |

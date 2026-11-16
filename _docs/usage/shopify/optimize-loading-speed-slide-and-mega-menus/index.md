@@ -24,9 +24,9 @@ This means if you are using multiple apps, Navi+ may sometimes be loaded later t
 
 Currently, Navi+ has high priority when loading on Shopify websites. However, there is still a certain delay. We will address these issues one by one here:
 
-#### Slide Menu: Add a loading effect and lock the trigger selector
+#### Hamburger Menu: Add a loading effect and lock the trigger selector
 
-Very simple: just enter the CSS selector you use for the Slide Menu into the embed section of the Navi+ app (see image below).
+Very simple: just enter the CSS selector you use for the Hamburger Menu into the embed section of the Navi+ app (see image below).
 
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2FYlq4CLWLSuRLKnmYmBHj%2F1.1.png?alt=media&#x26;token=c806da22-bcf7-4bfe-b88c-b5e17d95803b" alt=""><figcaption></figcaption></figure>
 

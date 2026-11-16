@@ -47,7 +47,7 @@ Configured separately for mobile and desktop.
 
 ---
 
-### Screen position (Sticky / Tabbar only)
+### Screen position (Sticky / Bottom Tab Bar only)
 
 Choose a position from a radio button selector with visual illustrations.
 

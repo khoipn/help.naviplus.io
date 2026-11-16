@@ -1,17 +1,17 @@
 ---
-description: A **FAB (Floating Action Button)** is a simple menu that always floats at the bottom of the screen, typically used for support. FABs often provide chat tools...
+description: A **Floating Button** (FAB, floating action button) is a simple menu that always floats at the bottom of the screen, typically used for support. Floating Buttons often provide chat tools...
 layout: default
 permalink: /docs/usage/fab-floating-menu-quick-access/how-to-use/
 title: How to use?
 ---
 # How to use?
 
-A **FAB (Floating Action Button)** is a simple menu that always floats at the bottom of the screen, typically used for support. FABs often provide chat tools such as WhatsApp, messaging, email, as well as links to support resources and social media channels to promote your website.
+A **Floating Button** (FAB, floating action button) is a simple menu that always floats at the bottom of the screen, typically used for support. Floating Buttons often provide chat tools such as WhatsApp, messaging, email, as well as links to support resources and social media channels to promote your website.
 
 **Key Benefits:**
 
 * Simple, usually used for support.
-* Can be used to group floating buttons from other apps or to trigger a Slide Menu.
+* Can be used to group floating buttons from other apps or to trigger a Hamburger Menu.
 * Places important links within easy reach for quick, convenient access
 * Centralizes key navigation, helping users and search engines better understand your site – great for SEO
 
@@ -58,7 +58,7 @@ Support
 
 ```
 
-This is a 2-level menu tree. You can create up to 3 levels on a FAB depending on your creativity; however, for simplicity, 2 levels are usually the optimal choice.
+This is a 2-level menu tree. You can create up to 3 levels on a Floating Button depending on your creativity; however, for simplicity, 2 levels are usually the optimal choice.
 
 You’ll spend most of your time building this menu tree for your website, helping customers find the content they’re looking for.
 

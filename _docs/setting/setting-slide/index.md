@@ -2,11 +2,11 @@
 description: Configure slide menu direction, width, close button, and desktop submenu behavior in Navi+.
 layout: default
 permalink: /docs/setting/setting-slide/
-title: Setting slide — Slide menu options
+title: Setting slide — Hamburger Menu options
 ---
-# Setting Slide — Slide Menu Options
+# Setting Slide — Hamburger Menu Options
 
-These settings apply **only to Slide menus** (Context Slide / Hamburger Menu).
+These settings apply **only to Hamburger Menus**.
 
 ---
 
@@ -59,7 +59,7 @@ These settings apply **only to Slide menus** (Context Slide / Hamburger Menu).
 
 **Setting → Desktop → Submenu Direction**
 
-When the Slide menu is displayed as a fixed sidebar on desktop, submenus can open in 4 directions:
+When the Hamburger Menu is displayed as a fixed sidebar on desktop, submenus can open in 4 directions:
 
 | Value | Submenu opens toward |
 |---|---|

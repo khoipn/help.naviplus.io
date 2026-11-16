@@ -1,12 +1,12 @@
 ---
-description: '**Slide Menu**—also known as Hamburger Menu, Sidebar Menu, or Drawer Menu—is commonly used on Shopify websites by adapting the desktop menu for mobile. Typic...'
+description: '**Hamburger Menu**—also known as Slide Menu, Sidebar Menu, or Drawer Menu—is commonly used on Shopify websites by adapting the desktop menu for mobile. Typic...'
 layout: default
 permalink: /docs/usage/slide-menu-hamburger-menu/how-to-use/
 title: How to use?
 ---
 # How to use?
 
-**Slide Menu**—also known as Hamburger Menu, Sidebar Menu, or Drawer Menu—is commonly used on Shopify websites by adapting the desktop menu for mobile. Typically, this default menu is simple, without images or advanced layouts. Navi+ offers a complete replacement for that basic default menu.
+**Hamburger Menu**—also known as Slide Menu, Sidebar Menu, or Drawer Menu—is commonly used on Shopify websites by adapting the desktop menu for mobile. Typically, this default menu is simple, without images or advanced layouts. Navi+ offers a complete replacement for that basic default menu.
 
 **Key Benefits:**
 
@@ -44,7 +44,7 @@ So go ahead and build menus that fit each situation!</p>
 
 The **menu tree** is the most important part of any menu—it defines the structure.
 
-Here’s an example of a menu tree of Slide menu:
+Here’s an example of a menu tree of Hamburger Menu:
 
 ```
 Slide banner  

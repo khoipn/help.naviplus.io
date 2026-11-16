@@ -29,7 +29,7 @@ Da qui in poi, tutte le condizioni, sintassi e il modo in cui si combinano sono 
 | Condizione | Piano | Mostra quando | Valore di input |
 |---|---|---|---|
 | **Device** | Business e superiore | Corrisponde al dispositivo selezionato | `All devices` / `Mobile only` / `Desktop only` |
-| **Page / URL** | Business e superiore | Tipo di pagina corretto o URL contiene/non contiene parola chiave | Seleziona tipi di pagina (Home/Products/Collections/Pages/Blogs/Others) + 2 campi parola chiave |
+| **Page / URL** | Tutti i piani | Tipo di pagina corretto o URL contiene/non contiene parola chiave | Seleziona tipi di pagina (Home/Products/Collections/Pages/Blogs/Others) + 2 campi parola chiave |
 | **Cart contents** | Business e superiore | Il carrello ha N o più prodotti (o meno di N, con l''inversione "nascondi quando è meno" attivata) | Numero intero, ad es. `1` |
 | **Schedule** | Business e superiore | Entro l''intervallo di data + ora impostato | Data/ora di inizio → fine, inserite in **UTC** (converti dall''ora locale prima di digitare), confrontate con l''orologio del dispositivo del visitatore |
 | **Market / Country** | Elite | Il visitatore sta navigando nel mercato selezionato | Handle del mercato, più valori separati da virgole: `us, ca` |

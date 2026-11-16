@@ -1,5 +1,5 @@
 ---
-description: Two settings keep your Desktop Mega Menu from wrapping to a second line or switching to mobile too early, and one lets you show it as a Slide menu on mobile.
+description: Two settings keep your Desktop Mega Menu from wrapping to a second line or switching to mobile too early, and one lets you show it as a Hamburger Menu on mobile.
 layout: default
 permalink: /docs/usage/mega-menu-desktop/faq/
 title: FAQ
@@ -80,7 +80,7 @@ By default, any screen narrower than 768px switches the whole menu to mobile mod
   <text x="76" y="160" font-size="11" fill="#6b7280">Show navigation arrows when the menu overflows</text>
   <rect x="520" y="130" width="40" height="22" rx="11" fill="#1a7a4f"/>
   <circle cx="550" cy="141" r="9" fill="#fff"/>
-  <text x="40" y="188" font-size="11" fill="#6b7280">Both cards only appear for a Desktop Mega Menu — not Tabbar, FAB, Slide, or Mobile Mega Menu.</text>
+  <text x="40" y="188" font-size="11" fill="#6b7280">Both cards only appear for a Desktop Mega Menu — not Bottom Tab Bar, Floating Button, Hamburger Menu or Top Tab Bar.</text>
 </svg>
 
 </div>
@@ -123,13 +123,13 @@ Example: breakpoint = `600` with Menu overflow navigation on:
 | 600px – 768px | Desktop Mega Menu, arrow button keeps items on one row |
 | Above 768px | Desktop Mega Menu, standard behavior |
 
-These two settings are independent, and only affect the Desktop Mega Menu — not the Tabbar, FAB, Slide menu, or Mobile Mega Menu.
+These two settings are independent, and only affect the Desktop Mega Menu — not the Bottom Tab Bar, Floating Button, Hamburger Menu, or Top Tab Bar.
 
 ***
 
-#### Question 2: How can I show my Desktop Mega Menu as a Slide menu on mobile?
+#### Question 2: How can I show my Desktop Mega Menu as a Hamburger Menu on mobile?
 
-Sometimes you want the classic responsive approach: build one Desktop Mega Menu and let it collapse into a Slide (Hamburger) menu on mobile automatically, instead of building a separate mobile menu from scratch.
+Sometimes you want the classic responsive approach: build one Desktop Mega Menu and let it collapse into a Hamburger Menu on mobile automatically, instead of building a separate mobile menu from scratch.
 
 <div style="display:flex;gap:1rem;flex-wrap:wrap;margin:1.25rem 0;">
 <div style="flex:1 1 260px;border-left:3px solid #1a7a4f;background:#e6f4ed;padding:0.85rem 1.1rem;border-radius:0 8px 8px 0;">
@@ -142,13 +142,13 @@ Sometimes you want the classic responsive approach: build one Desktop Mega Menu 
 </div>
 </div>
 
-For a store's main navigation, a menu designed for mobile from the start — a dedicated Slide, Grid, or TabBar menu — is usually worth the extra maintenance.
+For a store's main navigation, a menu designed for mobile from the start — a dedicated Hamburger Menu, Category Grid or Bottom Tab Bar — is usually worth the extra maintenance.
 
-> Middle ground: mirror the Desktop Mega Menu into a Slide menu with `Smart responsive` (steps below), and add a TabBar item that opens it directly. Set the item's `Link To` field to `open:NaviMenu(SF-xxxxxxxxxx)` (Business / Elite) — using the Slide menu's embed ID — so mobile visitors get a real bottom-bar entry point instead of a hidden hamburger icon.
+> Middle ground: mirror the Desktop Mega Menu into a Hamburger Menu with `Smart responsive` (steps below), and add a Bottom Tab Bar item that opens it directly. Set the item's `Link To` field to `open:NaviMenu(SF-xxxxxxxxxx)` (Business / Elite) — using the Hamburger Menu's embed ID — so mobile visitors get a real bottom-bar entry point instead of a hidden hamburger icon.
 
 ##### Set up Smart responsive
 
-Open your Desktop Mega Menu → `Setting → Mobile` → card `Smart responsive`. It embeds a live reference of this menu into a Slide menu — you keep editing content here only, and the mobile version updates automatically.
+Open your Desktop Mega Menu → `Setting → Mobile` → card `Smart responsive`. It embeds a live reference of this menu into a Hamburger Menu — you keep editing content here only, and the mobile version updates automatically.
 
 <div align="center">
 
@@ -173,7 +173,7 @@ Open your Desktop Mega Menu → `Setting → Mobile` → card `Smart responsive`
   <text x="315" y="172" font-size="10" text-anchor="middle" fill="#6b7280">Smart</text>
   <text x="315" y="184" font-size="10" text-anchor="middle" fill="#6b7280">responsive</text>
 
-  <text x="360" y="20" font-size="13" font-weight="600" fill="#1a1d21">Slide menu — flattened to 1 column</text>
+  <text x="360" y="20" font-size="13" font-weight="600" fill="#1a1d21">Hamburger Menu — flattened to 1 column</text>
   <rect x="360" y="30" width="130" height="250" rx="16" fill="#1a1d21"/>
   <rect x="368" y="42" width="114" height="226" rx="4" fill="#fff"/>
   <text x="425" y="60" font-size="10.5" font-weight="600" text-anchor="middle" fill="#1a1d21">Collections</text>
@@ -192,13 +192,13 @@ Open your Desktop Mega Menu → `Setting → Mobile` → card `Smart responsive`
 </div>
 
 1. Click `Copy embed item` to copy this menu item template.
-2. Paste it at `level 1` of an existing Slide menu — or create one first if you don't have one yet.
+2. Paste it at `level 1` of an existing Hamburger Menu — or create one first if you don't have one yet.
 
 Multi-column layouts are flattened automatically: columns become one vertical list, column titles are dropped, and a divider line is inserted where separate columns used to be — so visitors reach every link in one tap instead of two.
 
-Once embedded, the card shows `This menu already shows on mobile` with a link straight to the Slide menu, so you can check it anytime.
+Once embedded, the card shows `This menu already shows on mobile` with a link straight to the Hamburger Menu, so you can check it anytime.
 
 ##### Fine-tune the mobile copy
 
 - **Hide desktop-only items.** Open the item on the Desktop Mega Menu → `Visibility` → turn on `Exclude when embedded`. It stays on desktop and disappears only from the mobile copy.
-- **Add mobile-only items.** The Slide menu isn't limited to what the reference brings in — add regular level-1 items right next to the embedded one for things the desktop bar doesn't need: a call/WhatsApp button, store hours, a language switcher, or links that normally live in the theme header or footer. These live directly in the Slide menu and don't touch the desktop version at all.
+- **Add mobile-only items.** The Hamburger Menu isn't limited to what the reference brings in — add regular level-1 items right next to the embedded one for things the desktop bar doesn't need: a call/WhatsApp button, store hours, a language switcher, or links that normally live in the theme header or footer. These live directly in the Hamburger Menu and don't touch the desktop version at all.

@@ -1,12 +1,12 @@
 ---
-description: Publish a Navi+ Mega Menu (Desktop) on WordPress with the Navi+ plugin. Place it in any post, page, widget, or page builder using the [naviwp embed_id="..."] shortcode or the Gutenberg block.
+description: Publish a Navi+ Desktop Mega Menu on WordPress with the Navi+ plugin. Place it in any post, page, widget, or page builder using the [naviwp embed_id="..."] shortcode or the Gutenberg block.
 layout: default
 permalink: /docs/usage/mega-menu-desktop/publish-on-wordpress/
 title: Publish on WordPress
 ---
 # Publish on WordPress
 
-A **Mega Menu (Desktop)** is a **section** menu — it doesn't anchor to the viewport, it renders at the exact spot in the page where you embed it (typically the site header). On WordPress, the Navi+ plugin embeds it via shortcode or Gutenberg block — you never edit theme files.
+A **Desktop Mega Menu** is a **section** menu — it doesn't anchor to the viewport, it renders at the exact spot in the page where you embed it (typically the site header). On WordPress, the Navi+ plugin embeds it via shortcode or Gutenberg block — you never edit theme files.
 
 > Other platforms (Wix, Squarespace, Webflow, custom sites): see [Publish on Wix / Squarespace / Others]({{ site.baseurl }}/docs/usage/mega-menu-desktop/publish-on-wordpress-woocommerce-wix-others/).
 
@@ -15,7 +15,7 @@ A **Mega Menu (Desktop)** is a **section** menu — it doesn't anchor to the vie
 ## Steps
 
 1. **Install the plugin** — see [Install the Navi+ plugin]({{ site.baseurl }}/docs/integrations/wordpress-woocommerce/install-plugin/).
-2. **Build your Mega Menu** in **Appearance → Naviplus Menu Builder**. See [Mega Menu (Desktop) — How to use]({{ site.baseurl }}/docs/usage/mega-menu-desktop/how-to-use/) for design guidance.
+2. **Build your Mega Menu** in **Appearance → Naviplus Menu Builder**. See [Desktop Mega Menu — How to use]({{ site.baseurl }}/docs/usage/mega-menu-desktop/how-to-use/) for design guidance.
 3. **Copy the Embed ID** of the menu (shown on the publish panel — looks like `SF-123456789`).
 4. **Insert the menu** where you want it on the page (next section).
 
@@ -118,9 +118,9 @@ Example: `header(D)` — inserts only on desktop.
 
 ## Mobile considerations
 
-A desktop Mega Menu is, by definition, a desktop-first layout. On small screens it usually shouldn't render at all — pair it with a [Mega Menu (Mobile)]({{ site.baseurl }}/docs/usage/mega-menu-mobile/) or [Slide Menu]({{ site.baseurl }}/docs/usage/slide-menu-hamburger-menu/) and use display rules to hide each one on the other breakpoint.
+A desktop Mega Menu is, by definition, a desktop-first layout. On small screens it usually shouldn't render at all — pair it with a [Top Tab Bar]({{ site.baseurl }}/docs/usage/mega-menu-mobile/) or [Hamburger Menu]({{ site.baseurl }}/docs/usage/slide-menu-hamburger-menu/) and use display rules to hide each one on the other breakpoint.
 
-In the editor open **Display rules → Device** and restrict the Mega Menu (Desktop) to **desktop only**.
+In the editor open **Display rules → Device** and restrict the Desktop Mega Menu to **desktop only**.
 
 ---
 
@@ -134,4 +134,4 @@ Edit the menu in the WordPress admin (or in the Navi+ web app). Changes apply on
 
 - [WordPress / WooCommerce — overview]({{ site.baseurl }}/docs/integrations/wordpress-woocommerce/)
 - [Publish your menus on WordPress]({{ site.baseurl }}/docs/integrations/wordpress-woocommerce/publish-menus/)
-- [Mega Menu (Desktop) — FAQ]({{ site.baseurl }}/docs/usage/mega-menu-desktop/faq/)
+- [Desktop Mega Menu — FAQ]({{ site.baseurl }}/docs/usage/mega-menu-desktop/faq/)

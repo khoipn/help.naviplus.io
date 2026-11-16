@@ -52,7 +52,7 @@ The AI only builds the **structure skeleton** (items, hierarchy, icons). You sho
 
 - Men's fashion store: Home, Tops (T-shirts, Shirts, Jackets), Pants, Accessories, Sale, Contact.
 - 5-item tab bar for a food delivery app: Home, Search, Cart, Orders, Account.
-- Slide menu for a blog: Latest posts, Categories (Tech, Travel, Food), About, Contact.
+- Hamburger Menu for a blog: Latest posts, Categories (Tech, Travel, Food), About, Contact.
 - Mega menu for an electronics store with 4 groups: Phones, Laptops, Accessories, Promotions — 4–5 sub-items each.
 
 ---

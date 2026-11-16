@@ -43,9 +43,9 @@ The depth limit depends on the **menu type**, not the plan.
 
 | Menu type | Max levels |
 |---|:---:|
-| Mobile Grid | 1 (no nesting) |
-| FAB | 2 |
-| Tab Bar, Mega Menu, Slide Menu, Desktop Mega Menu | 3 |
+| Category Grid | 1 (no nesting) |
+| Floating Button | 2 |
+| Bottom Tab Bar, Top Tab Bar, Hamburger Menu, Desktop Mega Menu | 3 |
 
 > If you try to indent past the limit, the editor will block it and show a message.
 
@@ -105,5 +105,5 @@ Tab Slide divides items into horizontal tabs. Instead of expanding downward like
 
 - **Tab Markers cannot be nested inside another item.** Indenting a Tab Marker is blocked.
 - **Items inside a tab can still have children** — subject to the menu type depth limit.
-- **Mobile Grid does not support nesting** — use Tab Slide if you need grouping.
+- **Category Grid does not support nesting** — use Tab Slide if you need grouping.
 - **Reorder tabs** by dragging a Tab Marker up or down — the items below it follow along.

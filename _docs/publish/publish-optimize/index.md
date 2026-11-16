@@ -6,7 +6,7 @@ title: Publish optimize — Speed & UX
 ---
 # Publish Optimize — Speed & UX
 
-When using **Insert/Replace** (Section menu) or **CSS Selector trigger** (Slide menu), the website needs a brief moment to load Navi+. During that time, the original element (the theme's old menu) is still visible — causing a **flash** or layout shift.
+When using **Insert/Replace** (Section menu) or **CSS Selector trigger** (Hamburger Menu), the website needs a brief moment to load Navi+. During that time, the original element (the theme's old menu) is still visible — causing a **flash** or layout shift.
 
 ---
 
@@ -14,9 +14,9 @@ When using **Insert/Replace** (Section menu) or **CSS Selector trigger** (Slide 
 
 | Method | Needs optimization? |
 |---|---|
-| Sticky / FAB (App Embeds / `<head>`) | No — menu is added to DOM, nothing replaced |
-| Slide menu — Method 1 (open from Navi+ item) | No — trigger button is a Navi+ item |
-| **Slide menu — Method 2 (CSS Selector trigger)** | **Yes** — original trigger element stays visible until Navi+ loads |
+| Sticky / Floating Button (App Embeds / `<head>`) | No — menu is added to DOM, nothing replaced |
+| Hamburger Menu — Method 1 (open from Navi+ item) | No — trigger button is a Navi+ item |
+| **Hamburger Menu — Method 2 (CSS Selector trigger)** | **Yes** — original trigger element stays visible until Navi+ loads |
 | **Section — Replace** | **Yes** — original menu shows first, then gets replaced by Navi+ |
 | Section — Insert Before/After | Not required — two menus appear side by side |
 
@@ -61,9 +61,9 @@ nav.header__inline-menu ul.list-menu::before {
 
 ---
 
-## Special case: Slide menu with CSS Selector trigger
+## Special case: Hamburger Menu with CSS Selector trigger
 
-When a Slide menu uses a CSS Selector trigger (Method 2), the original trigger element (e.g. the theme's hamburger button) is still visible and **still works** (opens the theme's slide panel) until Navi+ loads and overrides the event.
+When a Hamburger Menu uses a CSS Selector trigger (Method 2), the original trigger element (e.g. the theme's hamburger button) is still visible and **still works** (opens the theme's slide panel) until Navi+ loads and overrides the event.
 
 ### Solution A: Hide original element, use Navi+ item as trigger instead
 

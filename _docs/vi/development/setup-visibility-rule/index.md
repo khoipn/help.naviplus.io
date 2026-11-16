@@ -20,6 +20,8 @@ Visibility Rules là bộ điều kiện quyết định một **menu** hoặc m
 
 Từ đây trở xuống, mọi điều kiện, cú pháp và cách kết hợp đều **dùng chung** cho cả hai cấp — chỉ khác đúng vị trí bấm vào ở trên.
 
+> **Hai menu, một selector (vd menu bán lẻ và menu B2B cùng thay vào một chỗ trên header):** menu B2B đặt **Only show in market** = `practices`, menu bán lẻ đặt **Hide in market** = `practices`. Hai menu loại trừ nhau, mỗi market chỉ còn đúng một menu hiện. Chỉ đặt rule ở một phía là chưa đủ — menu không có rule vẫn hiện ở mọi market.
+
 > Market / Customer tag / B2B chỉ áp dụng cho **Shopify**, và hiện là ô tự nhập (chưa có dropdown chọn sẵn) — mỗi ô đều có link **"View your Markets"** / **"Manage customer tags"** / **"Manage B2B companies"** dẫn thẳng sang đúng trang Shopify Admin để tra giá trị chính xác trước khi gõ vào.
 
 ---
@@ -29,10 +31,10 @@ Từ đây trở xuống, mọi điều kiện, cú pháp và cách kết hợp 
 | Điều kiện | Gói | Chỉ hiện khi nào | Giá trị nhập |
 |---|---|---|---|
 | **Device** | Business trở lên | Đúng loại thiết bị đang chọn | `All devices` / `Mobile only` / `Desktop only` |
-| **Page / URL** | Business trở lên | Đúng loại trang, hoặc URL có/không chứa từ khóa | Tick nhóm trang (Home/Products/Collections/Pages/Blogs/Others) + 2 ô từ khóa |
+| **Page / URL** | Mọi gói | Đúng loại trang, hoặc URL có/không chứa từ khóa | Tick nhóm trang (Home/Products/Collections/Pages/Blogs/Others) + 2 ô từ khóa |
 | **Cart contents** | Business trở lên | Giỏ hàng có từ N sản phẩm trở lên (hoặc **ẩn** khi từ N sản phẩm trở lên — 2 chiều độc lập) | Số nguyên, ví dụ `1` |
 | **Schedule** | Business trở lên | Đang trong khung ngày + giờ đã đặt | Ngày giờ bắt đầu → kết thúc, nhập theo **UTC** (quy đổi từ giờ địa phương trước khi nhập), so sánh bằng đồng hồ thiết bị khách |
-| **Market / Country** | Elite | Khách đang duyệt dưới đúng Market đã chọn | Market handle, nhiều giá trị cách nhau dấu phẩy: `us, ca` |
+| **Market / Country** | Elite | Khách đang duyệt dưới đúng Market đã chọn (**Only show in market**), hoặc KHÔNG ở Market đã liệt kê (**Hide in market**) | Market handle, nhiều giá trị cách nhau dấu phẩy: `us, ca` |
 | **Customer tag** | Elite | Khách đã đăng nhập có đúng tag | Một tag, ví dụ `vip` |
 | **B2B customer** | Elite | Khách đã đăng nhập bằng tài khoản B2B | Bật/tắt |
 
