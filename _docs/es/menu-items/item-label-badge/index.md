@@ -66,6 +66,6 @@ Habilita **Agregar Insignia** para mostrar un pequeño punto de insignia en la e
 
 Habilita **"Mostrar insignia (+n) cuando los artículos están en el carrito"** para mostrar automáticamente el número de productos en el carrito.
 
-Perfecto para un elemento de Carrito en la Tab Bar:
+Perfecto para un elemento de Carrito en la Bottom Tab Bar:
 - Carrito vacío → insignia oculta.
 - 3 artículos en el carrito → insignia muestra **3**.

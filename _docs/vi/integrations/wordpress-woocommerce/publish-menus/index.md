@@ -11,18 +11,18 @@ Navi+ có hai chế độ xuất bản — **dính** và **phần** — và plug
 
 | Loại thực đơn | Chế độ | Nơi nó xuất hiện |
 | --- | --- | --- |
-| Tab Bar | Dính | Gắn vào viewport, trên toàn bộ trang web |
-| FAB | Dính | Nút nổi, trên toàn bộ trang web |
-| Slide Menu | Dính / ngữ cảnh | Kích hoạt bằng cách chạm vào bất kỳ phần tử nào |
-| Mega Menu (Desktop) | Phần | Tại vị trí bạn nhúng nó |
-| Mega Menu (Mobile) | Phần | Tại vị trí bạn nhúng nó |
-| Grid Menu | Phần | Tại vị trí bạn nhúng nó |
+| Bottom Tab Bar | Dính | Gắn vào viewport, trên toàn bộ trang web |
+| Floating Button | Dính | Nút nổi, trên toàn bộ trang web |
+| Hamburger Menu | Dính / ngữ cảnh | Kích hoạt bằng cách chạm vào bất kỳ phần tử nào |
+| Desktop Mega Menu | Phần | Tại vị trí bạn nhúng nó |
+| Top Tab Bar | Phần | Tại vị trí bạn nhúng nó |
+| Category Grid | Phần | Tại vị trí bạn nhúng nó |
 
 Xem [Tổng quan xuất bản]({{ site.baseurl }}/docs/publish/publish-overview/) để so sánh đầy đủ giữa dính và phần.
 
 ---
 
-## Thực đơn dính — Tab Bar, FAB, Slide
+## Thực đơn dính — Bottom Tab Bar, Floating Button, Hamburger Menu
 
 Với plugin đã được cài đặt và thực đơn đầu tiên của bạn đã được lưu, các thực đơn dính được đánh dấu **Đã xuất bản** trong trình chỉnh sửa sẽ tự động hiển thị trên mọi trang của trang web của bạn.
 

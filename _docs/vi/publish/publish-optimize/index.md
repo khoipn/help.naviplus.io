@@ -15,7 +15,7 @@ Khi sử dụng **Chèn/Thay thế** (menu Phần) hoặc **kích hoạt CSS Sel
 
 | Phương pháp | Cần tối ưu hóa? |
 |---|---|
-| Sticky / FAB (Nhúng ứng dụng / `<head>`) | Không — menu được thêm vào DOM, không có gì bị thay thế |
+| Sticky / Floating Button (Nhúng ứng dụng / `<head>`) | Không — menu được thêm vào DOM, không có gì bị thay thế |
 | Menu Slide — Phương pháp 1 (mở từ mục Navi+) | Không — nút kích hoạt là một mục Navi+ |
 | **Menu Slide — Phương pháp 2 (kích hoạt CSS Selector)** | **Có** — phần tử kích hoạt gốc vẫn hiển thị cho đến khi Navi+ tải xong |
 | **Phần — Thay thế** | **Có** — menu gốc hiển thị trước, sau đó được thay thế bởi Navi+ |

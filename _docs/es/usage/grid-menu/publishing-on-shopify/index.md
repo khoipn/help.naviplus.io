@@ -62,10 +62,10 @@ Paso 2: Activa el interruptor "Publicar menú por método de Insertar/Reemplazar
 
 Paso 3: Ingresa tu Selector CSS y elige una de las tres opciones de publicación a continuación.
 
-<details><summary>Opción 1: Insertar Antes (más común para Menú de cuadrícula)</summary>
+<details><summary>Opción 1: Insertar Antes (más común para Category Grid)</summary>
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2FFdsoRiQZP0I26RofqljL%2FHelp.MenuTree.1.4.2.png?alt=media&#x26;token=51fec431-31e7-4bce-8c22-50a84664ee65" alt=""><figcaption></figcaption></figure>
 <p>Inserta el menú de Navi+ inmediatamente <strong>antes</strong> del elemento seleccionado.</p>
-<p><strong>Ejemplo:</strong> Selector CSS <code>main</code> → el Menú de cuadrícula aparece sobre el área de contenido principal de la página.</p>
+<p><strong>Ejemplo:</strong> Selector CSS <code>main</code> → el Category Grid aparece sobre el área de contenido principal de la página.</p>
 <p>Selectores CSS comunes para temas de Shopify (Dawn, Sense, Savor, Horizon):</p>
 <ul>
 <li><code>main</code> — la mayoría de los temas de Shopify</li>
@@ -76,7 +76,7 @@ Paso 3: Ingresa tu Selector CSS y elige una de las tres opciones de publicación
 
 <details><summary>Opción 2: Insertar Después</summary>
 <p>Inserta el menú de Navi+ inmediatamente <strong>después</strong> del elemento seleccionado.</p>
-<p><strong>Ejemplo:</strong> Selector CSS <code>header</code> → el Menú de cuadrícula aparece justo debajo del encabezado.</p>
+<p><strong>Ejemplo:</strong> Selector CSS <code>header</code> → el Category Grid aparece justo debajo del encabezado.</p>
 <p>Selectores CSS comunes para temas de Shopify (Dawn, Sense, Savor, Horizon):</p>
 <ul>
 <li><code>header</code> — la mayoría de los temas de Shopify</li>
@@ -86,7 +86,7 @@ Paso 3: Ingresa tu Selector CSS y elige una de las tres opciones de publicación
 </details>
 
 <details><summary>Opción 3: Reemplazar</summary>
-<p>En la mayoría de las tiendas de Shopify, no hay un elemento de Menú de cuadrícula incorporado para reemplazar. Insertar Antes <code>main</code> es el enfoque recomendado.</p>
+<p>En la mayoría de las tiendas de Shopify, no hay un elemento de Category Grid incorporado para reemplazar. Insertar Antes <code>main</code> es el enfoque recomendado.</p>
 <p>Si tu tema tiene un elemento de estilo cuadrícula que deseas reemplazar, usa <a href="/docs/usage/debug-mode-find-css-selectors/">Modo de depuración</a> o <a href="/docs/usage/general/find-css-selector/">Herramientas de desarrollo del navegador</a> para encontrar su selector.</p>
 </details>
 
@@ -113,7 +113,7 @@ Copia el ID de inserción de este menú, luego insértalo en el bloque llamado "
 
 <details><summary>Guía para añadir este menú como una sección/bloque en el tema de Shopify</summary>
 <p>A continuación se presenta una guía detallada sobre cómo insertar un menú de Navi+ como una sección/bloque en tu tema de Shopify. Este método te permite añadir el menú de una manera estándar, compatible con Shopify, aunque no es tan flexible como los otros métodos proporcionados por Navi+.</p>
-<p>Este método se aplica a <strong>Menús Mega</strong> y <strong>Menús de Cuadrícula</strong>. <strong>NO SE APLICA</strong> a <strong>Tabbar</strong>, <strong>FAB</strong>, o <strong>Menús Deslizantes</strong>.</p>
+<p>Este método se aplica a <strong>Menús Mega</strong> y <strong>Menús de Cuadrícula</strong>. <strong>NO SE APLICA</strong> a <strong>Bottom Tab Bar</strong>, <strong>Floating Button</strong>, o <strong>Menús Deslizantes</strong>.</p>
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2FcdnKqInMqe14B9NBOTqr%2FHelp.MenuTree.1.1.7.png?alt=media&#x26;token=dcac5183-9433-4a11-bf2e-6508101ab089" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2FF5RAjnmtKv4kXRhIMxaV%2FHelp.MenuTree.1.1.8.png?alt=media&#x26;token=8eb3748c-16c6-4508-aebe-781d00c2a8d0" alt=""><figcaption></figcaption></figure>

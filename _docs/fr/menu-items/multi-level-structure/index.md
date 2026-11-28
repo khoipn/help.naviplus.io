@@ -45,8 +45,8 @@ La limite de profondeur dépend du **type de menu**, pas du plan.
 | Type de menu | Niveaux max |
 |---|:---:|
 | Mobile Grid | 1 (pas de nesting) |
-| FAB | 2 |
-| Tab Bar, Mega Menu, Slide Menu, Desktop Mega Menu | 3 |
+| Floating Button | 2 |
+| Bottom Tab Bar, Top Tab Bar, Hamburger Menu, Desktop Mega Menu | 3 |
 
 > Si vous essayez d'indiquer au-delà de la limite, l'éditeur le bloquera et affichera un message.
 

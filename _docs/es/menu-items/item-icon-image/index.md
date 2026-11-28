@@ -24,7 +24,7 @@ Los íconos son símbolos vectoriales de la biblioteca integrada **Remixicon**. 
 
 ### Cuándo usar íconos
 
-- Elementos en una **Tab Bar**: los íconos son la forma estándar de etiquetar las pestañas.
+- Elementos en una **Bottom Tab Bar**: los íconos son la forma estándar de etiquetar las pestañas.
 - Cuando deseas un aspecto limpio y consistente.
 - Cuando no tienes imágenes personalizadas listas.
 
@@ -51,7 +51,7 @@ Usa tu propia foto, logo o gráfico en lugar de un ícono de la biblioteca.
 
 ### Consejos para imágenes
 
-- Usa imágenes **cuadradas (1:1)** para íconos de Tab Bar.
+- Usa imágenes **cuadradas (1:1)** para íconos de Bottom Tab Bar.
 - Usa imágenes **en paisaje** para elementos de Imagen Grande.
 - **PNG con fondo transparente** funciona mejor para logos y símbolos.
 - Mantén el tamaño del archivo pequeño: las imágenes pesadas ralentizan el menú en móviles.

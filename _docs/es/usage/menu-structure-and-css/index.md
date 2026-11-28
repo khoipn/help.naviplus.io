@@ -9,7 +9,7 @@ title: Estructura del menú y CSS
 
 Breve guía para estilizar el menú con **CSS personalizado para este menú**, **Clases reutilizables (CSS)** y el HTML predeterminado. El menú tiene **tres niveles**: barra principal, submenú, submenú anidado.
 
-> **Nota:** Esta demostración cubre un menú **Slide/Estándar**. La estructura es la misma para la mayoría de los tipos de menú; TABBAR y Mega Menu pueden tener pequeñas diferencias — usa DevTools en la página en vivo para confirmar.
+> **Nota:** Esta demostración cubre un menú **Hamburger Menu / Estándar**. La estructura es la misma para la mayoría de los tipos de menú; Bottom Tab Bar y Mega Menu pueden tener pequeñas diferencias — usa DevTools en la página en vivo para confirmar.
 
 ***
 

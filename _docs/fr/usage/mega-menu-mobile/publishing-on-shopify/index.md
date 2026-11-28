@@ -42,7 +42,7 @@ Après ces 4 étapes, Navi+ a été installé sur votre site web et est prêt à
 
 Étape 3 : Sélectionnez le bon sélecteur CSS et méthode de remplacement/insertion
 
-Dans ce guide, nous nous concentrerons sur 2 façons : insérer ce menu sous l'en-tête ou remplacer le Mega Menu par défaut. Vous pouvez également utiliser cette méthode de manière créative en trouvant et en appliquant d'autres sélecteurs CSS pour déclencher le menu.
+Dans ce guide, nous nous concentrerons sur 2 façons : insérer ce menu sous l'en-tête ou remplacer le mega menu par défaut. Vous pouvez également utiliser cette méthode de manière créative en trouvant et en appliquant d'autres sélecteurs CSS pour déclencher le menu.
 
 <details><summary>Comment insérer ce menu sous l'en-tête du site web<strong>?</strong></summary>
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2Fxnqh5jYfeS6e8oOaI0Hv%2FHelp.MenuTree.1.4.2.png?alt=media&#x26;token=0fa38175-6024-401d-9f9e-6adf3b64ad7b" alt=""><figcaption></figcaption></figure>
@@ -97,7 +97,7 @@ Copiez l'ID d'intégration de ce menu, puis insérez-le dans le bloc nommé "Nav
 
 <details><summary>Guide pour ajouter ce menu en tant que section/bloc dans le thème Shopify</summary>
 <p>Ci-dessous se trouve un guide détaillé sur l'insertion d'un menu Navi+ en tant que section/bloc dans votre thème Shopify. Cette méthode vous permet d'ajouter le menu de manière standard, prise en charge par Shopify, bien qu'elle ne soit pas aussi flexible que les autres méthodes fournies par Navi+.</p>
-<p>Cette méthode s'applique aux <strong>Mega Menus</strong> et <strong>Grid Menus</strong>. Elle <strong>NE S'APPLIQUE PAS</strong> aux <strong>Tabbar</strong>, <strong>FAB</strong>, ou <strong>Slide Menus</strong>.</p>
+<p>Cette méthode s'applique aux <strong>Desktop Mega Menus</strong>, <strong>Top Tab Bars</strong> et <strong>Category Grids</strong>. Elle <strong>NE S'APPLIQUE PAS</strong> aux <strong>Bottom Tab Bars</strong>, <strong>Floating Buttons</strong>, ou <strong>Hamburger Menus</strong>.</p>
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2FcdnKqInMqe14B9NBOTqr%2FHelp.MenuTree.1.1.7.png?alt=media&#x26;token=dcac5183-9433-4a11-bf2e-6508101ab089" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2FF5RAjnmtKv4kXRhIMxaV%2FHelp.MenuTree.1.1.8.png?alt=media&#x26;token=8eb3748c-16c6-4508-aebe-781d00c2a8d0" alt=""><figcaption></figcaption></figure>

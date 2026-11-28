@@ -1,5 +1,5 @@
 ---
-description: Navi+ est un constructeur de menus qui fonctionne sur n'importe quel site web — Shopify, WordPress, WooCommerce, Wix, Webflow, et plus encore. Il vous permet d'ajouter des Tab Bars, Mega Menus, Slide Menu...
+description: Navi+ est un constructeur de menus qui fonctionne sur n'importe quel site web — Shopify, WordPress, WooCommerce, Wix, Webflow, et plus encore. Il vous permet d'ajouter une Bottom Tab Bar, un Desktop Mega Menu, un Hamburger Menu...
 lang: fr
 layout: default
 permalink: /fr/docs/common-first-questions/
@@ -11,7 +11,7 @@ title: Questions fréquentes
 
 #### Qu'est-ce que Navi+ ?
 
-Navi+ est un constructeur de menus qui fonctionne sur n'importe quel site web — Shopify, WordPress, WooCommerce, Wix, Webflow, et plus encore. Il vous permet d'ajouter des Tab Bars, Mega Menus, Slide Menus, Grid Menus, et FABs sans écrire de code.
+Navi+ est un constructeur de menus qui fonctionne sur n'importe quel site web — Shopify, WordPress, WooCommerce, Wix, Webflow, et plus encore. Il vous permet d'ajouter des Bottom Tab Bars, Desktop Mega Menus, Hamburger Menus, Category Grids, Floating Buttons et plus de 10 types de menus sans écrire de code.
 
 #### Quelles plateformes Navi+ supporte-t-il ?
 
@@ -32,7 +32,7 @@ Non. Les ressources sont livrées via Cloudflare CDN avec un temps de chargement
 
 #### Combien de types de menus Navi+ propose-t-il ?
 
-Six : Tab Bar, Slide Menu, FAB, Grid Menu, Mega Menu (mobile), et Mega Menu (bureau). Vous pouvez utiliser plusieurs types ensemble sur le même site.
+Plus de 10 types de menus, dont : Bottom Tab Bar, Hamburger Menu, Floating Button, Category Grid, Top Tab Bar et Desktop Mega Menu. Vous pouvez utiliser plusieurs types ensemble sur le même site.
 
 #### Combien de menus puis-je créer ?
 

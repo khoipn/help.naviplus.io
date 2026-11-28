@@ -9,7 +9,7 @@ title: Cấu trúc menu và CSS
 
 Hướng dẫn ngắn gọn để tạo kiểu cho menu với **CSS tùy chỉnh cho menu này**, **Lớp tái sử dụng (CSS)**, và HTML mặc định. Menu có **ba cấp độ**: thanh chính, menu con, menu con lồng.
 
-> **Lưu ý:** Bản demo này bao gồm một **Slide / Standard menu**. Cấu trúc giống nhau cho hầu hết các loại menu; TABBAR và Mega Menu có thể có những khác biệt nhỏ — sử dụng DevTools trên trang trực tiếp để xác nhận.
+> **Lưu ý:** Bản demo này bao gồm một **Hamburger Menu / Standard menu**. Cấu trúc giống nhau cho hầu hết các loại menu; Bottom Tab Bar và Mega Menu có thể có những khác biệt nhỏ — sử dụng DevTools trên trang trực tiếp để xác nhận.
 
 ***
 

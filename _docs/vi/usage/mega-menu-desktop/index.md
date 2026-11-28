@@ -3,9 +3,9 @@ description: '- How to use?'
 lang: vi
 layout: default
 permalink: /vi/docs/usage/mega-menu-desktop/
-title: Mega Menu (desktop)
+title: Desktop Mega Menu
 ---
-# Mega Menu (desktop)
+# Desktop Mega Menu
 
 - [How to use?](https://help.shopifas.com/manual/website/help.naviplus.io/usage/mega-menu-desktop/how-to-use.md "How to use?")
 - [Publishing on Shopify](https://help.shopifas.com/manual/website/help.naviplus.io/usage/mega-menu-desktop/publishing-on-shopify.md "Publishing on Shopify")

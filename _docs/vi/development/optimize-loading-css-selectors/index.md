@@ -14,7 +14,7 @@ Trong **Theme Editor → App embeds → Store Connector**, nhóm **Speed & UX op
 
 | Field | Dùng cho | Cơ chế |
 |---|---|---|
-| **Mobile Menu CSS Selector** | Nút mở Mobile Menu (hamburger) khi dùng cách bắt sự kiện bằng CSS Selector | Bấm nút TRƯỚC khi Navi+ tải xong → mở ngay một khung menu giả (skeleton, phản hồi tức thì) thay vì im lặng chờ. Navi+ tải xong tới đâu, khung giả nhường chỗ menu thật tới đó. |
+| **Mobile Menu CSS Selector** | Nút mở Hamburger Menu khi dùng cách bắt sự kiện bằng CSS Selector | Bấm nút TRƯỚC khi Navi+ tải xong → mở ngay một khung menu giả (skeleton, phản hồi tức thì) thay vì im lặng chờ. Navi+ tải xong tới đâu, khung giả nhường chỗ menu thật tới đó. |
 | **CSS Selector for Mega Menu Replacement** | Vùng menu gốc của theme, khi Navi+ chạy ở chế độ thay thế (Replacement mode) | Che vùng đó bằng hiệu ứng loading dạng thanh shimmer trong lúc chờ Navi+ tải, tránh nội dung gốc "nhấp nháy" hiện ra rồi biến mất khi bị thay thế. |
 
 Cả 2 field đều **optional** — để trống thì không có gì thay đổi so với hành vi mặc định.

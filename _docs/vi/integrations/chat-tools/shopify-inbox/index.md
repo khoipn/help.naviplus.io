@@ -9,4 +9,4 @@ title: Shopify Inbox
 
 Cú pháp: **open:Inbox**
 
-Mở hộp trò chuyện của Shopify Inbox và ẩn nút nổi mặc định (FAB) để tiết kiệm không gian.
+Mở hộp trò chuyện của Shopify Inbox và ẩn nút nổi mặc định (Floating Button) để tiết kiệm không gian.

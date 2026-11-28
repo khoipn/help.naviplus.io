@@ -62,10 +62,10 @@ Pour trouver le sélecteur CSS correct pour votre site web, vous pouvez utiliser
 
 Étape 3 : Entrez votre sélecteur CSS et choisissez l'une des trois options de publication ci-dessous.
 
-<details><summary>Option 1 : Insérer Avant (le plus courant pour le Menu Grille)</summary>
+<details><summary>Option 1 : Insérer Avant (le plus courant pour la Category Grid)</summary>
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2FFdsoRiQZP0I26RofqljL%2FHelp.MenuTree.1.4.2.png?alt=media&#x26;token=51fec431-31e7-4bce-8c22-50a84664ee65" alt=""><figcaption></figcaption></figure>
 <p>Insère le menu Navi+ immédiatement <strong>avant</strong> l'élément sélectionné.</p>
-<p><strong>Exemple :</strong> Sélecteur CSS <code>main</code> → le Menu Grille apparaît au-dessus de la zone de contenu principal de la page.</p>
+<p><strong>Exemple :</strong> Sélecteur CSS <code>main</code> → la Category Grid apparaît au-dessus de la zone de contenu principal de la page.</p>
 <p>Sélecteurs CSS courants pour les thèmes Shopify (Dawn, Sense, Savor, Horizon) :</p>
 <ul>
 <li><code>main</code> — la plupart des thèmes Shopify</li>
@@ -76,7 +76,7 @@ Pour trouver le sélecteur CSS correct pour votre site web, vous pouvez utiliser
 
 <details><summary>Option 2 : Insérer Après</summary>
 <p>Insère le menu Navi+ immédiatement <strong>après</strong> l'élément sélectionné.</p>
-<p><strong>Exemple :</strong> Sélecteur CSS <code>header</code> → le Menu Grille apparaît juste en dessous de l'en-tête.</p>
+<p><strong>Exemple :</strong> Sélecteur CSS <code>header</code> → la Category Grid apparaît juste en dessous de l'en-tête.</p>
 <p>Sélecteurs CSS courants pour les thèmes Shopify (Dawn, Sense, Savor, Horizon) :</p>
 <ul>
 <li><code>header</code> — la plupart des thèmes Shopify</li>
@@ -86,7 +86,7 @@ Pour trouver le sélecteur CSS correct pour votre site web, vous pouvez utiliser
 </details>
 
 <details><summary>Option 3 : Remplacer</summary>
-<p>Sur la plupart des boutiques Shopify, il n'y a pas d'élément Menu Grille intégré à remplacer. Insérer Avant <code>main</code> est l'approche recommandée.</p>
+<p>Sur la plupart des boutiques Shopify, il n'y a pas d'élément Category Grid intégré à remplacer. Insérer Avant <code>main</code> est l'approche recommandée.</p>
 <p>Si votre thème a un élément de style grille que vous souhaitez remplacer, utilisez <a href="/docs/usage/debug-mode-find-css-selectors/">Mode Débogage</a> ou <a href="/docs/usage/general/find-css-selector/">Outils de développement du navigateur</a> pour trouver son sélecteur.</p>
 </details>
 
@@ -113,7 +113,7 @@ Copiez l'ID d'intégration de ce menu, puis insérez-le dans le bloc nommé "Nav
 
 <details><summary>Guide pour ajouter ce menu en tant que section/bloc dans le thème Shopify</summary>
 <p>Ci-dessous se trouve un guide détaillé sur l'insertion d'un menu Navi+ en tant que section/bloc dans votre thème Shopify. Cette méthode vous permet d'ajouter le menu de manière standard, prise en charge par Shopify, bien qu'elle ne soit pas aussi flexible que les autres méthodes fournies par Navi+.</p>
-<p>Cette méthode s'applique aux <strong>Mega Menus</strong> et <strong>Grid Menus</strong>. Elle <strong>NE S'APPLIQUE PAS</strong> aux <strong>Tabbar</strong>, <strong>FAB</strong>, ou <strong>Slide Menus</strong>.</p>
+<p>Cette méthode s'applique aux <strong>Desktop Mega Menus</strong> et <strong>Category Grids</strong>. Elle <strong>NE S'APPLIQUE PAS</strong> aux <strong>Bottom Tab Bars</strong>, <strong>Floating Buttons</strong>, ou <strong>Hamburger Menus</strong>.</p>
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2FcdnKqInMqe14B9NBOTqr%2FHelp.MenuTree.1.1.7.png?alt=media&#x26;token=dcac5183-9433-4a11-bf2e-6508101ab089" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2FF5RAjnmtKv4kXRhIMxaV%2FHelp.MenuTree.1.1.8.png?alt=media&#x26;token=8eb3748c-16c6-4508-aebe-781d00c2a8d0" alt=""><figcaption></figcaption></figure>

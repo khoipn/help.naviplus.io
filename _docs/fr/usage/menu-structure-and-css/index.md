@@ -9,7 +9,7 @@ title: Structure et CSS du menu
 
 Guide court pour styliser le menu avec **CSS personnalisé pour ce menu**, **Classes réutilisables (CSS)**, et le HTML par défaut. Le menu a **trois niveaux** : barre principale, sous-menu, sous-menu imbriqué.
 
-> **Remarque :** Cette démo couvre un menu **Slide / Standard**. La structure est la même pour la plupart des types de menus ; TABBAR et Mega Menu peuvent avoir de légères différences — utilisez DevTools sur la page en direct pour confirmer.
+> **Remarque :** Cette démo couvre un menu **Slide / Standard**. La structure est la même pour la plupart des types de menus ; Bottom Tab Bar (TABBAR) et Desktop Mega Menu peuvent avoir de légères différences — utilisez DevTools sur la page en direct pour confirmer.
 
 ***
 

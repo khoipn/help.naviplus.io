@@ -85,7 +85,7 @@ Verwenden Sie `#`, wenn ein Element ein Elternteil ist, das untergeordnete Eleme
 
 | Aktion | Syntax |
 |---|---|
-| Öffnen Sie ein Navi+ Slide menu | `open:NaviMenu(SF-XXXXXXXXXX)` |
+| Öffnen Sie ein Navi+ Hamburger Menu | `open:NaviMenu(SF-XXXXXXXXXX)` |
 | Klicken Sie auf ein CSS-Element | `open:clickTo(#cart-button)` |
 | Fokussieren Sie ein Eingabefeld | `open:focusTo(.search-input)` |
 | Öffnen Sie die Theme-Suche / Warenkorb-Schublade | Verwenden Sie das Hilfepopup → *Panels öffnen* |

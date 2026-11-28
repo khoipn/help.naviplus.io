@@ -1,13 +1,13 @@
 ---
-description: Configura la dirección del menú deslizante, el ancho, el botón de cerrar y el comportamiento del submenú de escritorio en Navi+.
+description: Configura la dirección del Hamburger Menu, el ancho, el botón de cerrar y el comportamiento del submenú de escritorio en Navi+.
 lang: es
 layout: default
 permalink: /es/docs/setting/setting-slide/
-title: Configuración de deslizamiento — Opciones del menú deslizante
+title: Configuración de deslizamiento — Opciones del Hamburger Menu
 ---
 # Configuración de Deslizamiento — Opciones del Menú Deslizante
 
-Estos ajustes se aplican **solo a los menús deslizantes** (Menú Contextual / Menú Hamburguesa).
+Estos ajustes se aplican **solo a los Hamburger Menus** (Menú Contextual / Menú Hamburguesa).
 
 ---
 
@@ -60,7 +60,7 @@ Estos ajustes se aplican **solo a los menús deslizantes** (Menú Contextual / M
 
 **Configuración → Escritorio → Dirección del Submenú**
 
-Cuando el menú deslizante se muestra como una barra lateral fija en el escritorio, los submenús pueden abrirse en 4 direcciones:
+Cuando el Hamburger Menu se muestra como una barra lateral fija en el escritorio, los submenús pueden abrirse en 4 direcciones:
 
 | Valor | El submenú se abre hacia |
 |---|---|

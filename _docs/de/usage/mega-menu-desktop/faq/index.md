@@ -1,5 +1,5 @@
 ---
-description: Zwei Einstellungen halten Ihr Desktop Mega Menu davon ab, sich auf eine zweite Zeile umzubrechen oder zu früh auf Mobilgeräte zu wechseln, und eine zeigt es auf Mobilgeräten als Slide-Menü an.
+description: Zwei Einstellungen halten Ihr Desktop Mega Menu davon ab, sich auf eine zweite Zeile umzubrechen oder zu früh auf Mobilgeräte zu wechseln, und eine zeigt es auf Mobilgeräten als Hamburger Menu an.
 lang: de
 layout: default
 permalink: /de/docs/usage/mega-menu-desktop/faq/
@@ -81,7 +81,7 @@ Standardmäßig schaltet jeder Bildschirm, der schmäler als 768px ist, das gesa
   <text x="76" y="160" font-size="11" fill="#6b7280">Show navigation arrows when the menu overflows</text>
   <rect x="520" y="130" width="40" height="22" rx="11" fill="#1a7a4f"/>
   <circle cx="550" cy="141" r="9" fill="#fff"/>
-  <text x="40" y="188" font-size="11" fill="#6b7280">Both cards only appear for a Desktop Mega Menu — not Tabbar, FAB, Slide, or Mobile Mega Menu.</text>
+  <text x="40" y="188" font-size="11" fill="#6b7280">Both cards only appear for a Desktop Mega Menu — not Bottom Tab Bar, Floating Button, Hamburger Menu, or Top Tab Bar.</text>
 </svg>
 
 </div>
@@ -124,11 +124,11 @@ Beispiel: breakpoint = `600` mit eingeschalteter Menü-Overflow-Navigation:
 | 600px – 768px | Desktop Mega Menu, Pfeilschaltfläche hält Elemente in einer Reihe |
 | Über 768px | Desktop Mega Menu, Standardverhalten |
 
-Diese beiden Einstellungen sind unabhängig und beeinflussen nur das Desktop Mega Menu – nicht Tabbar, FAB, Slide-Menü oder Mobile Mega Menu.
+Diese beiden Einstellungen sind unabhängig und beeinflussen nur das Desktop Mega Menu – nicht Bottom Tab Bar, Floating Button, Hamburger Menu oder Top Tab Bar.
 
 ***
 
-#### Frage 2: Wie kann ich mein Desktop Mega Menu auf Mobilgeräten als Slide-Menü anzeigen?
+#### Frage 2: Wie kann ich mein Desktop Mega Menu auf Mobilgeräten als Hamburger Menu anzeigen?
 
 Manchmal möchten Sie den klassischen responsive Ansatz: Erstellen Sie ein Desktop Mega Menu und lassen Sie es auf Mobilgeräten automatisch in ein Slide-(Hamburger-)Menü einklappen, anstatt ein separates Mobilmenü von Grund auf zu erstellen.
 
@@ -143,13 +143,13 @@ Manchmal möchten Sie den klassischen responsive Ansatz: Erstellen Sie ein Deskt
 </div>
 </div>
 
-Für die Hauptnavigation eines Shops ist ein von Anfang an für Mobilgeräte gestaltetes Menü – ein dediziertes Slide-, Grid- oder TabBar-Menü – normalerweise die zusätzliche Wartung wert.
+Für die Hauptnavigation eines Shops ist ein von Anfang an für Mobilgeräte gestaltetes Menü – ein dediziertes Slide-, Grid- oder Bottom Tab Bar – normalerweise die zusätzliche Wartung wert.
 
-> Mittelweg: Spiegeln Sie das Desktop Mega Menu mit `Smart responsive` (Schritte unten) in ein Slide-Menü, und fügen Sie ein TabBar-Element hinzu, das es direkt öffnet. Legen Sie das Feld `Link To` des Elements auf `open:NaviMenu(SF-xxxxxxxxxx)` fest (Business / Elite) – mit der Embed-ID des Slide-Menüs – damit mobile Besucher einen echten Einstiegspunkt in der unteren Leiste bekommen, anstatt eines versteckten Hamburger-Symbols.
+> Mittelweg: Spiegeln Sie das Desktop Mega Menu mit `Smart responsive` (Schritte unten) in ein Hamburger Menu, und fügen Sie ein Bottom Tab Bar-Element hinzu, das es direkt öffnet. Legen Sie das Feld `Link To` des Elements auf `open:NaviMenu(SF-xxxxxxxxxx)` fest (Business / Elite) – mit der Embed-ID des Hamburger Menus – damit mobile Besucher einen echten Einstiegspunkt in der unteren Leiste bekommen, anstatt eines versteckten Hamburger-Symbols.
 
 ##### Richten Sie Smart responsive ein
 
-Öffnen Sie Ihr Desktop Mega Menu → `Setting → Mobile` → Karte `Smart responsive`. Es bettet einen Live-Verweis dieses Menüs in ein Slide-Menü ein – Sie bearbeiten den Inhalt hier nur noch, und die mobile Version wird automatisch aktualisiert.
+Öffnen Sie Ihr Desktop Mega Menu → `Setting → Mobile` → Karte `Smart responsive`. Es bettet einen Live-Verweis dieses Menüs in ein Hamburger Menu ein – Sie bearbeiten den Inhalt hier nur noch, und die mobile Version wird automatisch aktualisiert.
 
 <div align="center">
 
@@ -174,7 +174,7 @@ Für die Hauptnavigation eines Shops ist ein von Anfang an für Mobilgeräte ges
   <text x="315" y="172" font-size="10" text-anchor="middle" fill="#6b7280">Smart</text>
   <text x="315" y="184" font-size="10" text-anchor="middle" fill="#6b7280">responsive</text>
 
-  <text x="360" y="20" font-size="13" font-weight="600" fill="#1a1d21">Slide menu — flattened to 1 column</text>
+  <text x="360" y="20" font-size="13" font-weight="600" fill="#1a1d21">Hamburger Menu — flattened to 1 column</text>
   <rect x="360" y="30" width="130" height="250" rx="16" fill="#1a1d21"/>
   <rect x="368" y="42" width="114" height="226" rx="4" fill="#fff"/>
   <text x="425" y="60" font-size="10.5" font-weight="600" text-anchor="middle" fill="#1a1d21">Collections</text>
@@ -193,13 +193,13 @@ Für die Hauptnavigation eines Shops ist ein von Anfang an für Mobilgeräte ges
 </div>
 
 1. Klicken Sie auf `Copy embed item`, um diese Menüelementvorlage zu kopieren.
-2. Fügen Sie es auf `level 1` eines vorhandenen Slide-Menüs ein – oder erstellen Sie zuerst eines, wenn Sie noch keines haben.
+2. Fügen Sie es auf `level 1` eines vorhandenen Hamburger Menus ein – oder erstellen Sie zuerst eines, wenn Sie noch keines haben.
 
 Layouts mit mehreren Spalten werden automatisch vereinfacht: Spalten werden zu einer vertikalen Liste, Spaltentitel werden gelöscht, und eine Trennlinie wird eingefügt, wo es früher separate Spalten gab – damit Besucher jeden Link in einem Tap anstelle von zwei erreichen.
 
-Nach der Einbettung zeigt die Karte `This menu already shows on mobile` mit direktem Link zum Slide-Menü an, damit Sie es jederzeit überprüfen können.
+Nach der Einbettung zeigt die Karte `This menu already shows on mobile` mit direktem Link zum Hamburger Menu an, damit Sie es jederzeit überprüfen können.
 
 ##### Verfeinern Sie die mobile Kopie
 
 - **Desktop-Elemente ausblenden.** Öffnen Sie das Element auf dem Desktop Mega Menu → `Visibility` → schalten Sie `Exclude when embedded` ein. Es bleibt auf dem Desktop und verschwindet nur aus der mobilen Kopie.
-- **Nur mobile Elemente hinzufügen.** Das Slide-Menü ist nicht auf das beschränkt, was die Referenz einbringt – fügen Sie normale Elemente der Ebene 1 direkt neben dem eingebetteten ein für Dinge, die die Desktop-Leiste nicht benötigt: eine Anruf-/WhatsApp-Schaltfläche, Öffnungszeiten, ein Sprachschalter oder Links, die normalerweise in der Theme-Kopf- oder Fußzeile angezeigt werden. Diese befinden sich direkt im Slide-Menü und berühren die Desktop-Version überhaupt nicht.
+- **Nur mobile Elemente hinzufügen.** Das Hamburger Menu ist nicht auf das beschränkt, was die Referenz einbringt – fügen Sie normale Elemente der Ebene 1 direkt neben dem eingebetteten ein für Dinge, die die Desktop-Leiste nicht benötigt: eine Anruf-/WhatsApp-Schaltfläche, Öffnungszeiten, ein Sprachschalter oder Links, die normalerweise in der Theme-Kopf- oder Fußzeile angezeigt werden. Diese befinden sich direkt im Hamburger Menu und berühren die Desktop-Version überhaupt nicht.

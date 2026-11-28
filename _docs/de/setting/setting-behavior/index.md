@@ -28,7 +28,7 @@ Gilt für alle Bewegungen im Menü (Öffnen von Untermenüs, Übergänge zwische
 
 ## Animationsstil
 
-Steuert, wie das Menü erscheint. Gilt nur für **Slide menu** und **Tabbar** — Mega Menu verwendet immer Fade.
+Steuert, wie das Menü erscheint. Gilt nur für **Hamburger Menu** und **Bottom Tab Bar** — Mega Menu verwendet immer Fade.
 
 | Option | Effekt |
 |---|---|
@@ -39,7 +39,7 @@ Steuert, wie das Menü erscheint. Gilt nur für **Slide menu** und **Tabbar** �
 
 ## Erweiterungseffekt
 
-Gilt nur für **Slide menu** — steuert, wie Untermenüs geöffnet werden.
+Gilt nur für **Hamburger Menu** — steuert, wie Untermenüs geöffnet werden.
 
 | Option | Effekt |
 |---|---|

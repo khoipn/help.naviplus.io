@@ -65,7 +65,7 @@ Répétez les étapes 3 et 4 jusqu'à ce que le menu vous convienne, puis clique
 
 ## Étude de cas — désencombrer une tab bar avec Claude
 
-**Contexte :** Une boutique a une Tab Bar désordonnée de 8 éléments et souhaite la réduire à 5 éléments et ajouter des icônes, tout en conservant tous les liens existants.
+**Contexte :** Une boutique a une Bottom Tab Bar désordonnée de 8 éléments et souhaite la réduire à 5 éléments et ajouter des icônes, tout en conservant tous les liens existants.
 
 1. **Sauvegardez :** ⋮ Plus → Backup / Restore → enregistrez une copie.
 2. **Étape 1 — Entraînez l'IA :** Ouvrez Claude (Opus 4.7), cliquez sur **Open training docs** dans Navi+, copiez tout, et collez-le dans Claude.
@@ -82,4 +82,4 @@ Répétez les étapes 3 et 4 jusqu'à ce que le menu vous convienne, puis clique
 5. **Étape 4 — Appliquez :** Claude renvoie un nouveau JSON. Copiez-le, collez-le dans la zone **Apply** de Navi+ → cliquez sur **Apply**.
 6. Vérifiez : 5 éléments, icônes complètes, liens d'origine intacts. Besoin d'autres ajustements ? Répétez les étapes 3 et 4. Satisfait ? Cliquez sur **Save**.
 
-**Résultat :** Une Tab Bar propre de 5 éléments avec icônes, tous les liens préservés — sans modifier chaque élément à la main.
+**Résultat :** Une Bottom Tab Bar propre de 5 éléments avec icônes, tous les liens préservés — sans modifier chaque élément à la main.

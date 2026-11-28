@@ -3,9 +3,9 @@ description: '- ¿Cómo usar?'
 lang: es
 layout: default
 permalink: /es/docs/usage/mega-menu-desktop/
-title: Mega Menu (desktop)
+title: Desktop Mega Menu
 ---
-# Mega Menu (desktop)
+# Desktop Mega Menu
 
 - [¿Cómo usar?](https://help.shopifas.com/manual/website/help.naviplus.io/usage/mega-menu-desktop/how-to-use.md "How to use?")
 - [Publicar en Shopify](https://help.shopifas.com/manual/website/help.naviplus.io/usage/mega-menu-desktop/publishing-on-shopify.md "Publishing on Shopify")

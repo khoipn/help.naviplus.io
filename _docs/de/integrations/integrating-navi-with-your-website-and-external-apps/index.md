@@ -39,12 +39,12 @@ Navi+ unterstützt Sie auch dabei, die Klassen- und Attributzuweisungen zu defin
 ### 4. Kommunikation zwischen Navi+-Menüs
 
 Von einem Navi+-Menüpunkt aus können Sie einen anderen Navi+-Slide-Menüpunkt mit der Syntax aufrufen: `open:NaviMenu.`\
-Mit dieser Syntax können Sie die Menüebenen unendlich erweitern, indem Sie Slide-Menüs andere Slide-Menüs aufrufen lassen.
+Mit dieser Syntax können Sie die Menüebenen unendlich erweitern, indem Sie Hamburger Menus andere Hamburger Menus aufrufen lassen.
 
-### 5. Öffnen eines Slide-Menüs von überall auf Ihrer Website
+### 5. Öffnen eines Hamburger Menus von überall auf Ihrer Website
 
-Mit Slide-Menüs können Sie zusätzlich zu deren Öffnung über Menüpunkte aus anderen Navi+-Menüs auch ein Navi+-Slide-Menü auslösen, indem Sie die JavaScript-Funktion aufrufen: `naviman.openNaviMenu()`.\
-Zum Beispiel: Erstellen Sie eine schwebende Schaltfläche mit HTML und CSS und weisen Sie ihrer Klickaktion zu, ein Navi+-Slide-Menü zu öffnen – Sie haben sofort ein professionell aussehendes Menü.
+Mit Hamburger Menus können Sie zusätzlich zu deren Öffnung über Menüpunkte aus anderen Navi+-Menüs auch ein Navi+-Hamburger Menu auslösen, indem Sie die JavaScript-Funktion aufrufen: `naviman.openNaviMenu()`.\
+Zum Beispiel: Erstellen Sie eine schwebende Schaltfläche mit HTML und CSS und weisen Sie ihrer Klickaktion zu, ein Navi+-Hamburger Menu zu öffnen – Sie haben sofort ein professionell aussehendes Menü.
 
 ### 6. Benutzeraktionen simulieren (Klick, Fokus, Scrollen usw.)
 

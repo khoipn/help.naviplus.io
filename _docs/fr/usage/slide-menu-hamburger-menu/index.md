@@ -3,9 +3,9 @@ description: '- Comment utiliser ?'
 lang: fr
 layout: default
 permalink: /fr/docs/usage/slide-menu-hamburger-menu/
-title: Menu latéral (Menu Hamburger)
+title: Hamburger Menu
 ---
-# Menu latéral (Menu Hamburger)
+# Hamburger Menu
 
 - [Comment utiliser ?](https://help.shopifas.com/manual/website/help.naviplus.io/usage/slide-menu-hamburger-menu/how-to-use.md "How to use?")
 - [Exemples de publication](https://help.shopifas.com/manual/website/help.naviplus.io/usage/slide-menu-hamburger-menu/publishing-examples.md "Publishing examples")

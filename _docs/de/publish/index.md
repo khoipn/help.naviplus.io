@@ -16,8 +16,8 @@ Der **Veröffentlichen**-Bereich steuert, wie Ihr Menü auf Ihrer Live-Website e
 | # | Thema | |
 |---|---|---|
 | 1 | Übersicht über Menütypen und Bereitstellungsmethoden | [Veröffentlichen Übersicht](/docs/publish/publish-overview/) |
-| 2 | Sticky / FAB — App-Einbettungen (Shopify) oder `<head>` (Global) | [Veröffentlichen Sticky](/docs/publish/publish-sticky/) |
-| 3 | Slide-Menü — triggerbasierte Aktivierung | [Veröffentlichen Slide](/docs/publish/publish-slide/) |
+| 2 | Sticky / Floating Button — App-Einbettungen (Shopify) oder `<head>` (Global) | [Veröffentlichen Sticky](/docs/publish/publish-sticky/) |
+| 3 | Hamburger Menu — triggerbasierte Aktivierung | [Veröffentlichen Slide](/docs/publish/publish-slide/) |
 | 4 | Abschnitt / Mega / Grid — Einfügen/Ersetzen und App-Block | [Veröffentlichen Abschnitt](/docs/publish/publish-section/) |
 | 5 | Nach Gerät und URL-Schlüsselwort filtern | [Veröffentlichen Filter](/docs/publish/publish-filter/) |
 | 6 | Geschwindigkeit und UX nach der Veröffentlichung optimieren | [Veröffentlichen Optimieren](/docs/publish/publish-optimize/) |
@@ -30,7 +30,7 @@ Der **Veröffentlichen**-Bereich steuert, wie Ihr Menü auf Ihrer Live-Website e
 Menütyp           Primäre Methode
 ────────────────────────────────────────────────────
 Sticky / TABBAR     App-Einbettungen (Shopify) / <head> (Global) + aktivieren
-Sticky / FAB        App-Einbettungen (Shopify) / <head> (Global) + aktivieren
+Sticky / Floating Button        App-Einbettungen (Shopify) / <head> (Global) + aktivieren
 Slide (CONTEXT)     App-Einbettungen / <head> + aktivieren + Trigger konfigurieren
 Abschnitt (Mega/Grid) Einfügen/Ersetzen (CSS-Selektor) oder App-Block (Shopify)
 ```

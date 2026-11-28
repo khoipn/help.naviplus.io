@@ -42,14 +42,14 @@ Après ces 4 étapes, Navi+ a été installé sur votre site web et est prêt à
 
 **Méthode 1 : Ouvrez ce menu à partir d'un autre élément de menu Navi+ en utilisant la syntaxe open:NaviMenu**
 
-Cette méthode vous permet d'ouvrir un menu déroulant lorsque l'utilisateur clique ou touche un élément de menu d'un autre menu Navi+ (par exemple : sur une tabbar, un FAB dans le coin inférieur de l'écran, ou un mega menu). Principaux objectifs de cette méthode :
+Cette méthode vous permet d'ouvrir un Hamburger Menu lorsque l'utilisateur clique ou touche un élément de menu d'un autre menu Navi+ (par exemple : sur une Bottom Tab Bar, un Floating Button dans le coin inférieur de l'écran, ou un Desktop Mega Menu). Principaux objectifs de cette méthode :
 
-<details><summary>Objectif 1 : Amélioration de la visibilité et de l'expérience utilisateur en affichant la carte du site complète dans le menu déroulant tout en restant facile d'accès.</summary>
-<p>Le menu déroulant est idéal pour afficher votre carte du site complète grâce à son grand espace et sa mise en page flexible, ce qui le rend parfait pour montrer l'ensemble du catalogue de produits, des liens vers des pages clés, des blogs, des outils de support, etc. Cependant, le menu déroulant est souvent moins visible par défaut. Pour améliorer la découvrabilité, vous pouvez utiliser un autre menu Navi+ (comme une tabbar) pour présenter vos liens les plus importants et reconnaissables, et placer un élément de menu mis en avant qui déclenche le menu déroulant. Cela garantit une meilleure visibilité et un engagement utilisateur pour le menu déroulant.</p>
+<details><summary>Objectif 1 : Amélioration de la visibilité et de l'expérience utilisateur en affichant la carte du site complète dans le Hamburger Menu tout en restant facile d'accès.</summary>
+<p>Le Hamburger Menu est idéal pour afficher votre carte du site complète grâce à son grand espace et sa mise en page flexible, ce qui le rend parfait pour montrer l'ensemble du catalogue de produits, des liens vers des pages clés, des blogs, des outils de support, etc. Cependant, le Hamburger Menu est souvent moins visible par défaut. Pour améliorer la découvrabilité, vous pouvez utiliser un autre menu Navi+ (comme une Bottom Tab Bar) pour présenter vos liens les plus importants et reconnaissables, et placer un élément de menu mis en avant qui déclenche le Hamburger Menu. Cela garantit une meilleure visibilité et un engagement utilisateur pour le Hamburger Menu.</p>
 </details>
 
 <details><summary>Objectif 2 : <strong>Profondeur de menu illimitée avec une structure de menu large et flexible (Uniquement Navi+)</strong></summary>
-<p>Au lieu d'afficher une fenêtre contextuelle avec un espace limité lorsqu'un élément de menu est cliqué, vous pouvez ouvrir un autre menu déroulant avec trois niveaux et plusieurs façons de présenter l'information. Cela peut être répété pour d'autres éléments de menu—ou même pour le même menu déroulant—vous permettant de créer une profondeur pratiquement illimitée pour vos menus Navi+.</p>
+<p>Au lieu d'afficher une fenêtre contextuelle avec un espace limité lorsqu'un élément de menu est cliqué, vous pouvez ouvrir un autre Hamburger Menu avec trois niveaux et plusieurs façons de présenter l'information. Cela peut être répété pour d'autres éléments de menu—ou même pour le même Hamburger Menu—vous permettant de créer une profondeur pratiquement illimitée pour vos menus Navi+.</p>
 </details>
 
 **Méthode 2 : Lorsqu'un élément UI (défini par un sélecteur CSS tel que #id
@@ -57,12 +57,12 @@ _of
 _element ou .class
 _name) est cliqué ou touché, ce menu sera affiché.**
 
-C'est sans doute la meilleure et la plus couramment utilisée méthode avec le Slide Menu.\
+C'est sans doute la meilleure et la plus couramment utilisée méthode avec le Hamburger Menu.\
 Dans ce guide, nous nous concentrerons sur le remplacement du menu hamburger par défaut du site web sur mobile.\
 Vous pouvez également appliquer cette méthode de manière créative en trouvant et en utilisant d'autres sélecteurs CSS pour déclencher le menu.
 
-<details><summary>Comment remplacer le menu hamburger par défaut de votre site web par le Navi+ Slide Menu (<strong>Guide populaire) ?</strong></summary>
-<p>Sur la plupart des sites Shopify, le menu hamburger par défaut est généré à partir de la version bureau via un design réactif. En conséquence, il est généralement très simple, a une profondeur faible, et manque de support pour les icônes, les images, ou les mises en page avancées. Le remplacer par un Navi+ Slide Menu est un choix courant et pratique pour tirer parti des fonctionnalités avancées de Navi+.</p>
+<details><summary>Comment remplacer le menu hamburger par défaut de votre site web par le Navi+ Hamburger Menu (<strong>Guide populaire) ?</strong></summary>
+<p>Sur la plupart des sites Shopify, le menu hamburger par défaut est généré à partir de la version bureau via un design réactif. En conséquence, il est généralement très simple, a une profondeur faible, et manque de support pour les icônes, les images, ou les mises en page avancées. Le remplacer par un Navi+ Hamburger Menu est un choix courant et pratique pour tirer parti des fonctionnalités avancées de Navi+.</p>
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2FIB9UqVXh9bL1z4AuHAQj%2FHelp.MenuTree.1.1.4.png?alt=media&#x26;token=1bef8174-8a59-4765-b2ea-e669c1d12fd6" alt=""><figcaption></figcaption></figure>
 
 <p>Pour ce faire, identifiez simplement le sélecteur CSS de l'icône du menu hamburger de votre site web et entrez-le dans la zone de texte. Nous avons déjà trouvé les sélecteurs CSS pour certains des thèmes les plus populaires pour vous, listés ci-dessous.</p>
@@ -101,9 +101,9 @@ Cependant, (1) cela vous aidera à comprendre l'idée principale, et (2) si vous
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2FLRuBf54qvUapZFUBiB6Z%2FHelp.MenuTree.1.4.9.png?alt=media&#x26;token=c885d99d-6566-4eb2-a780-6c75be5853b4" alt=""><figcaption></figcaption></figure>
 </details>
 
-#### 2.3. Important ! Optimisez la vitesse du menu déroulant, ajoutez un effet de chargement, et prévenez les menus dupliqués
+#### 2.3. Important ! Optimisez la vitesse du Hamburger Menu, ajoutez un effet de chargement, et prévenez les menus dupliqués
 
-Ce n'est pas quelque chose que vous devez corriger tout de suite, mais à long terme, c'est important pour l'expérience du menu déroulant créée par Navi+. Avant que Navi+ ne remplace complètement l'ancien menu déroulant, le menu original du thème est toujours actif. Pendant un bref moment—environ une demi-seconde—si un utilisateur charge le menu et appuie rapidement sur le bouton hamburger (un cas rare, mais toujours possible), l'ancien menu du thème peut apparaître et provoquer un glitch visuel.
+Ce n'est pas quelque chose que vous devez corriger tout de suite, mais à long terme, c'est important pour l'expérience du Hamburger Menu créée par Navi+. Avant que Navi+ ne remplace complètement l'ancien menu déroulant, le menu original du thème est toujours actif. Pendant un bref moment—environ une demi-seconde—si un utilisateur charge le menu et appuie rapidement sur le bouton hamburger (un cas rare, mais toujours possible), l'ancien menu du thème peut apparaître et provoquer un glitch visuel.
 
 <details><summary>Navi+ fournit une solution simple pour optimiser l'expérience utilisateur et la vitesse comme suit</summary>
 <p><strong>Pourquoi devez-vous faire cela ? Navi+ n'est-il pas déjà rapide ?</strong></p>
@@ -118,8 +118,8 @@ Ce n'est pas quelque chose que vous devez corriger tout de suite, mais à long t
 <hr />
 <h4>Quelle est ma solution ?</h4>
 <p>Actuellement, Navi+ a une haute priorité lors du chargement sur les sites Shopify. Cependant, il y a encore un certain délai. Nous allons aborder ces problèmes un par un ici :</p>
-<p><strong>Menu déroulant : Ajoutez un effet de chargement et verrouillez le sélecteur de déclenchement</strong></p>
-<p>Très simple : il suffit d'entrer le sélecteur CSS que vous utilisez pour le menu déroulant dans la section d'intégration de l'application Navi+ (voir l'image ci-dessous).</p>
+<p><strong>Hamburger Menu : Ajoutez un effet de chargement et verrouillez le sélecteur de déclenchement</strong></p>
+<p>Très simple : il suffit d'entrer le sélecteur CSS que vous utilisez pour le Hamburger Menu dans la section d'intégration de l'application Navi+ (voir l'image ci-dessous).</p>
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2FYlq4CLWLSuRLKnmYmBHj%2F1.1.png?alt=media&#x26;token=c806da22-bcf7-4bfe-b88c-b5e17d95803b" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2FEIocXFLDBcobQR68F7QI%2F1.2.png?alt=media&#x26;token=f7fc10da-d538-4e33-aa46-55b40223f417" alt=""><figcaption></figcaption></figure>
@@ -133,7 +133,7 @@ Ce n'est pas quelque chose que vous devez corriger tout de suite, mais à long t
 <li>Ne laissez aucun suffixe si vous souhaitez qu'il s'applique sur les deux plateformes.</li>
 </ul>
 <p><strong>Mise à jour : Aperçu instantané du squelette de chargement</strong></p>
-<p>Dès que l'utilisateur appuie sur le déclencheur alors que Navi+ charge encore, un tiroir squelette léger apparaît immédiatement — un panneau d'espace réservé avec des barres de scintillement animées — au lieu de laisser le tap sans retour visuel. Il s'efface automatiquement et cède la place au vrai Slide Menu dès que Navi+ termine de charger. Appuyer sur le bouton de fermeture ou sur le fond assombri annule l'appui en attente, pour que le menu ne s'ouvre pas soudainement par la suite.</p>
+<p>Dès que l'utilisateur appuie sur le déclencheur alors que Navi+ charge encore, un tiroir squelette léger apparaît immédiatement — un panneau d'espace réservé avec des barres de scintillement animées — au lieu de laisser le tap sans retour visuel. Il s'efface automatiquement et cède la place au vrai Hamburger Menu dès que Navi+ termine de charger. Appuyer sur le bouton de fermeture ou sur le fond assombri annule l'appui en attente, pour que le menu ne s'ouvre pas soudainement par la suite.</p>
 <p>Vous pouvez personnaliser l'apparence du squelette en ajoutant des options supplémentaires dans les mêmes parenthèses utilisées pour <strong>(M)</strong>/<strong>(D)</strong> ci-dessus, séparées par <code>|</code> :</p>
 <pre class="codehilite"><code>.your-hamburger-selector (Device:M,D | Color:#1a1a1a | Direction:left | Width:85%)
 </code></pre>

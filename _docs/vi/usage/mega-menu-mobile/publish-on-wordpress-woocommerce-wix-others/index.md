@@ -17,7 +17,7 @@ Trang này đề cập đến phương pháp **nhúng mã thủ công**, đây l
 
 ### 1. Nhúng Navi+ vào Trang Web của Bạn
 
-Phương pháp triển khai này phù hợp cho tất cả các loại menu mà Navi+ hiện hỗ trợ, bao gồm: Tabbar, Mega menu, Slide menu, FAB, và Grid menu. Mã này chỉ cần được sử dụng một lần cho tất cả các menu.
+Phương pháp triển khai này phù hợp cho tất cả các loại menu mà Navi+ hiện hỗ trợ, bao gồm: Bottom Tab Bar, Mega menu, Hamburger Menu, Floating Button, và Category Grid. Mã này chỉ cần được sử dụng một lần cho tất cả các menu.
 
 ```html
 <!-- Chèn mã này vào <head> của trang web. (c) naviplus.io -->

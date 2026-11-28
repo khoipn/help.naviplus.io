@@ -66,6 +66,6 @@ Kích hoạt **Thêm Huy hiệu** để hiển thị một chấm huy hiệu nh�
 
 Kích hoạt **"Hiển thị huy hiệu (+n) khi có sản phẩm trong giỏ hàng"** để tự động hiển thị số lượng sản phẩm trong giỏ hàng.
 
-Hoàn hảo cho một mục Giỏ hàng trong Tab Bar:
+Hoàn hảo cho một mục Giỏ hàng trong Bottom Tab Bar:
 - Giỏ hàng trống → huy hiệu ẩn.
 - 3 sản phẩm trong giỏ hàng → huy hiệu hiển thị **3**.

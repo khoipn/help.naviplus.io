@@ -2,7 +2,7 @@ lang_name: "中文"
 lang_flag: "🇨🇳"
 
 site_title: "Navi+ Help — 打造提升转化率的 AI 菜单指南"
-site_description: "分步指南，帮助构建将访客转化为买家的 AI 菜单 — 适用于 Shopify、WordPress、Wix 的 Mega Menu、Tab Bar、Slide Menu。"
+site_description: "分步指南，帮助构建将访客转化为买家的 AI 菜单 — 适用于 Shopify、WordPress、Wix 的 Mega Menu、Hamburger Menu、Bottom Tab Bar 等 10+ 种菜单类型。"
 
 lang_switcher: "语言"
 
@@ -45,8 +45,8 @@ nav_guide:
   publish_overview: "发布概览"
   publish_filter: "如何按设备或URL过滤"
   publish_section: "如何配置大型菜单部分"
-  publish_slide: "如何设置滑动菜单"
-  publish_sticky: "如何设置固定菜单和FAB"
+  publish_slide: "如何设置 Hamburger Menu"
+  publish_sticky: "如何设置 Bottom Tab Bar 和 Floating Button"
   developers: "开发者文档"
   dev_custom_css: "自定义CSS与开发"
   dev_write_css: "如何在Navi+中编写正确的CSS"

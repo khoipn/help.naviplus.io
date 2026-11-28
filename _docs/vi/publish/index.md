@@ -16,7 +16,7 @@ Phần **Xuất bản** kiểm soát cách menu của bạn xuất hiện trên 
 | # | Chủ đề | |
 |---|---|---|
 | 1 | Tổng quan về các loại menu và phương thức triển khai | [Tổng quan Xuất bản](/docs/publish/publish-overview/) |
-| 2 | Sticky / FAB — Nhúng ứng dụng (Shopify) hoặc `<head>` (Toàn cầu) | [Xuất bản Sticky](/docs/publish/publish-sticky/) |
+| 2 | Sticky / Floating Button — Nhúng ứng dụng (Shopify) hoặc `<head>` (Toàn cầu) | [Xuất bản Sticky](/docs/publish/publish-sticky/) |
 | 3 | Menu trượt — kích hoạt dựa trên kích hoạt | [Xuất bản Slide](/docs/publish/publish-slide/) |
 | 4 | Phần / Mega / Lưới — Chèn/Thay thế và Khối ứng dụng | [Xuất bản Section](/docs/publish/publish-section/) |
 | 5 | Lọc theo thiết bị và từ khóa URL | [Xuất bản Filter](/docs/publish/publish-filter/) |
@@ -30,7 +30,7 @@ Phần **Xuất bản** kiểm soát cách menu của bạn xuất hiện trên 
 Loại menu           Phương thức chính
 ────────────────────────────────────────────────────
 Sticky / TABBAR     Nhúng ứng dụng (Shopify) / <head> (Toàn cầu) + bật công tắc
-Sticky / FAB        Nhúng ứng dụng (Shopify) / <head> (Toàn cầu) + bật công tắc
+Sticky / Floating Button        Nhúng ứng dụng (Shopify) / <head> (Toàn cầu) + bật công tắc
 Slide (CONTEXT)     Nhúng ứng dụng / <head> + bật công tắc + cấu hình kích hoạt
 Phần (Mega/Lưới) Chèn/Thay thế (CSS Selector) hoặc Khối ứng dụng (Shopify)
 ```

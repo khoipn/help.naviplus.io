@@ -66,15 +66,15 @@ open:NaviMenu(ABC123)
 Cần **gói Business hoặc cao hơn** (cần 2+ menu).
 
 **Di động — các trường hợp sử dụng phổ biến:**
-- Một Tabbar với mục đầu tiên như "☰ Menu" mở menu Slide — **cài đặt phổ biến nhất**
-- Một menu FAB & Hỗ trợ với một mục duy nhất mở menu Slide
+- Một Bottom Tab Bar với mục đầu tiên như "☰ Menu" mở menu Slide — **cài đặt phổ biến nhất**
+- Một menu Floating Button & Hỗ trợ với một mục duy nhất mở menu Slide
 - Một menu Mega di động với một mục "☰ Menu" dưới tiêu đề
 
 **Máy tính để bàn — các trường hợp sử dụng phổ biến:**
 - Một menu Mega máy tính để bàn với một mục "☰ Menu" — giữ trải nghiệm nhất quán với di động
 - Một menu Mega máy tính để bàn với một mục duy nhất "☰" đặt trước logo — phản chiếu hamburger di động trên máy tính để bàn (cần một số CSS; [liên hệ với chúng tôi](mailto:support@naviplus.io) nếu bạn cần trợ giúp)
-- Một menu FAB & Hỗ trợ với một mục duy nhất mở menu Slide
-- Một Tabbar với một mục "☰ Menu"
+- Một menu Floating Button & Hỗ trợ với một mục duy nhất mở menu Slide
+- Một Bottom Tab Bar với một mục "☰ Menu"
 
 ---
 

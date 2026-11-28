@@ -3,9 +3,9 @@ description: '- Cách sử dụng?'
 lang: vi
 layout: default
 permalink: /vi/docs/usage/tabbar-bottom-navigation/
-title: Tabbar (Bottom Navigation)
+title: Bottom Tab Bar
 ---
-# Tabbar (Bottom Navigation)
+# Bottom Tab Bar
 
 - [Cách sử dụng?](https://help.shopifas.com/manual/website/help.naviplus.io/usage/tabbar-bottom-navigation/how-to-use.md "How to use?")
 - [Xuất bản trên Shopify](https://help.shopifas.com/manual/website/help.naviplus.io/usage/tabbar-bottom-navigation/publishing-on-shopify.md "Publishing on Shopify")

@@ -17,7 +17,7 @@ Cette page couvre la méthode **d'intégration de script manuelle**, qui est le 
 
 ### 1. Intégrer Navi+ sur Votre Site Web
 
-Cette méthode d'implémentation convient à tous les types de menus que Navi+ prend actuellement en charge, y compris : Tabbar, Mega menu, Slide menu, FAB, et Grid menu. Ce code n'a besoin d'être utilisé qu'une seule fois pour tous les menus.
+Cette méthode d'implémentation convient à tous les types de menus que Navi+ prend actuellement en charge, y compris : Bottom Tab Bar, Desktop Mega Menu, Hamburger Menu, Floating Button, et Category Grid. Ce code n'a besoin d'être utilisé qu'une seule fois pour tous les menus.
 
 ```html
 <!-- Insérez ce code dans le <head> du site Web. (c) naviplus.io -->
@@ -201,7 +201,7 @@ Ceci est utile lorsque vous souhaitez que le Menu Grid n'apparaisse que sur cert
 
 ### 3. Insérer un Menu Navi+ à Tout Moment sur Votre Site Web
 
-Le code ci-dessous peut être utilisé plusieurs fois sur un site Web avec différentes informations d'insertion (en particulier l'**ID Embarqué**, tel que SF-123456789). Lorsque le site Web est rendu, le menu sera déployé et affiché à la position où le code est inséré lorsque les conditions sont remplies. Ce type de menu convient à : Mega menu, Grid, etc.
+Le code ci-dessous peut être utilisé plusieurs fois sur un site Web avec différentes informations d'insertion (en particulier l'**ID Embarqué**, tel que SF-123456789). Lorsque le site Web est rendu, le menu sera déployé et affiché à la position où le code est inséré lorsque les conditions sont remplies. Ce type de menu convient à : Desktop Mega Menu, Category Grid, etc.
 
 ```html
 <!-- Insérez le code où le menu SF-123456789 apparaît. (c) naviplus.io -->

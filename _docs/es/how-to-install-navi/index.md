@@ -24,9 +24,9 @@ title: Instalar Navi+
 
 Navi+ utiliza **tres métodos de despliegue diferentes** dependiendo del tipo de menú. Comprender esto de antemano ahorra tiempo durante la configuración.
 
-### 1. Menús flotantes — Tab Bar & FAB
+### 1. Menús flotantes — Bottom Tab Bar & Floating Button
 
-Tab Bar y FAB son **menús adhesivos** que flotan en la parte superior de tu página en una posición fija. Nunca se desplazan.
+Bottom Tab Bar y Floating Button son **menús adhesivos** que flotan en la parte superior de tu página en una posición fija. Nunca se desplazan.
 
 <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:0.75rem;margin:1.25rem 0">
   <div style="background:#fff;border:1px solid var(--color-border);border-radius:var(--radius-md);padding:0.875rem 1rem">
@@ -45,9 +45,9 @@ Tab Bar y FAB son **menús adhesivos** que flotan en la parte superior de tu pá
 
 **Un caso de uso común:** consolidar otros elementos flotantes — WhatsApp, Crisp, Messenger, widgets de chat en vivo — en elementos de menú de Navi+. Esto libera espacio en la pantalla y elimina el desorden de múltiples íconos flotantes apilados unos sobre otros.
 
-### 2. Menús posicionados — Mega Menu & Grid Menu
+### 2. Menús posicionados — Mega Menu & Category Grid
 
-Mega Menu y Grid Menu necesitan ser **colocados en una ubicación específica** en tu página. Hay varias formas de hacerlo:
+Mega Menu y Category Grid necesitan ser **colocados en una ubicación específica** en tu página. Hay varias formas de hacerlo:
 
 <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:0.75rem;margin:1.25rem 0">
   <div style="background:#fff;border:1px solid var(--color-border);border-radius:var(--radius-md);padding:0.875rem 1rem">
@@ -66,9 +66,9 @@ Mega Menu y Grid Menu necesitan ser **colocados en una ubicación específica** 
 
 > **Selector CSS** es una forma de identificar cualquier punto en una página web — es cómo los navegadores apuntan a elementos específicos. Navi+ lo utiliza para saber exactamente dónde inyectar tu menú. No necesitas escribir CSS tú mismo; Navi+ tiene un selector visual que encuentra el selector por ti.
 
-### 3. Menús activados — Slide Menu
+### 3. Menús activados — Hamburger Menu
 
-Slide Menu **no aparece por sí solo**. Se mantiene oculto hasta que algo lo activa:
+Hamburger Menu **no aparece por sí solo**. Se mantiene oculto hasta que algo lo activa:
 
 <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:0.75rem;margin:1.25rem 0">
   <div style="background:#fff;border:1px solid var(--color-border);border-radius:var(--radius-md);padding:0.875rem 1rem">
@@ -81,11 +81,11 @@ Slide Menu **no aparece por sí solo**. Se mantiene oculto hasta que algo lo act
   </div>
   <div style="background:#fff;border:1px solid var(--color-border);border-radius:var(--radius-md);padding:0.875rem 1rem">
     <div style="font-size:1.4rem;margin-bottom:0.4rem">🔗</div>
-    <strong>Otro menú de Navi+</strong><br>Un elemento de Tab Bar o FAB que abre el Slide Menu al hacer clic
+    <strong>Otro menú de Navi+</strong><br>Un elemento de Bottom Tab Bar o Floating Button que abre el Hamburger Menu al hacer clic
   </div>
 </div>
 
-Esto hace que Slide Menu sea flexible — puede reemplazar tu navegación existente sin agregar visualmente nada nuevo a la página.
+Esto hace que Hamburger Menu sea flexible — puede reemplazar tu navegación existente sin agregar visualmente nada nuevo a la página.
 
 ---
 

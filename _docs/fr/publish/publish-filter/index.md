@@ -22,7 +22,7 @@ Deux commutateurs en haut de la modal de publication :
 | **Afficher le menu sur mobile** | Activé | Afficher le menu sur les appareils mobiles |
 | **Afficher le menu sur desktop** | Désactivé | Afficher le menu sur les appareils desktop |
 
-Certains types de menus désactivent l'un de ces commutateurs — par exemple, le Mega Menu Desktop désactive le commutateur mobile.
+Certains types de menus désactivent l'un de ces commutateurs — par exemple, le Desktop Mega Menu désactive le commutateur mobile.
 
 ---
 
@@ -48,7 +48,7 @@ Configuré séparément pour mobile et desktop.
 
 ---
 
-### Position de l'écran (Collant / Tabbar uniquement)
+### Position de l'écran (Collant / Bottom Tab Bar uniquement)
 
 Choisissez une position à partir d'un sélecteur de boutons radio avec des illustrations visuelles.
 

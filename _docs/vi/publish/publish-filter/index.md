@@ -48,7 +48,7 @@ Một số loại menu vô hiệu hóa một trong những công tắc này — 
 
 ---
 
-### Vị trí màn hình (Chỉ Sticky / Tabbar)
+### Vị trí màn hình (Chỉ Sticky / Bottom Tab Bar)
 
 Chọn một vị trí từ bộ chọn nút radio với hình minh họa trực quan.
 

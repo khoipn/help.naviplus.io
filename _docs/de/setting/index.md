@@ -27,4 +27,4 @@ Der **Einstellungs**-Bereich steuert, wie Ihr Menü **funktioniert** und **angez
 - **Verhalten** — Animationsgeschwindigkeit, Erweiterungsstil, Touch-Feedback
 - **Layout** — Padding/Margin, z-Index, Breite des Untermenüs
 - **Anzeigeregeln** — Anzeigen nach URL-Schlüsselwort, Gerät, Shopify-Seitentyp
-- **Slide** — Richtung, Breite, Schaltfläche zum Schließen *(Nur Slide-Menü)*
+- **Slide** — Richtung, Breite, Schaltfläche zum Schließen *(Nur Hamburger Menu)*

@@ -11,18 +11,18 @@ Navi+ hat zwei Veröffentlichungsmodi – **sticky** und **section** – und das
 
 | Menütetyp | Modus | Wo es erscheint |
 | --- | --- | --- |
-| Tab Bar | Sticky | An das Ansichtsfenster angeheftet, siteweit |
-| FAB | Sticky | Schwebende Schaltfläche, siteweit |
-| Slide Menu | Sticky / kontextuell | Ausgelöst durch Antippen eines beliebigen Elements |
-| Mega Menu (Desktop) | Section | An der Stelle, an der Sie es einfügen |
-| Mega Menu (Mobile) | Section | An der Stelle, an der Sie es einfügen |
-| Grid Menu | Section | An der Stelle, an der Sie es einfügen |
+| Bottom Tab Bar | Sticky | An das Ansichtsfenster angeheftet, siteweit |
+| Floating Button | Sticky | Schwebende Schaltfläche, siteweit |
+| Hamburger Menu | Sticky / kontextuell | Ausgelöst durch Antippen eines beliebigen Elements |
+| Desktop Mega Menu | Section | An der Stelle, an der Sie es einfügen |
+| Top Tab Bar | Section | An der Stelle, an der Sie es einfügen |
+| Category Grid | Section | An der Stelle, an der Sie es einfügen |
 
 Siehe [Publish overview]({{ site.baseurl }}/docs/publish/publish-overview/) für den vollständigen Vergleich von sticky und section.
 
 ---
 
-## Sticky Menüs – Tab Bar, FAB, Slide
+## Sticky Menüs – Bottom Tab Bar, Floating Button, Hamburger Menu
 
 Mit dem installierten Plugin und Ihrem ersten Menü, das gespeichert ist, werden Sticky Menüs, die im Editor als **Published** markiert sind, automatisch auf jeder Seite Ihrer Website gerendert.
 

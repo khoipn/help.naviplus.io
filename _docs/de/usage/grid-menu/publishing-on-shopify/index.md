@@ -62,10 +62,10 @@ Schritt 2: Aktivieren Sie den Schalter "Menü veröffentlichen durch Einfügen/E
 
 Schritt 3: Geben Sie Ihren CSS-Selector ein und wählen Sie eine der drei Veröffentlichungsoptionen unten aus.
 
-<details><summary>Option 1: Vorher einfügen (am häufigsten für Grid-Menü)</summary>
+<details><summary>Option 1: Vorher einfügen (am häufigsten für Category Grid)</summary>
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2FFdsoRiQZP0I26RofqljL%2FHelp.MenuTree.1.4.2.png?alt=media&#x26;token=51fec431-31e7-4bce-8c22-50a84664ee65" alt=""><figcaption></figcaption></figure>
 <p>Fügt das Navi+-Menü sofort <strong>vor</strong> dem ausgewählten Element ein.</p>
-<p><strong>Beispiel:</strong> CSS-Selector <code>main</code> → das Grid-Menü erscheint über dem Hauptinhalt der Seite.</p>
+<p><strong>Beispiel:</strong> CSS-Selector <code>main</code> → das Category Grid erscheint über dem Hauptinhalt der Seite.</p>
 <p>Häufige CSS-Selectoren für Shopify-Themes (Dawn, Sense, Savor, Horizon):</p>
 <ul>
 <li><code>main</code> — die meisten Shopify-Themes</li>
@@ -76,7 +76,7 @@ Schritt 3: Geben Sie Ihren CSS-Selector ein und wählen Sie eine der drei Veröf
 
 <details><summary>Option 2: Nachher einfügen</summary>
 <p>Fügt das Navi+-Menü sofort <strong>nach</strong> dem ausgewählten Element ein.</p>
-<p><strong>Beispiel:</strong> CSS-Selector <code>header</code> → das Grid-Menü erscheint direkt unter dem Header.</p>
+<p><strong>Beispiel:</strong> CSS-Selector <code>header</code> → das Category Grid erscheint direkt unter dem Header.</p>
 <p>Häufige CSS-Selectoren für Shopify-Themes (Dawn, Sense, Savor, Horizon):</p>
 <ul>
 <li><code>header</code> — die meisten Shopify-Themes</li>
@@ -86,7 +86,7 @@ Schritt 3: Geben Sie Ihren CSS-Selector ein und wählen Sie eine der drei Veröf
 </details>
 
 <details><summary>Option 3: Ersetzen</summary>
-<p>In den meisten Shopify-Stores gibt es kein integriertes Grid-Menü-Element, das ersetzt werden kann. Vorher einfügen <code>main</code> ist der empfohlene Ansatz.</p>
+<p>In den meisten Shopify-Stores gibt es kein integriertes Category Grid-Element, das ersetzt werden kann. Vorher einfügen <code>main</code> ist der empfohlene Ansatz.</p>
 <p>Wenn Ihr Theme jedoch ein gitterartiges Element hat, das Sie ersetzen möchten, verwenden Sie <a href="/docs/usage/debug-mode-find-css-selectors/">Debug-Modus</a> oder <a href="/docs/usage/general/find-css-selector/">Browser-Entwicklertools</a>, um seinen Selector zu finden.</p>
 </details>
 
@@ -113,7 +113,7 @@ Kopieren Sie die Einbettungs-ID dieses Menüs und fügen Sie sie dann in den Blo
 
 <details><summary>Leitfaden zum Hinzufügen dieses Menüs als Abschnitt/Block im Shopify-Theme</summary>
 <p>Unten finden Sie einen detaillierten Leitfaden zum Einfügen eines Navi+-Menüs als Abschnitt/Block in Ihr Shopify-Theme. Diese Methode ermöglicht es Ihnen, das Menü auf eine standardmäßige, von Shopify unterstützte Weise hinzuzufügen, obwohl sie nicht so flexibel ist wie die anderen von Navi+ bereitgestellten Methoden.</p>
-<p>Diese Methode gilt für <strong>Mega Menüs</strong> und <strong>Grid Menüs</strong>. Sie <strong>GILT NICHT</strong> für <strong>Tabbar</strong>, <strong>FAB</strong> oder <strong>Slide Menüs</strong>.</p>
+<p>Diese Methode gilt für <strong>Mega Menüs</strong> und <strong>Category Grids</strong>. Sie <strong>GILT NICHT</strong> für <strong>Bottom Tab Bar</strong>, <strong>Floating Button</strong> oder <strong>Hamburger Menus</strong>.</p>
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2FcdnKqInMqe14B9NBOTqr%2FHelp.MenuTree.1.1.7.png?alt=media&#x26;token=dcac5183-9433-4a11-bf2e-6508101ab089" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2FF5RAjnmtKv4kXRhIMxaV%2FHelp.MenuTree.1.1.8.png?alt=media&#x26;token=8eb3748c-16c6-4508-aebe-781d00c2a8d0" alt=""><figcaption></figcaption></figure>

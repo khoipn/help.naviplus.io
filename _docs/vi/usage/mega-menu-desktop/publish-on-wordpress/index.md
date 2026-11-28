@@ -1,5 +1,5 @@
 ---
-description: Publish a Navi+ Mega Menu (Desktop) on WordPress with the Navi+ plugin. Place it in any post, page, widget, or page builder using the [naviwp embed_id="..."] shortcode or the Gutenberg block.
+description: Publish a Navi+ Desktop Mega Menu on WordPress with the Navi+ plugin. Place it in any post, page, widget, or page builder using the [naviwp embed_id="..."] shortcode or the Gutenberg block.
 lang: vi
 layout: default
 permalink: /vi/docs/usage/mega-menu-desktop/publish-on-wordpress/
@@ -7,7 +7,7 @@ title: Xuất bản trên WordPress
 ---
 # Xuất bản trên WordPress
 
-A **Mega Menu (Desktop)** is a **section** menu — nó không gắn vào viewport, nó hiển thị tại vị trí chính xác trên trang mà bạn nhúng nó (thường là tiêu đề trang web). Trên WordPress, plugin Navi+ nhúng nó qua shortcode hoặc khối Gutenberg — bạn không bao giờ chỉnh sửa tệp theme.
+A **Desktop Mega Menu** is a **section** menu — nó không gắn vào viewport, nó hiển thị tại vị trí chính xác trên trang mà bạn nhúng nó (thường là tiêu đề trang web). Trên WordPress, plugin Navi+ nhúng nó qua shortcode hoặc khối Gutenberg — bạn không bao giờ chỉnh sửa tệp theme.
 
 > Các nền tảng khác (Wix, Squarespace, Webflow, các trang tùy chỉnh): xem [Publish on Wix / Squarespace / Others]({{ site.baseurl }}/docs/usage/mega-menu-desktop/publish-on-wordpress-woocommerce-wix-others/).
 
@@ -16,7 +16,7 @@ A **Mega Menu (Desktop)** is a **section** menu — nó không gắn vào viewpo
 ## Steps
 
 1. **Cài đặt plugin** — xem [Install the Navi+ plugin]({{ site.baseurl }}/docs/integrations/wordpress-woocommerce/install-plugin/).
-2. **Xây dựng Mega Menu** của bạn trong **Appearance → Naviplus Menu Builder**. Xem [Mega Menu (Desktop) — How to use]({{ site.baseurl }}/docs/usage/mega-menu-desktop/how-to-use/) để biết hướng dẫn thiết kế.
+2. **Xây dựng Mega Menu** của bạn trong **Appearance → Naviplus Menu Builder**. Xem [Desktop Mega Menu — How to use]({{ site.baseurl }}/docs/usage/mega-menu-desktop/how-to-use/) để biết hướng dẫn thiết kế.
 3. **Sao chép Embed ID** của menu (hiển thị trên bảng xuất bản — trông giống như `SF-123456789`).
 4. **Chèn menu** vào vị trí bạn muốn trên trang (phần tiếp theo).
 
@@ -119,9 +119,9 @@ Ví dụ: `header(D)` — chỉ chèn trên desktop.
 
 ## Các cân nhắc về di động
 
-Một Mega Menu trên desktop, theo định nghĩa, là một bố cục ưu tiên desktop. Trên các màn hình nhỏ, nó thường không nên hiển thị — kết hợp nó với một [Mega Menu (Mobile)]({{ site.baseurl }}/docs/usage/mega-menu-mobile/) hoặc [Slide Menu]({{ site.baseurl }}/docs/usage/slide-menu-hamburger-menu/) và sử dụng quy tắc hiển thị để ẩn mỗi cái trên điểm ngắt khác.
+Một Mega Menu trên desktop, theo định nghĩa, là một bố cục ưu tiên desktop. Trên các màn hình nhỏ, nó thường không nên hiển thị — kết hợp nó với một [Top Tab Bar]({{ site.baseurl }}/docs/usage/mega-menu-mobile/) hoặc [Hamburger Menu]({{ site.baseurl }}/docs/usage/slide-menu-hamburger-menu/) và sử dụng quy tắc hiển thị để ẩn mỗi cái trên điểm ngắt khác.
 
-Trong trình chỉnh sửa, mở **Display rules → Device** và hạn chế Mega Menu (Desktop) chỉ cho **desktop**.
+Trong trình chỉnh sửa, mở **Display rules → Device** và hạn chế Desktop Mega Menu chỉ cho **desktop**.
 
 ---
 
@@ -135,4 +135,4 @@ Chỉnh sửa menu trong quản trị WordPress (hoặc trong ứng dụng web N
 
 - [WordPress / WooCommerce — tổng quan]({{ site.baseurl }}/docs/integrations/wordpress-woocommerce/)
 - [Xuất bản menu của bạn trên WordPress]({{ site.baseurl }}/docs/integrations/wordpress-woocommerce/publish-menus/)
-- [Mega Menu (Desktop) — FAQ]({{ site.baseurl }}/docs/usage/mega-menu-desktop/faq/)
+- [Desktop Mega Menu — FAQ]({{ site.baseurl }}/docs/usage/mega-menu-desktop/faq/)

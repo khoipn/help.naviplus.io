@@ -12,7 +12,7 @@ Nếu trang web của bạn chạy trên **WordPress** hoặc **WooCommerce**, c
 > Trang plugin: <https://wordpress.org/plugins/naviplus-menu-builder/>
 > Diễn đàn hỗ trợ: <https://wordpress.org/support/plugin/naviplus-menu-builder/>
 
-Trang này là điểm khởi đầu: cài đặt plugin, kích hoạt menu trên toàn trang hoặc nhúng menu theo vị trí, và chọn các bố cục hoạt động tốt trên di động (Tab Bar, Slide / hamburger, FAB).
+Trang này là điểm khởi đầu: cài đặt plugin, kích hoạt menu trên toàn trang hoặc nhúng menu theo vị trí, và chọn các bố cục hoạt động tốt trên di động (Bottom Tab Bar, Hamburger Menu, Floating Button).
 
 ---
 
@@ -50,22 +50,22 @@ Navi+ hỗ trợ nhiều loại menu. Đối với các trang web ưu tiên di �
 
 | Bố cục | Khi nào sử dụng |
 | --- | --- |
-| **Tab Bar** | Truy cập nhanh vào 3–5 điểm đến chính, được neo gần đáy của viewport (hoặc bất cứ nơi nào bạn đặt nó trong trình chỉnh sửa). |
-| **Slide Menu (hamburger)** | Nhiều mục hoặc danh mục sâu — tiết kiệm không gian trên màn hình nhỏ. |
+| **Bottom Tab Bar** | Truy cập nhanh vào 3–5 điểm đến chính, được neo gần đáy của viewport (hoặc bất cứ nơi nào bạn đặt nó trong trình chỉnh sửa). |
+| **Hamburger Menu** | Nhiều mục hoặc danh mục sâu — tiết kiệm không gian trên màn hình nhỏ. |
 | **Mega Menu** | Menu nội dung phong phú — tuyệt vời trên máy tính để bàn; trên di động, kiểm tra lại các mục chạm và hành vi cuộn trong trình chỉnh sửa. |
-| **Grid Menu** | Lối tắt danh mục và trang trung tâm. |
-| **FAB (nút nổi)** | Hành động nhanh (hỗ trợ, liên hệ) không nên chiếm không gian tiêu đề. |
+| **Category Grid** | Lối tắt danh mục và trang trung tâm. |
+| **Floating Button (nút nổi)** | Hành động nhanh (hỗ trợ, liên hệ) không nên chiếm không gian tiêu đề. |
 
 Sau khi điều chỉnh bố cục, **luôn kiểm tra trên một thiết bị thực** — hoặc ít nhất là chế độ phản hồi của trình duyệt.
 
 Đối với hướng dẫn WordPress cụ thể theo loại menu:
 
-- **[Tab Bar — Xuất bản trên WordPress]({{ site.baseurl }}/docs/usage/tabbar-bottom-navigation/publish-on-wordpress/)**
-- **[Mega Menu (Desktop) — Xuất bản trên WordPress]({{ site.baseurl }}/docs/usage/mega-menu-desktop/publish-on-wordpress/)**
-- **[Mega Menu (Mobile) — Xuất bản trên WordPress]({{ site.baseurl }}/docs/usage/mega-menu-mobile/publish-on-wordpress/)**
-- **[Slide Menu — Xuất bản trên WordPress]({{ site.baseurl }}/docs/usage/slide-menu-hamburger-menu/publish-on-wordpress/)**
-- **[FAB — Xuất bản trên WordPress]({{ site.baseurl }}/docs/usage/fab-floating-menu-quick-access/publish-on-wordpress/)**
-- **[Grid Menu — Xuất bản trên WordPress]({{ site.baseurl }}/docs/usage/grid-menu/publish-on-wordpress/)**
+- **[Bottom Tab Bar — Xuất bản trên WordPress]({{ site.baseurl }}/docs/usage/tabbar-bottom-navigation/publish-on-wordpress/)**
+- **[Desktop Mega Menu — Xuất bản trên WordPress]({{ site.baseurl }}/docs/usage/mega-menu-desktop/publish-on-wordpress/)**
+- **[Top Tab Bar — Xuất bản trên WordPress]({{ site.baseurl }}/docs/usage/mega-menu-mobile/publish-on-wordpress/)**
+- **[Hamburger Menu — Xuất bản trên WordPress]({{ site.baseurl }}/docs/usage/slide-menu-hamburger-menu/publish-on-wordpress/)**
+- **[Floating Button — Xuất bản trên WordPress]({{ site.baseurl }}/docs/usage/fab-floating-menu-quick-access/publish-on-wordpress/)**
+- **[Category Grid — Xuất bản trên WordPress]({{ site.baseurl }}/docs/usage/grid-menu/publish-on-wordpress/)**
 
 Để so sánh đầy đủ, xem **[Tổng quan: Chọn menu phù hợp]({{ site.baseurl }}/docs/usage/explore-common-menus/)**.
 
@@ -73,7 +73,7 @@ Sau khi điều chỉnh bố cục, **luôn kiểm tra trên một thiết bị 
 
 ## 5. Hiển thị menu trên toàn bộ trang web
 
-- Trong quản trị plugin, bạn có thể **kích hoạt nhúng toàn trang** (nhúng toàn cầu). Khi bật, runtime sẽ được chèn vào mọi trang và các menu cố định (Tab Bar, FAB, Slide) sẽ tự động hiển thị trên toàn bộ trang web.
+- Trong quản trị plugin, bạn có thể **kích hoạt nhúng toàn trang** (nhúng toàn cầu). Khi bật, runtime sẽ được chèn vào mọi trang và các menu cố định (Bottom Tab Bar, Floating Button, Hamburger Menu) sẽ tự động hiển thị trên toàn bộ trang web.
 - Nếu bạn chỉ muốn menu trên một vài trang (ví dụ: trang đích chỉ dành cho di động), **tắt nhúng toàn trang** và sử dụng shortcode (phần 6).
 
 Nhãn và vị trí chính xác của công tắc có thể thay đổi theo phiên bản plugin — hãy xem trên màn hình cài đặt của plugin dưới **Giao diện → Naviplus Menu Builder**.
@@ -142,7 +142,7 @@ Nếu bạn hoạt động dưới một khung quyền riêng tư yêu cầu ti�
 
 1. **Cài đặt & kích hoạt** từ WordPress.org hoặc tải lên ZIP.
 2. Mở **Giao diện → Naviplus Menu Builder** → tạo menu của bạn và thiết kế nó trong trình chỉnh sửa Navi+.
-3. Chọn một bố cục phù hợp cho di động: **Tab Bar** / **hamburger** / **FAB**.
+3. Chọn một bố cục phù hợp cho di động: **Bottom Tab Bar** / **hamburger** / **Floating Button**.
 4. Chọn hiển thị **toàn trang** hoặc `[naviwp embed_id="..."]` cho các trang cụ thể.
 5. **Kiểm tra trên một thiết bị thực** trước khi đưa vào hoạt động.
 

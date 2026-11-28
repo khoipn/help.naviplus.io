@@ -1,13 +1,13 @@
 ---
-description: Xuất bản các menu dính (Tabbar, Tiêu đề Di động, FAB) trong Navi+ — sử dụng App Embeds cho Shopify hoặc tiêm mã cho các trang toàn cầu.
+description: Xuất bản các menu dính (Bottom Tab Bar, Tiêu đề Di động, Floating Button) trong Navi+ — sử dụng App Embeds cho Shopify hoặc tiêm mã cho các trang toàn cầu.
 lang: vi
 layout: default
 permalink: /vi/docs/publish/publish-sticky/
-title: Xuất bản dính — Tabbar & FAB
+title: Xuất bản dính — Bottom Tab Bar & Floating Button
 ---
-# Xuất bản dính — Tabbar & FAB
+# Xuất bản dính — Bottom Tab Bar & Floating Button
 
-Áp dụng cho: **Tabbar**, **Mobile Header**, **FAB / Thanh hỗ trợ**
+Áp dụng cho: **Bottom Tab Bar**, **Mobile Header**, **Floating Button / Thanh hỗ trợ**
 
 Menu dính là những menu nổi — chúng luôn xuất hiện trên màn hình và không gắn vào một vị trí DOM cố định. Phương pháp nhúng đơn giản nhất: kích hoạt toàn site qua một script duy nhất.
 
@@ -65,8 +65,8 @@ Xem [Lọc Xuất bản](/docs/publish/publish-filter/) để biết chi tiết.
 | Menu | Hạn chế |
 |---|---|
 | Mobile Header | Toggle desktop bị tắt — chỉ mobile |
-| FAB / Thanh hỗ trợ | Không có bộ chọn vị trí (FAB có vị trí riêng trong tab Setting) |
-| Tabbar | Đầy đủ tùy chọn mobile + desktop |
+| Floating Button / Thanh hỗ trợ | Không có bộ chọn vị trí (Floating Button có vị trí riêng trong tab Setting) |
+| Bottom Tab Bar | Đầy đủ tùy chọn mobile + desktop |
 
 ---
 

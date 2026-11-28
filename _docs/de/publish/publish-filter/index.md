@@ -44,11 +44,11 @@ Separat für mobil und Desktop konfiguriert.
 | **Automatisch ausblenden beim Scrollen nach unten** | Menü ausblenden, wenn auf dem Desktop nach unten gescrollt wird |
 | **Automatisch anzeigen nach Scrollen** | Nur anzeigen, nachdem auf dem Desktop nach unten gescrollt wurde |
 
-> Automatisch ausblenden und automatisch anzeigen können zusammen aktiviert werden: Menü blendet beim Scrollen nach unten aus, erscheint beim Scrollen nach oben wieder — ein gängiges Muster für untere Tabbars.
+> Automatisch ausblenden und automatisch anzeigen können zusammen aktiviert werden: Menü blendet beim Scrollen nach unten aus, erscheint beim Scrollen nach oben wieder — ein gängiges Muster für untere Bottom Tab Bars.
 
 ---
 
-### Bildschirmposition (Sticky / Tabbar nur)
+### Bildschirmposition (Sticky / Bottom Tab Bar nur)
 
 Wählen Sie eine Position aus einem Radio-Button-Auswahlfeld mit visuellen Illustrationen.
 

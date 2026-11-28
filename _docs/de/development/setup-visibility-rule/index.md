@@ -119,16 +119,16 @@ Sie möchten ein Menüelement „VIP-Angebote" nur für VIP-gekennzeichnete Kund
 
 **Wie man es macht:** Markieren Sie die VIP-Kundengruppe über Shopify Flow/Customer Segment (Segment → Flow „Customer enters segment" → Tag anwenden). Klicken Sie auf dem Element auf **Setup the Visibility rules** → aktivieren Sie **Customer tag** = `vip`.
 
-### 4. Premium Tab Bar für VIP-Kunden (Menü-Ebene)
+### 4. Premium Bottom Tab Bar für VIP-Kunden (Menü-Ebene)
 
 Ihr Shop möchte, dass VIP-Kunden ein anderes Navigationserlebnis haben — dunkler Hintergrund, Glüheffekte, Premium-Gefühl — statt die Standard-Oberfläche mit allen anderen zu teilen.
 
-**Wie man es macht:** Baut eine separate Tab Bar mit einer premium dunklen Vorlage auf, veröffentlicht sie an der gleichen Tab Bar-Position, die Ihr Shop standardmäßig nutzt. Gehen Sie zu **Setting → Visibility Rules**, aktivieren Sie **Customer tag** = `vip` (Tag über Shopify Flow/Customer Segment wie in Beispiel 3). Ergebnis: VIP-gekennzeichnete Kunden sehen die Premium-Tab Bar; normale Kunden sehen weiterhin Ihre Standard-Tab Bar. *(Mobile Menu nutzt den gleichen Ansatz.)*
+**Wie man es macht:** Baut eine separate Bottom Tab Bar mit einer premium dunklen Vorlage auf, veröffentlicht sie an der gleichen Bottom Tab Bar-Position, die Ihr Shop standardmäßig nutzt. Gehen Sie zu **Setting → Visibility Rules**, aktivieren Sie **Customer tag** = `vip` (Tag über Shopify Flow/Customer Segment wie in Beispiel 3). Ergebnis: VIP-gekennzeichnete Kunden sehen die Premium-Bottom Tab Bar; normale Kunden sehen weiterhin Ihre Standard-Bottom Tab Bar. *(Hamburger Menu nutzt den gleichen Ansatz.)*
 
-### 5. FAB wirbt für Upsell direkt beim Hinzufügen zum Warenkorb (Menü-Ebene)
+### 5. Floating Button wirbt für Upsell direkt beim Hinzufügen zum Warenkorb (Menü-Ebene)
 
-Kunde hat gerade sein erstes Produkt in den Warenkorb gelegt — der entscheidende Moment — und Sie möchten einen schwebenden Button (FAB) mit Aktionsinformationen popup lassen („mehr kaufen für kostenlosen Versand", kostenloses Geschenk...), um sie schneller zum Checkout zu bewegen, statt dass der FAB immer angezeigt wird und die Ansicht von Anfang an unordentlich aussieht.
+Kunde hat gerade sein erstes Produkt in den Warenkorb gelegt — der entscheidende Moment — und Sie möchten einen schwebenden Button (Floating Button) mit Aktionsinformationen popup lassen („mehr kaufen für kostenlosen Versand", kostenloses Geschenk...), um sie schneller zum Checkout zu bewegen, statt dass der Floating Button immer angezeigt wird und die Ansicht von Anfang an unordentlich aussieht.
 
-**Wie man es macht:** Baut einen FAB (Floating Button) mit Aktionsinhalt auf. Gehen Sie zu **Setting → Visibility Rules**, aktivieren Sie **Cart contents** = `1` (anzeigen, wenn Warenkorb 1+ Produkte hat). Ergebnis: Der FAB bleibt verborgen, bis ein Kunde das erste Produkt in seinen Warenkorb legt. *Hinweis: Die Bedingung überprüft nur die ANZAHL der Produkte im Warenkorb, nicht den Bestellwert — „50€+ für kostenlosen Versand" ist der Marketingtext, den Sie selbst im FAB schreiben, keine Visibility Rule, die nach Preis berechnet.*
+**Wie man es macht:** Baut einen Floating Button mit Aktionsinhalt auf. Gehen Sie zu **Setting → Visibility Rules**, aktivieren Sie **Cart contents** = `1` (anzeigen, wenn Warenkorb 1+ Produkte hat). Ergebnis: Der Floating Button bleibt verborgen, bis ein Kunde das erste Produkt in seinen Warenkorb legt. *Hinweis: Die Bedingung überprüft nur die ANZAHL der Produkte im Warenkorb, nicht den Bestellwert — „50€+ für kostenlosen Versand" ist der Marketingtext, den Sie selbst im Floating Button schreiben, keine Visibility Rule, die nach Preis berechnet.*
 
 ---

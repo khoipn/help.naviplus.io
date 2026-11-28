@@ -16,8 +16,8 @@ La sección **Publicar** controla cómo aparece tu menú en tu sitio web en vivo
 | # | Tema | |
 |---|---|---|
 | 1 | Resumen de tipos de menú y métodos de implementación | [Resumen de Publicar](/docs/publish/publish-overview/) |
-| 2 | Sticky / FAB — Inserciones de App (Shopify) o `<head>` (Global) | [Publicar Sticky](/docs/publish/publish-sticky/) |
-| 3 | Menú deslizante — activación basada en disparadores | [Publicar Slide](/docs/publish/publish-slide/) |
+| 2 | Sticky / Floating Button — Inserciones de App (Shopify) o `<head>` (Global) | [Publicar Sticky](/docs/publish/publish-sticky/) |
+| 3 | Hamburger Menu — activación basada en disparadores | [Publicar Slide](/docs/publish/publish-slide/) |
 | 4 | Sección / Mega / Grid — Insertar/Reemplazar y Bloque de App | [Publicar Sección](/docs/publish/publish-section/) |
 | 5 | Filtrar por dispositivo y palabra clave de URL | [Publicar Filtro](/docs/publish/publish-filter/) |
 | 6 | Optimizar velocidad y UX después de publicar | [Publicar Optimizar](/docs/publish/publish-optimize/) |
@@ -30,7 +30,7 @@ La sección **Publicar** controla cómo aparece tu menú en tu sitio web en vivo
 Tipo de menú           Método primario
 ────────────────────────────────────────────────────
 Sticky / TABBAR     Inserciones de App (Shopify) / <head> (Global) + habilitar alternar
-Sticky / FAB        Inserciones de App (Shopify) / <head> (Global) + habilitar alternar
+Sticky / Floating Button        Inserciones de App (Shopify) / <head> (Global) + habilitar alternar
 Deslizante (CONTEXT)     Inserciones de App / <head> + habilitar alternar + configurar disparador
 Sección (Mega/Grid) Insertar/Reemplazar (Selector CSS) o Bloque de App (Shopify)
 ```

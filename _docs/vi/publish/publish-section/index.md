@@ -7,7 +7,7 @@ title: Xuất bản phần — Mega menu & grid
 ---
 # Xuất bản phần — Mega Menu & Grid
 
-Áp dụng cho: **Mobile Mega Menu**, **Mobile Grid**, **Desktop Mega Menu**
+Áp dụng cho: **Top Tab Bar**, **Category Grid**, **Desktop Mega Menu**
 
 Các menu phần là **không nổi** — chúng được chèn vào một vị trí cụ thể trong bố cục trang. Có hai phương pháp triển khai, có thể sử dụng cùng nhau:
 
@@ -103,10 +103,10 @@ Thường chỉ cần một phương pháp là đủ.
 
 | Menu | Thiết bị | Ghi chú |
 |---|---|---|
-| Mobile Mega Menu | Tắt công tắc máy tính để bàn | Chỉ di động |
+| Top Tab Bar | Tắt công tắc máy tính để bàn | Chỉ di động |
 | Mobile Header | Tắt công tắc máy tính để bàn | Chỉ di động |
 | Desktop Mega Menu | Tắt công tắc di động | Chỉ máy tính để bàn |
-| Mobile Grid | Cả hai | Không có hạn chế |
+| Category Grid | Cả hai | Không có hạn chế |
 
 ---
 

@@ -28,7 +28,7 @@ Cài đặt tại **Cài đặt → Hoạt hình** và **Cài đặt → Hiệu 
 
 ## Kiểu Hoạt hình
 
-Kiểm soát cách menu xuất hiện. Áp dụng cho **Slide menu** và **Tabbar** chỉ — Mega Menu luôn sử dụng Fade.
+Kiểm soát cách menu xuất hiện. Áp dụng cho **Hamburger Menu** và **Bottom Tab Bar** chỉ — Mega Menu luôn sử dụng Fade.
 
 | Tùy chọn | Hiệu ứng |
 |---|---|
@@ -39,7 +39,7 @@ Kiểm soát cách menu xuất hiện. Áp dụng cho **Slide menu** và **Tabba
 
 ## Hiệu ứng Mở rộng
 
-Áp dụng cho **Slide menu** chỉ — kiểm soát cách các submenu mở ra.
+Áp dụng cho **Hamburger Menu** chỉ — kiểm soát cách các submenu mở ra.
 
 | Tùy chọn | Hiệu ứng |
 |---|---|

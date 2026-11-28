@@ -17,7 +17,7 @@ Diese Seite behandelt die **manuelle Skripteinbettung**-Methode, die der richtig
 
 ### 1. Navi+ auf Ihrer Website einbetten
 
-Diese Implementierungsmethode eignet sich für alle Menütpyen, die Navi+ derzeit unterstützt, einschließlich: Tabbar, Mega menu, Slide menu, FAB und Grid menu. Dieser Code muss nur einmal für alle Menüs verwendet werden.
+Diese Implementierungsmethode eignet sich für alle Menütpyen, die Navi+ derzeit unterstützt, einschließlich: Bottom Tab Bar, Mega menu, Hamburger Menu, Floating Button und Category Grid. Dieser Code muss nur einmal für alle Menüs verwendet werden.
 
 ```html
 <!-- Fügen Sie diesen Code in den <head> der Website ein. (c) naviplus.io -->
@@ -81,8 +81,8 @@ Schritt 3: Geben Sie Ihren CSS-Selector ein und wählen Sie eine der drei Veröf
 
 <details><summary>Option 1: Vorher einfügen</summary>
 <p>Fügt das Navi+-Menü sofort <strong>vor</strong> dem ausgewählten Element ein.</p>
-<p><strong>Beispiel:</strong> CSS-Selector <code>main</code> → das Grid Menu erscheint über dem Hauptinhalt der Seite, dargestellt als voller Abschnitt.</p>
-<p>Dies ist die häufigste Einrichtung für ein Grid Menu auf Nicht-Shopify-Plattformen.</p>
+<p><strong>Beispiel:</strong> CSS-Selector <code>main</code> → das Category Grid erscheint über dem Hauptinhalt der Seite, dargestellt als voller Abschnitt.</p>
+<p>Dies ist die häufigste Einrichtung für ein Category Grid auf Nicht-Shopify-Plattformen.</p>
 <p>Häufige CSS-Selektoren für diese Option:</p>
 <ul>
 <li><code>main</code> — funktioniert auf den meisten Plattformen (Webflow, Magento, benutzerdefinierte Seiten)</li>
@@ -94,7 +94,7 @@ Schritt 3: Geben Sie Ihren CSS-Selector ein und wählen Sie eine der drei Veröf
 
 <details><summary>Option 2: Nachher einfügen</summary>
 <p>Fügt das Navi+-Menü sofort <strong>nach</strong> dem ausgewählten Element ein.</p>
-<p><strong>Beispiel:</strong> CSS-Selector <code>header</code> → das Grid Menu erscheint direkt unter dem Header.</p>
+<p><strong>Beispiel:</strong> CSS-Selector <code>header</code> → das Category Grid erscheint direkt unter dem Header.</p>
 <p>Häufige CSS-Selektoren für diese Option:</p>
 <ul>
 <li><code>header</code> — funktioniert auf den meisten Plattformen</li>
@@ -106,7 +106,7 @@ Schritt 3: Geben Sie Ihren CSS-Selector ein und wählen Sie eine der drei Veröf
 
 <details><summary>Option 3: Ersetzen</summary>
 <p>Ersetzt das ausgewählte Element vollständig durch das Navi+-Menü. Das ursprüngliche Element wird ausgeblendet und Navi+ nimmt seinen Platz ein.</p>
-<p>Die meisten Plattformen haben kein integriertes Grid Menu, daher ist der Ersetzen-Modus selten für diesen Menütyp anwendbar. Vorher einfügen <code>main</code> ist der empfohlene Ansatz.</p>
+<p>Die meisten Plattformen haben kein integriertes Category Grid, daher ist der Ersetzen-Modus selten für diesen Menütyp anwendbar. Vorher einfügen <code>main</code> ist der empfohlene Ansatz.</p>
 <p>Wenn Ihre Plattform jedoch ein grid-artiges Navigationselement hat, das Sie ersetzen möchten, verwenden Sie <a href="/docs/usage/debug-mode-find-css-selectors/">Debug Mode</a> oder <a href="/docs/usage/general/find-css-selector/">Browser DevTools</a>, um seinen CSS-Selector zu finden.</p>
 </details>
 
@@ -125,7 +125,7 @@ Sie können steuern, ob der CSS-Selector auf Mobilgeräten, Desktop oder beiden 
 - `main(M)` — wird nur auf Mobilgeräten eingefügt
 - `main` — wird auf beiden Plattformen eingefügt
 
-Dies ist nützlich, wenn Sie möchten, dass das Grid Menu nur auf bestimmten Geräten angezeigt wird oder wenn Sie eine andere Platzierung auf Mobilgeräten im Vergleich zu Desktop benötigen.
+Dies ist nützlich, wenn Sie möchten, dass das Category Grid nur auf bestimmten Geräten angezeigt wird oder wenn Sie eine andere Platzierung auf Mobilgeräten im Vergleich zu Desktop benötigen.
 
 ***
 

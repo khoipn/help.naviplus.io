@@ -1,5 +1,5 @@
 ---
-description: Configurez la direction du menu slide, la largeur, le bouton de fermeture et le comportement du sous-menu de bureau dans Navi+.
+description: Configurez la direction du Hamburger Menu, la largeur, le bouton de fermeture et le comportement du sous-menu de bureau dans Navi+.
 lang: fr
 layout: default
 permalink: /fr/docs/setting/setting-slide/
@@ -7,7 +7,7 @@ title: Réglage du slide — Options du menu Slide
 ---
 # Réglage du Slide — Options du Menu Slide
 
-Ces paramètres s'appliquent **uniquement aux menus Slide** (Menu Contextuel Slide / Menu Hamburger).
+Ces paramètres s'appliquent **uniquement aux Hamburger Menus** (menu slide).
 
 ---
 

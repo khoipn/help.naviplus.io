@@ -9,7 +9,7 @@ title: Menüstruktur und CSS
 
 Kurzes Handbuch zum Formatieren des Menüs mit **Benutzerdefiniertes CSS für dieses Menü**, **Wiederverwendbare Klassen (CSS)** und dem Standard-HTML. Das Menü hat **drei Ebenen**: Hauptleiste, Untermenü, verschachteltes Untermenü.
 
-> **Hinweis:** Diese Demo behandelt ein **Slide / Standard-Menü**. Die Struktur ist für die meisten Menütypen gleich; TABBAR und Mega Menu können kleinere Unterschiede haben — verwenden Sie DevTools auf der Live-Seite zur Bestätigung.
+> **Hinweis:** Diese Demo behandelt ein **Hamburger Menu / Standard-Menü**. Die Struktur ist für die meisten Menütypen gleich; Bottom Tab Bar und Mega Menu können kleinere Unterschiede haben — verwenden Sie DevTools auf der Live-Seite zur Bestätigung.
 
 ***
 

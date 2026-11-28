@@ -36,7 +36,7 @@ Sie müssen **kein** Navi+-Konto erstellen, bevor Sie das Plugin installieren �
 
 ## 3. Gestalten Sie das Layout
 
-Wählen Sie im Editor einen Menütyp (Tab Bar, Slide / Hamburger, Mega Menu, Grid, FAB) und gestalten Sie dann das Layout. Editor-Dokumente:
+Wählen Sie im Editor einen Menütyp (Bottom Tab Bar, Hamburger Menu / Hamburger, Mega Menu, Grid, Floating Button) und gestalten Sie dann das Layout. Editor-Dokumente:
 
 - [Übersicht der Menütypen]({{ site.baseurl }}/docs/usage/explore-common-menus/)
 - [Menüelemente — Elemente, Links, Icons, Abzeichen]({{ site.baseurl }}/docs/menu-items/item-overview/)
@@ -48,7 +48,7 @@ Die Menüstruktur und -stile werden im Navi+-Dienst gespeichert; WordPress speic
 
 ## 4. Überprüfen Sie die Verbindung
 
-Öffnen Sie das Frontend Ihrer Website. Sticky-Menüs (Tab Bar, FAB), die Sie im Editor als **Veröffentlicht** markieren, erscheinen automatisch auf der gesamten Website.
+Öffnen Sie das Frontend Ihrer Website. Sticky-Menüs (Bottom Tab Bar, Floating Button), die Sie im Editor als **Veröffentlicht** markieren, erscheinen automatisch auf der gesamten Website.
 
 Um zu bestätigen, dass die Laufzeit geladen wird, verwenden Sie entweder:
 
@@ -59,4 +59,4 @@ Um zu bestätigen, dass die Laufzeit geladen wird, verwenden Sie entweder:
 
 ## Nächster Schritt
 
-Für Mega Menu und Grid Menu — die an bestimmten Stellen auf einer Seite platziert sind — siehe **[Veröffentlichen Sie Ihre Menüs]({{ site.baseurl }}/docs/integrations/wordpress-woocommerce/publish-menus/)** für den `[naviwp]` Shortcode und Gutenberg-Block.
+Für Mega Menu und Category Grid — die an bestimmten Stellen auf einer Seite platziert sind — siehe **[Veröffentlichen Sie Ihre Menüs]({{ site.baseurl }}/docs/integrations/wordpress-woocommerce/publish-menus/)** für den `[naviwp]` Shortcode und Gutenberg-Block.

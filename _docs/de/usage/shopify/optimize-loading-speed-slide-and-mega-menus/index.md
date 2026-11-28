@@ -25,9 +25,9 @@ Das bedeutet, wenn Sie mehrere Apps verwenden, kann es sein, dass Navi+ manchmal
 
 Derzeit hat Navi+ eine hohe Priorität beim Laden auf Shopify-Websites. Es gibt jedoch immer noch eine gewisse Verzögerung. Wir werden diese Probleme hier nacheinander angehen:
 
-#### Slide Menu: Fügen Sie einen Ladeeffekt hinzu und sperren Sie den Trigger-Selector
+#### Hamburger Menu: Fügen Sie einen Ladeeffekt hinzu und sperren Sie den Trigger-Selector
 
-Sehr einfach: Geben Sie einfach den CSS-Selector ein, den Sie für das Slide Menu im Einbettungsbereich der Navi+-App verwenden (siehe Bild unten).
+Sehr einfach: Geben Sie einfach den CSS-Selector ein, den Sie für das Hamburger Menu im Einbettungsbereich der Navi+-App verwenden (siehe Bild unten).
 
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2FYlq4CLWLSuRLKnmYmBHj%2F1.1.png?alt=media&#x26;token=c806da22-bcf7-4bfe-b88c-b5e17d95803b" alt=""><figcaption></figcaption></figure>
 

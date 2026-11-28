@@ -1,13 +1,13 @@
 ---
-description: Menus de la section Publier (Mega Menu, Grid) dans Navi+ — Insérer/Remplacer avec le sélecteur CSS ou le bloc d'application sur Shopify.
+description: Menus de la section Publier (Desktop Mega Menu, Top Tab Bar, Category Grid) dans Navi+ — Insérer/Remplacer avec le sélecteur CSS ou le bloc d'application sur Shopify.
 lang: fr
 layout: default
 permalink: /fr/docs/publish/publish-section/
-title: Publier section — Mega menu & grid
+title: Publier section — Mega Menu, Top Tab Bar & Category Grid
 ---
-# Publier Section — Mega Menu & Grid
+# Publier Section — Mega Menu, Top Tab Bar & Category Grid
 
-Applies to: **Mobile Mega Menu**, **Mobile Grid**, **Desktop Mega Menu**
+Applies to: **Top Tab Bar**, **Category Grid**, **Desktop Mega Menu**
 
 Section menus are **not floating** — they are inserted at a specific position in the page layout. There are two deploy methods, which can be used together:
 
@@ -58,7 +58,7 @@ Enter **one** CSS Selector. The menu will be placed relative to the matched elem
 |---|---|---|
 | Desktop Mega | Replace desktop navigation | `nav.header__inline-menu ul.list-menu` |
 | Desktop Mega | Insert below header | `header` |
-| Mobile Mega | Insert below mobile header | `header` |
+| Top Tab Bar | Insert below mobile header | `header` |
 
 ### Step 4: Choose placement (Insert/Replace)
 
@@ -85,7 +85,7 @@ Enter **one** CSS Selector. The menu will be placed relative to the matched elem
 
 Toggle to pin the Section menu at the top of the page while scrolling.
 
-**When to use:** If the theme doesn't have a built-in sticky header, enable this so the Desktop Mega menu stays visible as users scroll down.
+**When to use:** If the theme doesn't have a built-in sticky header, enable this so the Desktop Mega Menu stays visible as users scroll down.
 
 ---
 
@@ -103,7 +103,7 @@ Typically only one method is needed.
 
 | Menu | Device | Notes |
 |---|---|---|
-| Mobile Mega Menu | Desktop toggle disabled | Mobile only |
+| Top Tab Bar | Desktop toggle disabled | Mobile only |
 | Mobile Header | Desktop toggle disabled | Mobile only |
 | Desktop Mega Menu | Mobile toggle disabled | Desktop only |
 | Mobile Grid | Both | No restrictions |

@@ -12,7 +12,7 @@ Si votre site fonctionne sur **WordPress** ou **WooCommerce**, la manière recom
 > Page du plugin : <https://wordpress.org/plugins/naviplus-menu-builder/>
 > Forum de support : <https://wordpress.org/support/plugin/naviplus-menu-builder/>
 
-Cette page est le point d'entrée : installez le plugin, activez les menus sur l'ensemble du site ou intégrez des menus par position, et choisissez des mises en page qui fonctionnent bien sur mobile (Tab Bar, Slide / hamburger, FAB).
+Cette page est le point d'entrée : installez le plugin, activez les menus sur l'ensemble du site ou intégrez des menus par position, et choisissez des mises en page qui fonctionnent bien sur mobile (Bottom Tab Bar, Hamburger Menu, Floating Button).
 
 ---
 
@@ -50,22 +50,22 @@ Navi+ prend en charge plusieurs types de menus. Pour les sites orientés mobile,
 
 | Mise en page | Quand l'utiliser |
 | --- | --- |
-| **Tab Bar** | Accès rapide à 3–5 destinations principales, ancré près du bas de la fenêtre d'affichage (ou où que vous le placiez dans l'éditeur). |
-| **Slide Menu (hamburger)** | De nombreux éléments ou catégories profondes — économise de l'espace sur les petits écrans. |
-| **Mega Menu** | Menus riches en contenu — excellent sur desktop ; sur mobile, vérifiez les cibles de tap et le comportement de défilement dans l'éditeur. |
-| **Grid Menu** | Raccourcis de catégorie et pages hub. |
-| **FAB (floating button)** | Actions rapides (support, contact) qui ne devraient pas prendre de place dans l'en-tête. |
+| **Bottom Tab Bar** | Accès rapide à 3–5 destinations principales, ancré près du bas de la fenêtre d'affichage (ou où que vous le placiez dans l'éditeur). |
+| **Hamburger Menu** | De nombreux éléments ou catégories profondes — économise de l'espace sur les petits écrans. |
+| **Desktop Mega Menu** | Menus riches en contenu — excellent sur desktop ; sur mobile, vérifiez les cibles de tap et le comportement de défilement dans l'éditeur. |
+| **Category Grid** | Raccourcis de catégorie et pages hub. |
+| **Floating Button** | Actions rapides (support, contact) qui ne devraient pas prendre de place dans l'en-tête. |
 
 Après avoir ajusté la mise en page, **testez toujours sur un appareil réel** — ou au moins en mode réactif du navigateur.
 
 Pour des instructions WordPress spécifiques au type de menu :
 
-- **[Tab Bar — Publier sur WordPress]({{ site.baseurl }}/docs/usage/tabbar-bottom-navigation/publish-on-wordpress/)**
-- **[Mega Menu (Desktop) — Publier sur WordPress]({{ site.baseurl }}/docs/usage/mega-menu-desktop/publish-on-wordpress/)**
-- **[Mega Menu (Mobile) — Publier sur WordPress]({{ site.baseurl }}/docs/usage/mega-menu-mobile/publish-on-wordpress/)**
-- **[Slide Menu — Publier sur WordPress]({{ site.baseurl }}/docs/usage/slide-menu-hamburger-menu/publish-on-wordpress/)**
-- **[FAB — Publier sur WordPress]({{ site.baseurl }}/docs/usage/fab-floating-menu-quick-access/publish-on-wordpress/)**
-- **[Grid Menu — Publier sur WordPress]({{ site.baseurl }}/docs/usage/grid-menu/publish-on-wordpress/)**
+- **[Bottom Tab Bar — Publier sur WordPress]({{ site.baseurl }}/docs/usage/tabbar-bottom-navigation/publish-on-wordpress/)**
+- **[Desktop Mega Menu — Publier sur WordPress]({{ site.baseurl }}/docs/usage/mega-menu-desktop/publish-on-wordpress/)**
+- **[Top Tab Bar — Publier sur WordPress]({{ site.baseurl }}/docs/usage/mega-menu-mobile/publish-on-wordpress/)**
+- **[Hamburger Menu — Publier sur WordPress]({{ site.baseurl }}/docs/usage/slide-menu-hamburger-menu/publish-on-wordpress/)**
+- **[Floating Button — Publier sur WordPress]({{ site.baseurl }}/docs/usage/fab-floating-menu-quick-access/publish-on-wordpress/)**
+- **[Category Grid — Publier sur WordPress]({{ site.baseurl }}/docs/usage/grid-menu/publish-on-wordpress/)**
 
 Pour une comparaison complète, voir **[Aperçu : Choisissez le bon menu]({{ site.baseurl }}/docs/usage/explore-common-menus/)**.
 
@@ -73,7 +73,7 @@ Pour une comparaison complète, voir **[Aperçu : Choisissez le bon menu]({{ sit
 
 ## 5. Afficher les menus sur l'ensemble du site
 
-- Dans l'admin du plugin, vous pouvez **activer l'intégration sur l'ensemble du site** (intégration globale). Lorsqu'elle est activée, le runtime est injecté dans chaque page et les menus collants (Tab Bar, FAB, Slide) se rendent automatiquement sur l'ensemble du site.
+- Dans l'admin du plugin, vous pouvez **activer l'intégration sur l'ensemble du site** (intégration globale). Lorsqu'elle est activée, le runtime est injecté dans chaque page et les menus collants (Bottom Tab Bar, Floating Button, Hamburger Menu) se rendent automatiquement sur l'ensemble du site.
 - Si vous ne souhaitez que des menus sur quelques pages (par exemple, des pages d'atterrissage uniquement mobiles), **désactivez l'intégration sur l'ensemble du site** et utilisez le shortcode (section 6).
 
 L'étiquette exacte et la position du basculement peuvent varier selon la version du plugin — regardez sur l'écran des paramètres du plugin sous **Apparence → Naviplus Menu Builder**.
@@ -142,7 +142,7 @@ Si vous opérez sous un cadre de confidentialité qui exige la divulgation de se
 
 1. **Installez & activez** depuis WordPress.org ou un téléchargement ZIP.
 2. Ouvrez **Apparence → Naviplus Menu Builder** → créez votre menu et concevez-le dans l'éditeur Navi+.
-3. Choisissez une mise en page adaptée aux mobiles : **Tab Bar** / **hamburger** / **FAB**.
+3. Choisissez une mise en page adaptée aux mobiles : **Bottom Tab Bar** / **Hamburger Menu** / **Floating Button**.
 4. Choisissez l'affichage **sur l'ensemble du site** ou `[naviwp embed_id="..."]` pour des pages spécifiques.
 5. **Testez sur un appareil réel** avant de mettre en ligne.
 

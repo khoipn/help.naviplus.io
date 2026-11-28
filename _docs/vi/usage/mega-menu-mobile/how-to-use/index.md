@@ -1,5 +1,5 @@
 ---
-description: '**Mobile Mega Menus** không phổ biến trên di động như Tabbar hoặc Slide Menus, vì khu vực chạm của Mega Menu thường quá nhỏ cho ngón tay của người dùng. Tuy nhiên...'
+description: '**Top Tab Bars** không phổ biến trên di động như Bottom Tab Bar hoặc Hamburger Menus, vì khu vực chạm của Mega Menu thường quá nhỏ cho ngón tay của người dùng. Tuy nhiên...'
 lang: vi
 layout: default
 permalink: /vi/docs/usage/mega-menu-mobile/how-to-use/
@@ -7,9 +7,9 @@ title: Cách sử dụng?
 ---
 # Cách sử dụng?
 
-**Mobile Mega Menus** không phổ biến trên di động như Tabbar hoặc Slide Menus, vì khu vực chạm của Mega Menu thường quá nhỏ cho ngón tay của người dùng. Tuy nhiên, đôi khi bạn có thể muốn duy trì trải nghiệm nhất quán giữa máy tính để bàn và di động bằng cách sử dụng Mega Menu trên cả hai nền tảng.
+**Top Tab Bars** không phổ biến trên di động như Bottom Tab Bar hoặc Hamburger Menus, vì khu vực chạm của Mega Menu thường quá nhỏ cho ngón tay của người dùng. Tuy nhiên, đôi khi bạn có thể muốn duy trì trải nghiệm nhất quán giữa máy tính để bàn và di động bằng cách sử dụng Mega Menu trên cả hai nền tảng.
 
-Mobile Mega Menus cũng có những lợi thế: chúng gọn nhẹ, được đặt dưới tiêu đề, và không chiếm không gian màn hình vì chúng nổi trên màn hình. Là một menu phần, chúng cuộn theo trang.
+Top Tab Bars cũng có những lợi thế: chúng gọn nhẹ, được đặt dưới tiêu đề, và không chiếm không gian màn hình vì chúng nổi trên màn hình. Là một menu phần, chúng cuộn theo trang.
 
 **Lợi ích chính:**
 

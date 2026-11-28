@@ -24,9 +24,9 @@ title: Cài đặt Navi+
 
 Navi+ dùng **ba phương pháp triển khai khác nhau** tùy theo loại menu. Hiểu từ đầu sẽ tiết kiệm thời gian cài đặt.
 
-### 1. Menu nổi — Tab Bar & FAB
+### 1. Menu nổi — Bottom Tab Bar & Floating Button
 
-Tab Bar và FAB là **menu dính** nổi trên trang của bạn ở vị trí cố định. Chúng không bao giờ cuộn mất.
+Bottom Tab Bar và Floating Button là **menu dính** nổi trên trang của bạn ở vị trí cố định. Chúng không bao giờ cuộn mất.
 
 <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:0.75rem;margin:1.25rem 0">
   <div style="background:#fff;border:1px solid var(--color-border);border-radius:var(--radius-md);padding:0.875rem 1rem">
@@ -45,9 +45,9 @@ Tab Bar và FAB là **menu dính** nổi trên trang của bạn ở vị trí c
 
 **Trường hợp sử dụng phổ biến:** gộp các yếu tố nổi khác — WhatsApp, Crisp, Messenger, live chat — vào menu item Navi+. Giải phóng không gian màn hình, bỏ đi sự lộn xộn của nhiều icon nổi xếp chồng.
 
-### 2. Menu định vị — Mega Menu & Grid Menu
+### 2. Menu định vị — Mega Menu & Category Grid
 
-Mega Menu và Grid Menu cần **đặt ở một vị trí cụ thể** trên trang. Có vài cách:
+Mega Menu và Category Grid cần **đặt ở một vị trí cụ thể** trên trang. Có vài cách:
 
 <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:0.75rem;margin:1.25rem 0">
   <div style="background:#fff;border:1px solid var(--color-border);border-radius:var(--radius-md);padding:0.875rem 1rem">
@@ -66,9 +66,9 @@ Mega Menu và Grid Menu cần **đặt ở một vị trí cụ thể** trên tr
 
 > **CSS Selector** là cách xác định bất kỳ phần tử trên trang — cách trình duyệt nhắm đến những phần cụ thể. Navi+ dùng để biết chính xác nơi tiêm menu. Bạn không cần viết CSS; Navi+ có công cụ chọn hình ảnh tìm selector cho bạn.
 
-### 3. Menu kích hoạt — Slide Menu
+### 3. Menu kích hoạt — Hamburger Menu
 
-Slide Menu **không hiện tự động**. Nó ẩn cho đến khi có điều gì kích hoạt:
+Hamburger Menu **không hiện tự động**. Nó ẩn cho đến khi có điều gì kích hoạt:
 
 <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:0.75rem;margin:1.25rem 0">
   <div style="background:#fff;border:1px solid var(--color-border);border-radius:var(--radius-md);padding:0.875rem 1rem">
@@ -81,11 +81,11 @@ Slide Menu **không hiện tự động**. Nó ẩn cho đến khi có điều g
   </div>
   <div style="background:#fff;border:1px solid var(--color-border);border-radius:var(--radius-md);padding:0.875rem 1rem">
     <div style="font-size:1.4rem;margin-bottom:0.4rem">🔗</div>
-    <strong>Menu Navi+ khác</strong><br>Item Tab Bar hoặc FAB bấm vào là mở Slide Menu
+    <strong>Menu Navi+ khác</strong><br>Item Bottom Tab Bar hoặc Floating Button bấm vào là mở Hamburger Menu
   </div>
 </div>
 
-Điều này làm Slide Menu linh hoạt — có thể thay menu cũ mà không thêm gì mới về mặt hình ảnh.
+Điều này làm Hamburger Menu linh hoạt — có thể thay menu cũ mà không thêm gì mới về mặt hình ảnh.
 
 ---
 

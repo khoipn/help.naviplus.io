@@ -7,7 +7,7 @@ title: Veröffentlichen auf Squarespace / Andere
 ---
 # Veröffentlichen auf Squarespace / Andere
 
-> **Auf WordPress?** Verwenden Sie das dedizierte [Naviplus Menu Builder plugin]({{ site.baseurl }}/docs/usage/fab-floating-menu-quick-access/publish-on-wordpress/) anstelle des manuellen Einbettens unten — keine Theme-Bearbeitungen, das FAB wird automatisch seitenweit gerendert, sobald es im Editor veröffentlicht wird.
+> **Auf WordPress?** Verwenden Sie das dedizierte [Naviplus Menu Builder plugin]({{ site.baseurl }}/docs/usage/fab-floating-menu-quick-access/publish-on-wordpress/) anstelle des manuellen Einbettens unten — keine Theme-Bearbeitungen, der Floating Button wird automatisch seitenweit gerendert, sobald es im Editor veröffentlicht wird.
 
 > **Auf Shopify?** Installieren Sie die dedizierte [Shopify app](https://apps.shopify.com/pronavi-navigation-design) — sie ist für die Plattform mit integrierten Veröffentlichungsoptionen optimiert.
 
@@ -17,7 +17,7 @@ Diese Seite behandelt die **manuelle Skripteinbettung**-Methode, die der richtig
 
 ### 1. Navi+ auf Ihrer Website einbetten
 
-Diese Implementierungsmethode eignet sich für alle Menütpyen, die Navi+ derzeit unterstützt, einschließlich: Tabbar, Mega menu, Slide menu, FAB und Grid menu. Dieser Code muss nur einmal für alle Menüs verwendet werden.
+Diese Implementierungsmethode eignet sich für alle Menütpyen, die Navi+ derzeit unterstützt, einschließlich: Bottom Tab Bar, Mega menu, Hamburger Menu, Floating Button und Category Grid. Dieser Code muss nur einmal für alle Menüs verwendet werden.
 
 ```html
 <!-- Fügen Sie diesen Code in den <head> der Website ein. (c) naviplus.io -->

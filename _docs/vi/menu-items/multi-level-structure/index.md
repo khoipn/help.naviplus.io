@@ -44,9 +44,9 @@ Giới hạn độ sâu phụ thuộc vào **loại menu**, không phải gói.
 
 | Loại menu | Số cấp tối đa |
 |---|:---:|
-| Mobile Grid | 1 (không lồng ghép) |
-| FAB | 2 |
-| Tab Bar, Mega Menu, Slide Menu, Desktop Mega Menu | 3 |
+| Category Grid | 1 (không lồng ghép) |
+| Floating Button | 2 |
+| Bottom Tab Bar, Top Tab Bar, Hamburger Menu, Desktop Mega Menu | 3 |
 
 > Nếu bạn cố gắng thụt vào vượt quá giới hạn, trình chỉnh sửa sẽ chặn lại và hiển thị một thông báo.
 
@@ -106,5 +106,5 @@ Tab Slide chia các mục thành các tab ngang. Thay vì mở rộng xuống nh
 
 - **Tab Markers không thể được lồng ghép bên trong một mục khác.** Việc thụt vào một Tab Marker bị chặn.
 - **Các mục bên trong một tab vẫn có thể có con** — tùy thuộc vào giới hạn độ sâu loại menu.
-- **Mobile Grid không hỗ trợ lồng ghép** — sử dụng Tab Slide nếu bạn cần nhóm.
+- **Category Grid không hỗ trợ lồng ghép** — sử dụng Tab Slide nếu bạn cần nhóm.
 - **Sắp xếp lại các tab** bằng cách kéo một Tab Marker lên hoặc xuống — các mục bên dưới nó sẽ theo cùng.

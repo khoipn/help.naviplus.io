@@ -27,8 +27,8 @@ Por favor, presta atención a los atajos de teclado a continuación para trabaja
 
 Luego puedes pegarlo en la configuración del **Menú de Publicación** para:
 
-* Mega Menu / Grid Menu: para insertar el menú antes, después o reemplazar el selector CSS objetivo
-* Slide Menu: para activar el menú deslizante cuando se hace clic o se toca el selector CSS objetivo
+* Mega Menu / Category Grid: para insertar el menú antes, después o reemplazar el selector CSS objetivo
+* Hamburger Menu: para activar el menú deslizante cuando se hace clic o se toca el selector CSS objetivo
 
 **Atajo 2.** Navegar entre niveles de selectores
 

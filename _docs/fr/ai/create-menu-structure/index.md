@@ -52,29 +52,29 @@ L'IA ne construit que le **squelette de structure** (éléments, hiérarchie, ic
 ## Exemples de descriptions
 
 - Boutique de mode masculine : Accueil, Hauts (T-shirts, Chemises, Vestes), Pantalons, Accessoires, Soldes, Contact.
-- Tab Bar de 5 éléments pour une application de livraison de repas : Accueil, Recherche, Panier, Commandes, Compte.
+- Bottom Tab Bar de 5 éléments pour une application de livraison de repas : Accueil, Recherche, Panier, Commandes, Compte.
 - Menu Slide pour un blog : Derniers articles, Catégories (Tech, Voyage, Cuisine), À propos, Contact.
-- Mega Menu pour une boutique d'électronique avec 4 groupes : Téléphones, Ordinateurs portables, Accessoires, Promotions — 4 à 5 sous-éléments chacun.
+- Desktop Mega Menu pour une boutique d'électronique avec 4 groupes : Téléphones, Ordinateurs portables, Accessoires, Promotions — 4 à 5 sous-éléments chacun.
 
 ---
 
 ## Étude de cas — construire un mega menu pour une boutique d'électronique
 
-**Contexte :** Une boutique d'électronique a besoin d'un Mega Menu desktop multi-groupes, chaque groupe comportant plusieurs sous-éléments, avec des icônes pour un repérage facile.
+**Contexte :** Une boutique d'électronique a besoin d'un Desktop Mega Menu multi-groupes, chaque groupe comportant plusieurs sous-éléments, avec des icônes pour un repérage facile.
 
 1. **Sauvegardez :** ⋮ Plus → Backup / Restore.
 2. Ouvrez la carte **Créer la structure du menu**. Cochez **Niveau 1** et **Niveau 2** pour que l'IA ajoute des icônes aux groupes et aux sous-éléments.
 3. Tapez la description :
 
    ```
-   Mega Menu pour une boutique d'électronique, 4 groupes :
+   Desktop Mega Menu pour une boutique d'électronique, 4 groupes :
    - Téléphones (iPhone, Samsung, Xiaomi, Accessoires de téléphone)
    - Ordinateurs portables (Bureautique, Gaming, MacBook, Accessoires)
    - Électroménager (Purificateurs d'eau, Aspirateurs robots, Friteuses à air)
    - Promotions
    ```
 
-4. Cliquez sur **Create menu**. Surveillez le **journal d'activité** à droite. L'IA construit un Mega Menu de 4 groupes avec sous-éléments et icônes.
+4. Cliquez sur **Create menu**. Surveillez le **journal d'activité** à droite. L'IA construit un Desktop Mega Menu de 4 groupes avec sous-éléments et icônes.
 5. Ajoutez après la création : attribuez une **URL** à chaque élément, ajoutez une image de bannière au groupe Promotions, puis **Save**.
 
-**Résultat :** Un squelette de Mega Menu multi-niveaux avec icônes dès le départ — il ne vous reste plus qu'à attacher les liens et à peaufiner, au lieu de créer des dizaines d'éléments à la main.
+**Résultat :** Un squelette de Desktop Mega Menu multi-niveaux avec icônes dès le départ — il ne vous reste plus qu'à attacher les liens et à peaufiner, au lieu de créer des dizaines d'éléments à la main.

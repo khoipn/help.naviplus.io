@@ -1,5 +1,5 @@
 ---
-description: '**Los Mega Menús Móviles** no son tan comunes en móviles como el Tabbar o los Menús deslizantes, porque el área de toque de un Mega Menú a menudo es demasiado pequeña para los dedos de los usuarios. Sin embargo...'
+description: '**Los Mega Menús Móviles** no son tan comunes en móviles como el Bottom Tab Bar o los Hamburger Menus, porque el área de toque de un Mega Menú a menudo es demasiado pequeña para los dedos de los usuarios. Sin embargo...'
 lang: es
 layout: default
 permalink: /es/docs/usage/mega-menu-mobile/how-to-use/
@@ -7,7 +7,7 @@ title: ¿Cómo usar?
 ---
 # ¿Cómo usar?
 
-**Los Mega Menús Móviles** no son tan comunes en móviles como el Tabbar o los Menús deslizantes, porque el área de toque de un Mega Menú a menudo es demasiado pequeña para los dedos de los usuarios. Sin embargo, a veces puede que desee mantener una experiencia consistente entre escritorio y móvil utilizando un Mega Menú en ambas plataformas.
+**Los Mega Menús Móviles** no son tan comunes en móviles como el Bottom Tab Bar o los Hamburger Menus, porque el área de toque de un Mega Menú a menudo es demasiado pequeña para los dedos de los usuarios. Sin embargo, a veces puede que desee mantener una experiencia consistente entre escritorio y móvil utilizando un Mega Menú en ambas plataformas.
 
 Los Mega Menús Móviles también tienen ventajas: son compactos, se posicionan debajo del encabezado y no ocupan espacio en la pantalla ya que flotan en la pantalla. Como un menú de sección, se desplazan junto con la página.
 
@@ -41,7 +41,7 @@ Los Mega Menús Móviles también tienen ventajas: son compactos, se posicionan 
 
 El **árbol de menú** es la parte más importante de cualquier menú: define la estructura.
 
-Aquí hay un ejemplo de un árbol de menú de mega menú móvil:
+Aquí hay un ejemplo de un árbol de menú de Top Tab Bar:
 
 ```
 Menú

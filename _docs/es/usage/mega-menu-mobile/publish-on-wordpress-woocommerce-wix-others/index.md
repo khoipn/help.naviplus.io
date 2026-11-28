@@ -17,7 +17,7 @@ Esta página cubre el **método de inserción de script manual**, que es el cami
 
 ### 1. Insertar Navi+ en Su Sitio Web
 
-Este método de implementación es adecuado para todos los tipos de menú que Navi+ actualmente soporta, incluyendo: Tabbar, Mega menu, Slide menu, FAB, y Grid menu. Este código solo necesita ser usado una vez para todos los menús.
+Este método de implementación es adecuado para todos los tipos de menú que Navi+ actualmente soporta, incluyendo: Bottom Tab Bar, Mega menu, Hamburger Menu, Floating Button, y Category Grid. Este código solo necesita ser usado una vez para todos los menús.
 
 ```html
 <!-- Inserte este código en el <head> del sitio web. (c) naviplus.io -->
@@ -94,7 +94,7 @@ Paso 3: Ingrese su Selector CSS y elija una de las tres opciones de publicación
 <details><summary>Opción 2: Insertar Después</summary>
 <p>Inserta el menú de Navi+ inmediatamente <strong>después</strong> del elemento seleccionado.</p>
 <p><strong>Ejemplo:</strong> Selector CSS <code>header</code> → el menú aparece justo debajo del encabezado.</p>
-<p>Esta es la configuración más común para un Mega Menu móvil.</p>
+<p>Esta es la configuración más común para un Top Tab Bar.</p>
 <p>Selectores CSS comunes para esta opción:</p>
 <ul>
 <li><code>header</code> — funciona en la mayoría de las plataformas</li>

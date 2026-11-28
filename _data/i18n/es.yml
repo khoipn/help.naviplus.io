@@ -2,7 +2,7 @@ lang_name: "Español"
 lang_flag: "🇪🇸"
 
 site_title: "Navi+ Help — Guías para crear menús que convierten visitantes"
-site_description: "Guías paso a paso para crear menús con IA que convierten visitantes en compradores — Mega Menu, Tab Bar, Slide Menu para Shopify, WordPress, Wix."
+site_description: "Guías paso a paso para crear menús con IA que convierten visitantes en compradores — Mega Menu, Hamburger Menu, Bottom Tab Bar y más de 10 tipos de menú para Shopify, WordPress, Wix."
 
 lang_switcher: "Idioma"
 
@@ -45,8 +45,8 @@ nav_guide:
   publish_overview: "Descripción general de publicación"
   publish_filter: "Cómo filtrar por dispositivo o URL"
   publish_section: "Cómo configurar secciones del mega menú"
-  publish_slide: "Cómo configurar el menú deslizante"
-  publish_sticky: "Cómo configurar sticky y FAB"
+  publish_slide: "Cómo configurar el Hamburger Menu"
+  publish_sticky: "Cómo configurar Bottom Tab Bar y Floating Button"
   developers: "Documentación para desarrolladores"
   dev_custom_css: "CSS personalizado y desarrollo"
   dev_write_css: "Cómo escribir CSS correcto en Navi+"
@@ -60,11 +60,11 @@ nav_guide:
   all_help: "Toda la ayuda →"
 
 nav_features:
-  tab_bar_desc: "Barra de navegación inferior fija para móvil, como una aplicación nativa"
-  mega_menu_desc: "Menú desplegable rico con columnas, imágenes y enlaces"
-  slide_menu_desc: "Panel deslizable suave, navegación multinivel"
-  fab_menu_desc: "Botón flotante de acceso rápido para acciones clave"
-  grid_menu_desc: "Cuadrícula de imágenes visual para categorías de productos"
+  tab_bar_desc: "Bottom Tab Bar: barra de navegación inferior fija para móvil, como una aplicación nativa"
+  mega_menu_desc: "Desktop Mega Menu: menú desplegable rico con columnas, imágenes y enlaces"
+  slide_menu_desc: "Hamburger Menu: panel deslizable suave, navegación multinivel"
+  fab_menu_desc: "Floating Button: botón flotante de acceso rápido para acciones clave"
+  grid_menu_desc: "Category Grid: cuadrícula de imágenes visual para categorías de productos"
 
 nav_toolbox:
   section_title: "Herramientas de soporte gratuitas"

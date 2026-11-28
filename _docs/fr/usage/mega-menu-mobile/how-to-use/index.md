@@ -1,5 +1,5 @@
 ---
-description: '**Les Mega Menus Mobiles** ne sont pas aussi courants sur mobile que les Tabbar ou les Slide Menus, car la zone de tapotement d''un Mega Menu est souvent trop petite pour les doigts des utilisateurs. Cependant...'
+description: '**Les Top Tab Bars** ne sont pas aussi courantes sur mobile que les Bottom Tab Bars ou les Hamburger Menus, car la zone de tapotement d''un mega menu est souvent trop petite pour les doigts des utilisateurs. Cependant...'
 lang: fr
 layout: default
 permalink: /fr/docs/usage/mega-menu-mobile/how-to-use/
@@ -7,9 +7,9 @@ title: Comment utiliser?
 ---
 # Comment utiliser?
 
-**Les Mega Menus Mobiles** ne sont pas aussi courants sur mobile que les Tabbar ou les Slide Menus, car la zone de tapotement d'un Mega Menu est souvent trop petite pour les doigts des utilisateurs. Cependant, parfois, vous voudrez peut-être maintenir une expérience cohérente entre le bureau et le mobile en utilisant un Mega Menu sur les deux plateformes.
+**Les Top Tab Bars** ne sont pas aussi courantes sur mobile que les Bottom Tab Bars ou les Hamburger Menus, car la zone de tapotement d'un mega menu est souvent trop petite pour les doigts des utilisateurs. Cependant, parfois, vous voudrez peut-être maintenir une expérience cohérente entre le bureau et le mobile en utilisant un mega menu sur les deux plateformes.
 
-Les Mega Menus Mobiles ont également des avantages : ils sont compacts, positionnés sous l'en-tête, et ne prennent pas d'espace à l'écran puisqu'ils flottent sur l'écran. En tant que menu de section, ils défilent avec la page.
+Les Top Tab Bars ont également des avantages : ils sont compacts, positionnés sous l'en-tête, et ne prennent pas d'espace à l'écran puisqu'ils flottent sur l'écran. En tant que menu de section, ils défilent avec la page.
 
 **Avantages clés :**
 
@@ -41,7 +41,7 @@ Les Mega Menus Mobiles ont également des avantages : ils sont compacts, positio
 
 L'**arbre de menu** est la partie la plus importante de tout menu — il définit la structure.
 
-Voici un exemple d'un arbre de menu de mega menu mobile :
+Voici un exemple d'un arbre de menu de Top Tab Bar :
 
 ```
 Menu

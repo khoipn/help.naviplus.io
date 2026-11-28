@@ -3,11 +3,11 @@ description: Konfigurieren Sie die Richtung, Breite, Schaltfläche zum Schließe
 lang: de
 layout: default
 permalink: /de/docs/setting/setting-slide/
-title: Einstellung Slide — Optionen für das Slide-Menü
+title: Einstellung Slide — Optionen für das Hamburger Menu
 ---
-# Einstellung Slide — Optionen für das Slide-Menü
+# Einstellung Slide — Optionen für das Hamburger Menu
 
-Diese Einstellungen gelten **nur für Slide-Menüs** (Kontext-Slide / Hamburger-Menü).
+Diese Einstellungen gelten **nur für Hamburger Menus** (Kontext-Slide / Hamburger-Menü).
 
 ---
 
@@ -60,7 +60,7 @@ Diese Einstellungen gelten **nur für Slide-Menüs** (Kontext-Slide / Hamburger-
 
 **Einstellung → Desktop → Untermenü-Richtung**
 
-Wenn das Slide-Menü als feste Seitenleiste auf dem Desktop angezeigt wird, können Untermenüs in 4 Richtungen geöffnet werden:
+Wenn das Hamburger Menu als feste Seitenleiste auf dem Desktop angezeigt wird, können Untermenüs in 4 Richtungen geöffnet werden:
 
 | Wert | Untermenü öffnet sich in Richtung |
 |---|---|

@@ -7,7 +7,7 @@ title: Veröffentlichen optimieren — Geschwindigkeit & UX
 ---
 # Veröffentlichen optimieren — Geschwindigkeit & UX
 
-Wenn Sie **Insert/Replace** (Abschnittsmenü) oder **CSS-Selector-Trigger** (Slide-Menü) verwenden, benötigt die Website einen kurzen Moment, um Navi+ zu laden. Während dieser Zeit ist das ursprüngliche Element (das alte Menü des Themas) weiterhin sichtbar — was zu einem **Aufblitzen** oder Layoutverschiebung führt.
+Wenn Sie **Insert/Replace** (Abschnittsmenü) oder **CSS-Selector-Trigger** (Hamburger Menu) verwenden, benötigt die Website einen kurzen Moment, um Navi+ zu laden. Während dieser Zeit ist das ursprüngliche Element (das alte Menü des Themas) weiterhin sichtbar — was zu einem **Aufblitzen** oder Layoutverschiebung führt.
 
 ---
 
@@ -15,9 +15,9 @@ Wenn Sie **Insert/Replace** (Abschnittsmenü) oder **CSS-Selector-Trigger** (Sli
 
 | Methode | Benötigt Optimierung? |
 |---|---|
-| Sticky / FAB (App-Embeds / `<head>`) | Nein — Menü wird zum DOM hinzugefügt, nichts ersetzt |
-| Slide-Menü — Methode 1 (von Navi+ Element öffnen) | Nein — Trigger-Button ist ein Navi+ Element |
-| **Slide-Menü — Methode 2 (CSS-Selector-Trigger)** | **Ja** — ursprüngliches Trigger-Element bleibt sichtbar, bis Navi+ lädt |
+| Sticky / Floating Button (App-Embeds / `<head>`) | Nein — Menü wird zum DOM hinzugefügt, nichts ersetzt |
+| Hamburger Menu — Methode 1 (von Navi+ Element öffnen) | Nein — Trigger-Button ist ein Navi+ Element |
+| **Hamburger Menu — Methode 2 (CSS-Selector-Trigger)** | **Ja** — ursprüngliches Trigger-Element bleibt sichtbar, bis Navi+ lädt |
 | **Abschnitt — Ersetzen** | **Ja** — ursprüngliches Menü wird zuerst angezeigt, dann durch Navi+ ersetzt |
 | Abschnitt — Vor/Nach Einfügen | Nicht erforderlich — zwei Menüs erscheinen nebeneinander |
 
@@ -62,9 +62,9 @@ nav.header__inline-menu ul.list-menu::before {
 
 ---
 
-## Sonderfall: Slide-Menü mit CSS-Selector-Trigger
+## Sonderfall: Hamburger Menu mit CSS-Selector-Trigger
 
-Wenn ein Slide-Menü einen CSS-Selector-Trigger verwendet (Methode 2), bleibt das ursprüngliche Trigger-Element (z. B. der Hamburger-Button des Themas) sichtbar und **funktioniert weiterhin** (öffnet das Slide-Panel des Themas), bis Navi+ lädt und das Ereignis überschreibt.
+Wenn ein Hamburger Menu einen CSS-Selector-Trigger verwendet (Methode 2), bleibt das ursprüngliche Trigger-Element (z. B. der Hamburger-Button des Themas) sichtbar und **funktioniert weiterhin** (öffnet das Slide-Panel des Themas), bis Navi+ lädt und das Ereignis überschreibt.
 
 ### Lösung A: Ursprüngliches Element ausblenden, Navi+ Element stattdessen als Trigger verwenden
 

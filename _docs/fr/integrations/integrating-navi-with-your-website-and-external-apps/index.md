@@ -40,7 +40,7 @@ Navi+ vous permet également de définir les classes et les attributions d'attri
 
 ### 5. Ouvrir un menu Slide de n'importe où sur votre site web
 
-Avec les menus slide, en plus de les ouvrir via des éléments de menu d'autres menus Navi+, vous pouvez également déclencher un menu slide Navi+ en appelant la fonction JavaScript : `naviman.openNaviMenu()`.\Par exemple : Créez un bouton flottant en utilisant HTML et CSS, puis assignez son action de clic pour ouvrir un menu Slide Navi+ – vous aurez instantanément un menu au look professionnel.
+Avec les Hamburger Menus, en plus de les ouvrir via des éléments de menu d'autres menus Navi+, vous pouvez également déclencher un Hamburger Menu Navi+ en appelant la fonction JavaScript : `naviman.openNaviMenu()`.\Par exemple : Créez un bouton flottant en utilisant HTML et CSS, puis assignez son action de clic pour ouvrir un Hamburger Menu Navi+ – vous aurez instantanément un menu au look professionnel.
 
 ### 6. Simuler des actions utilisateur (clic, focus, défilement, etc.)
 

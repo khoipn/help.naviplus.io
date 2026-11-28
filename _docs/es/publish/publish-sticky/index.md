@@ -1,13 +1,13 @@
 ---
-description: Publicar menús fijos (Tabbar, Encabezado móvil, FAB) en Navi+ — utilizando App Embeds para Shopify o inyección de scripts para sitios globales.
+description: Publicar menús fijos (Bottom Tab Bar, Encabezado móvil, Floating Button) en Navi+ — utilizando App Embeds para Shopify o inyección de scripts para sitios globales.
 lang: es
 layout: default
 permalink: /es/docs/publish/publish-sticky/
-title: Publicar fijo — Tabbar & FAB
+title: Publicar fijo — Bottom Tab Bar & Floating Button
 ---
-# Publicar Fijo — Tabbar & FAB
+# Publicar Fijo — Bottom Tab Bar & Floating Button
 
-Aplica a: **Tabbar**, **Encabezado Móvil**, **FAB / Barra de Soporte**
+Aplica a: **Bottom Tab Bar**, **Encabezado Móvil**, **Floating Button / Barra de Soporte**
 
 Los menús fijos son flotantes — siempre aparecen en la pantalla y no están adjuntos a una posición fija del DOM. El método de incrustación es el más simple: activa en todo el sitio a través de un único script.
 
@@ -65,8 +65,8 @@ Consulta [Filtro de Publicación](/docs/publish/publish-filter/) para más detal
 | Menú | Restricción |
 |---|---|
 | Encabezado Móvil | Toggle de escritorio deshabilitado — solo móvil |
-| FAB / Barra de Soporte | Sin selector de posición (FAB tiene su propio posicionamiento en la pestaña Configuración) |
-| Tabbar | Opciones completas disponibles para móvil + escritorio |
+| Floating Button / Barra de Soporte | Sin selector de posición (Floating Button tiene su propio posicionamiento en la pestaña Configuración) |
+| Bottom Tab Bar | Opciones completas disponibles para móvil + escritorio |
 
 ---
 

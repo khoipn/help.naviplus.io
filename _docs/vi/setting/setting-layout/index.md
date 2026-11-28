@@ -21,7 +21,7 @@ Kiểm soát khoảng cách bên ngoài và bên trong của **toàn bộ khung 
 | **Khoảng đệm Trên / Phải / Dưới / Trái (px)** | Khoảng cách bên trong khung menu, trước khi các mục được hiển thị |
 
 **Khi nào sử dụng:**
-- Đẩy một Tabbar lên trên thanh điều hướng của trình duyệt trên iOS: `Margin Bottom = 34`
+- Đẩy một Bottom Tab Bar lên trên thanh điều hướng của trình duyệt trên iOS: `Margin Bottom = 34`
 - Thêm khoảng cách giữa một Mega Menu và tiêu đề: `Margin Top = 8`
 
 ---
@@ -44,7 +44,7 @@ Các giá trị tham chiếu chung: tiêu đề chủ đề thường là `1000�
 
 ## Chiều rộng Submenu
 
-Áp dụng cho các submenu dropdown (Tabbar, Mega Menu một cột).
+Áp dụng cho các submenu dropdown (Bottom Tab Bar, Mega Menu một cột).
 
 | Trường | Mô tả | Mặc định |
 |---|---|---|

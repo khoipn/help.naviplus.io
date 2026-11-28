@@ -66,6 +66,6 @@ Enable **Add Badge** to show a small badge dot on the item corner — useful for
 
 Enable **"Show badge (+n) when items are in the cart"** to automatically display the number of products in the cart.
 
-Perfect for a Cart item in the Tab Bar:
+Perfect for a Cart item in the Bottom Tab Bar:
 - Empty cart → badge hidden.
 - 3 items in cart → badge shows **3**.

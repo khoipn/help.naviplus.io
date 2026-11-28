@@ -98,7 +98,7 @@ Sao chép ID nhúng của menu này, sau đó chèn vào block có tên "Navi+ t
 
 <details><summary>Hướng dẫn thêm menu này như một phần/block trong chủ đề Shopify</summary>
 <p>Dưới đây là hướng dẫn chi tiết về việc chèn menu Navi+ như một phần/block trong chủ đề Shopify của bạn. Phương pháp này cho phép bạn thêm menu theo cách tiêu chuẩn, được Shopify hỗ trợ, mặc dù nó không linh hoạt như các phương pháp khác do Navi+ cung cấp.</p>
-<p>Phương pháp này áp dụng cho <strong>Mega Menus</strong> và <strong>Grid Menus</strong>. Nó <strong>KHÔNG ÁP DỤNG</strong> cho <strong>Tabbar</strong>, <strong>FAB</strong>, hoặc <strong>Slide Menus</strong>.</p>
+<p>Phương pháp này áp dụng cho <strong>Mega Menus</strong> và <strong>Category Grids</strong>. Nó <strong>KHÔNG ÁP DỤNG</strong> cho <strong>Bottom Tab Bar</strong>, <strong>Floating Button</strong>, hoặc <strong>Hamburger Menus</strong>.</p>
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2FcdnKqInMqe14B9NBOTqr%2FHelp.MenuTree.1.1.7.png?alt=media&#x26;token=dcac5183-9433-4a11-bf2e-6508101ab089" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2FF5RAjnmtKv4kXRhIMxaV%2FHelp.MenuTree.1.1.8.png?alt=media&#x26;token=8eb3748c-16c6-4508-aebe-781d00c2a8d0" alt=""><figcaption></figcaption></figure>

@@ -57,7 +57,7 @@
       title: Pubblica su Squarespace / Altri
       url: /docs/usage/tabbar-bottom-navigation/publish-on-wordpress-woo-wix-others/
     processed_path: usage/tabbar-bottom-navigation
-    title: Tabbar (Bottom Navigation)
+    title: Bottom Tab Bar
     url: /docs/usage/tabbar-bottom-navigation/
   - children:
     - processed_path: usage/mega-menu-desktop/how-to-use
@@ -79,7 +79,7 @@
       title: FAQ
       url: /docs/usage/mega-menu-desktop/faq/
     processed_path: usage/mega-menu-desktop
-    title: Mega Menu (desktop)
+    title: Desktop Mega Menu
     url: /docs/usage/mega-menu-desktop/
   - children:
     - processed_path: usage/mega-menu-mobile/how-to-use
@@ -98,7 +98,7 @@
       title: Pubblica su Squarespace / Altri
       url: /docs/usage/mega-menu-mobile/publish-on-wordpress-woocommerce-wix-others/
     processed_path: usage/mega-menu-mobile
-    title: Mega Menu (mobile)
+    title: Top Tab Bar
     url: /docs/usage/mega-menu-mobile/
   - children:
     - processed_path: usage/slide-menu-hamburger-menu/how-to-use
@@ -120,7 +120,7 @@
       title: Pubblica su Squarespace / Altri
       url: /docs/usage/slide-menu-hamburger-menu/publish-on-wordpress-woocommerce-wix-others/
     processed_path: usage/slide-menu-hamburger-menu
-    title: Menu a scorrimento (Menu Hamburger)
+    title: Hamburger Menu
     url: /docs/usage/slide-menu-hamburger-menu/
   - children:
     - processed_path: usage/fab-floating-menu-quick-access/how-to-use
@@ -139,14 +139,14 @@
       title: Pubblica su Squarespace / Altri
       url: /docs/usage/fab-floating-menu-quick-access/publish-on-wordpress-woocommerce-wix-others/
     processed_path: usage/fab-floating-menu-quick-access
-    title: FAB - Menu Flottante / Accesso Rapido
+    title: Floating Button
     url: /docs/usage/fab-floating-menu-quick-access/
   - children:
     - processed_path: usage/grid-menu/how-to-use
       title: Come si usa?
       url: /docs/usage/grid-menu/how-to-use/
     - processed_path: usage/grid-menu/responsive-grid-menu
-      title: Menu a Griglia Responsivo
+      title: Category Grid Responsivo
       url: /docs/usage/grid-menu/responsive-grid-menu/
     - processed_path: usage/grid-menu/publishing-on-shopify
       title: Pubblicazione su Shopify
@@ -161,7 +161,7 @@
       title: Pubblica su Squarespace / Altri
       url: /docs/usage/grid-menu/publish-on-wordpress-woocommerce-wix-others/
     processed_path: usage/grid-menu
-    title: Menu a Griglia
+    title: Category Grid
     url: /docs/usage/grid-menu/
   processed_path: usage
   title: Utilizzo
@@ -218,7 +218,7 @@
     title: Impostazione delle regole di visualizzazione — Visibilità condizionale
     url: /docs/setting/setting-display-rules/
   - processed_path: setting/setting-slide
-    title: Impostazione slide — Opzioni del menu Slide
+    title: Impostazione slide — Opzioni dell'Hamburger Menu
     url: /docs/setting/setting-slide/
   processed_path: setting
   title: Impostazioni
@@ -228,13 +228,13 @@
     title: Panoramica della pubblicazione — Tipi di menu e metodi di distribuzione
     url: /docs/publish/publish-overview/
   - processed_path: publish/publish-sticky
-    title: Pubblica sticky — Tabbar & FAB
+    title: Pubblica sticky — Bottom Tab Bar & Floating Button
     url: /docs/publish/publish-sticky/
   - processed_path: publish/publish-slide
-    title: Pubblica slide — Menu contestuale
+    title: Pubblica slide — Hamburger Menu
     url: /docs/publish/publish-slide/
   - processed_path: publish/publish-section
-    title: Pubblica sezione — Mega menu & grid
+    title: Pubblica sezione — Mega Menu, Top Tab Bar & Category Grid
     url: /docs/publish/publish-section/
   - processed_path: publish/publish-filter
     title: Pubblica filtro — Regole dispositivo e URL

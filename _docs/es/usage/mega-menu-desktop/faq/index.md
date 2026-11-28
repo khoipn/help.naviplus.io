@@ -1,5 +1,5 @@
 ---
-description: Dos configuraciones evitan que tu Menú Mega Desktop se envuelva en una segunda línea o cambie a móvil demasiado pronto, y una te permite mostrarlo como menú Slide en móvil.
+description: Dos configuraciones evitan que tu Desktop Mega Menu se envuelva en una segunda línea o cambie a móvil demasiado pronto, y una te permite mostrarlo como menú Slide en móvil.
 lang: es
 layout: default
 permalink: /es/docs/usage/mega-menu-desktop/faq/
@@ -7,7 +7,7 @@ title: FAQ
 ---
 # FAQ
 
-#### Pregunta 1: ¿Cómo evito que mi Menú Mega Desktop se envuelva en una segunda línea?
+#### Pregunta 1: ¿Cómo evito que mi Desktop Mega Menu se envuelva en una segunda línea?
 
 Hay dos situaciones que pueden romper la maquetación de una barra de Menú Mega de escritorio: demasiados elementos de nivel superior, o el sitio visto en una ventana más estrecha que un escritorio estándar. Dos configuraciones bajo `Setting → Layout → Desktop` solucionan esto — sin código requerido.
 
@@ -81,7 +81,7 @@ De forma predeterminada, cualquier pantalla más estrecha que 768px cambia todo 
   <text x="76" y="160" font-size="11" fill="#6b7280">Show navigation arrows when the menu overflows</text>
   <rect x="520" y="130" width="40" height="22" rx="11" fill="#1a7a4f"/>
   <circle cx="550" cy="141" r="9" fill="#fff"/>
-  <text x="40" y="188" font-size="11" fill="#6b7280">Both cards only appear for a Desktop Mega Menu — not Tabbar, FAB, Slide, or Mobile Mega Menu.</text>
+  <text x="40" y="188" font-size="11" fill="#6b7280">Both cards only appear for a Desktop Mega Menu — not Bottom Tab Bar, Floating Button, Hamburger Menu, or Top Tab Bar.</text>
 </svg>
 
 </div>
@@ -121,16 +121,16 @@ Ejemplo: punto de ruptura = `600` con navegación de desbordamiento de menú act
 | Ancho de pantalla | Comportamiento |
 |---|---|
 | Menos de 600px | Menú móvil / hamburguesa |
-| 600px – 768px | Menú Mega Desktop, botón de flecha mantiene elementos en una fila |
-| Más de 768px | Menú Mega Desktop, comportamiento estándar |
+| 600px – 768px | Desktop Mega Menu, botón de flecha mantiene elementos en una fila |
+| Más de 768px | Desktop Mega Menu, comportamiento estándar |
 
-Estas dos configuraciones son independientes y solo afectan al Menú Mega Desktop — no al Tabbar, FAB, menú Slide o Menú Mega Móvil.
+Estas dos configuraciones son independientes y solo afectan al Desktop Mega Menu — no al Bottom Tab Bar, Floating Button, menú Slide o Menú Mega Móvil.
 
 ***
 
-#### Pregunta 2: ¿Cómo puedo mostrar mi Menú Mega Desktop como menú Slide en móvil?
+#### Pregunta 2: ¿Cómo puedo mostrar mi Desktop Mega Menu como menú Slide en móvil?
 
-A veces deseas el enfoque clásico de respuesta: construir un Menú Mega Desktop y dejar que se contraiga automáticamente en un menú Slide (Hamburguesa) en móvil, en lugar de construir un menú móvil separado desde cero.
+A veces deseas el enfoque clásico de respuesta: construir un Desktop Mega Menu y dejar que se contraiga automáticamente en un Hamburger Menu en móvil, en lugar de construir un menú móvil separado desde cero.
 
 <div style="display:flex;gap:1rem;flex-wrap:wrap;margin:1.25rem 0;">
 <div style="flex:1 1 260px;border-left:3px solid #1a7a4f;background:#e6f4ed;padding:0.85rem 1.1rem;border-radius:0 8px 8px 0;">
@@ -143,13 +143,13 @@ A veces deseas el enfoque clásico de respuesta: construir un Menú Mega Desktop
 </div>
 </div>
 
-Para la navegación principal de una tienda, un menú diseñado para móvil desde el principio — un menú Slide, Grid o TabBar dedicado — generalmente vale el mantenimiento extra.
+Para la navegación principal de una tienda, un menú diseñado para móvil desde el principio — un menú Slide, Grid o Bottom Tab Bar dedicado — generalmente vale el mantenimiento extra.
 
-> Término medio: refleja el Menú Mega Desktop en un menú Slide con `Smart responsive` (pasos abajo), y añade un elemento TabBar que lo abra directamente. Establece el campo `Link To` del elemento en `open:NaviMenu(SF-xxxxxxxxxx)` (Business / Elite) — usando el ID de incrustación del menú Slide — para que los visitantes móviles obtengan un punto de entrada real en la barra inferior en lugar de un icono de hamburguesa oculto.
+> Término medio: refleja el Desktop Mega Menu en un menú Slide con `Smart responsive` (pasos abajo), y añade un elemento Bottom Tab Bar que lo abra directamente. Establece el campo `Link To` del elemento en `open:NaviMenu(SF-xxxxxxxxxx)` (Business / Elite) — usando el ID de incrustación del menú Slide — para que los visitantes móviles obtengan un punto de entrada real en la barra inferior en lugar de un icono de hamburguesa oculto.
 
 ##### Configurar Smart responsive
 
-Abre tu Menú Mega Desktop → `Setting → Mobile` → tarjeta `Smart responsive`. Incrusta una referencia activa de este menú en un menú Slide — solo mantienes editando contenido aquí, y la versión móvil se actualiza automáticamente.
+Abre tu Desktop Mega Menu → `Setting → Mobile` → tarjeta `Smart responsive`. Incrusta una referencia activa de este menú en un menú Slide — solo mantienes editando contenido aquí, y la versión móvil se actualiza automáticamente.
 
 <div align="center">
 
@@ -174,7 +174,7 @@ Abre tu Menú Mega Desktop → `Setting → Mobile` → tarjeta `Smart responsiv
   <text x="315" y="172" font-size="10" text-anchor="middle" fill="#6b7280">Smart</text>
   <text x="315" y="184" font-size="10" text-anchor="middle" fill="#6b7280">responsive</text>
 
-  <text x="360" y="20" font-size="13" font-weight="600" fill="#1a1d21">Slide menu — flattened to 1 column</text>
+  <text x="360" y="20" font-size="13" font-weight="600" fill="#1a1d21">Hamburger Menu — flattened to 1 column</text>
   <rect x="360" y="30" width="130" height="250" rx="16" fill="#1a1d21"/>
   <rect x="368" y="42" width="114" height="226" rx="4" fill="#fff"/>
   <text x="425" y="60" font-size="10.5" font-weight="600" text-anchor="middle" fill="#1a1d21">Collections</text>
@@ -201,5 +201,5 @@ Una vez incrustado, la tarjeta muestra `This menu already shows on mobile` con u
 
 ##### Ajustar la copia móvil
 
-- **Ocultar elementos solo de escritorio.** Abre el elemento en el Menú Mega Desktop → `Visibility` → activa `Exclude when embedded`. Se mantiene en escritorio y desaparece solo de la copia móvil.
+- **Ocultar elementos solo de escritorio.** Abre el elemento en el Desktop Mega Menu → `Visibility` → activa `Exclude when embedded`. Se mantiene en escritorio y desaparece solo de la copia móvil.
 - **Añadir elementos solo móviles.** El menú Slide no está limitado a lo que la referencia trae — añade elementos regulares de nivel 1 directamente al lado del incrustado para cosas que la barra de escritorio no necesita: un botón de llamada/WhatsApp, horario de tienda, un selector de idioma, o enlaces que normalmente viven en el encabezado o pie del tema. Estos viven directamente en el menú Slide y no tocan la versión de escritorio en absoluto.

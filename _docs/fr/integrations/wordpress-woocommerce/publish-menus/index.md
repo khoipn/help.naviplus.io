@@ -11,18 +11,18 @@ Navi+ a deux modes de publication — **collant** et **section** — et le plugi
 
 | Type de menu | Mode | Où il apparaît |
 | --- | --- | --- |
-| Tab Bar | Collant | Ancré à la fenêtre d'affichage, sur tout le site |
-| FAB | Collant | Bouton flottant, sur tout le site |
-| Slide Menu | Collant / contextuel | Déclenché en appuyant sur n'importe quel élément |
-| Mega Menu (Desktop) | Section | À la position où vous l'intégrez |
-| Mega Menu (Mobile) | Section | À la position où vous l'intégrez |
-| Grid Menu | Section | À la position où vous l'intégrez |
+| Bottom Tab Bar | Collant | Ancré à la fenêtre d'affichage, sur tout le site |
+| Floating Button | Collant | Bouton flottant, sur tout le site |
+| Hamburger Menu | Collant / contextuel | Déclenché en appuyant sur n'importe quel élément |
+| Desktop Mega Menu | Section | À la position où vous l'intégrez |
+| Top Tab Bar | Section | À la position où vous l'intégrez |
+| Category Grid | Section | À la position où vous l'intégrez |
 
 Voir [Aperçu de la publication]({{ site.baseurl }}/docs/publish/publish-overview/) pour la comparaison complète entre collant et section.
 
 ---
 
-## Menus collants — Tab Bar, FAB, Slide
+## Menus collants — Bottom Tab Bar, Floating Button, Hamburger Menu
 
 Avec le plugin installé et votre premier menu enregistré, les menus collants marqués **Publié** dans l'éditeur s'affichent automatiquement sur chaque page de votre site.
 
@@ -43,7 +43,7 @@ Si un menu collant n'apparaît pas, vérifiez :
 
 ---
 
-## Menus de section — Mega Menu, Grid
+## Menus de section — Desktop Mega Menu, Top Tab Bar, Category Grid
 
 Les menus de section doivent être placés à un endroit spécifique dans une page. Le plugin offre trois méthodes.
 

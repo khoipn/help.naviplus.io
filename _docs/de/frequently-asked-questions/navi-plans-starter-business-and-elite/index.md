@@ -7,7 +7,7 @@ title: Pläne & Preisvergleich
 ---
 # Pläne & Preisvergleich
 
-Alle Pläne beinhalten jeden Menütetyp — Tab Bar, Mega Menu, Slide Menu, Grid Menu und FAB.
+Alle Pläne beinhalten jeden Menütetyp — Bottom Tab Bar, Mega Menu, Hamburger Menu, Category Grid und Floating Button.
 
 <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin:1.75rem 0">
 
@@ -74,7 +74,7 @@ Alle Pläne beinhalten jeden Menütetyp — Tab Bar, Mega Menu, Slide Menu, Grid
 ## Starter — Kostenlos
 
 - Lebenslange Nutzung — $0/Monat, keine Kreditkarte erforderlich
-- 1 Navi+ Menü (jeder Typ: Tab Bar, Mega Menu, Slide Menu, Grid, FAB)
+- 1 Navi+ Menü (jeder Typ: Bottom Tab Bar, Mega Menu, Hamburger Menu, Grid, Floating Button)
 - Bis zu 50.000 Navi+ Ansichten
 - Datenanalysen für 30 Tage verfügbar
 - Infrastruktur SLA 99.00%

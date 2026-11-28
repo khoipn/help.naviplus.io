@@ -48,7 +48,7 @@ Configurado por separado para móvil y escritorio.
 
 ---
 
-### Posición de la pantalla (Sticky / Tabbar solo)
+### Posición de la pantalla (Sticky / Bottom Tab Bar solo)
 
 Elige una posición de un selector de botones de radio con ilustraciones visuales.
 

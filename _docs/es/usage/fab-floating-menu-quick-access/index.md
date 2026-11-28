@@ -3,9 +3,9 @@ description: '- ¿Cómo usar?'
 lang: es
 layout: default
 permalink: /es/docs/usage/fab-floating-menu-quick-access/
-title: FAB - Menú Flotante / Acceso Rápido
+title: Floating Button
 ---
-# FAB - Menú Flotante / Acceso Rápido
+# Floating Button
 
 - [¿Cómo usar?](https://help.shopifas.com/manual/website/help.naviplus.io/usage/fab-floating-menu-quick-access/how-to-use.md "How to use?")
 - [Publicando en Shopify](https://help.shopifas.com/manual/website/help.naviplus.io/usage/fab-floating-menu-quick-access/publishing-on-shopify.md "Publishing on Shopify")

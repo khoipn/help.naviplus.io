@@ -63,9 +63,9 @@ Wiederhole die Schritte 3–4, bis das Menü richtig aussieht, und klicke dann a
 
 ---
 
-## Fallstudie — eine Tab Bar mit Claude aufräumen
+## Fallstudie — eine Bottom Tab Bar mit Claude aufräumen
 
-**Kontext:** Ein Shop hat eine unübersichtliche Tab Bar mit 8 Elementen und möchte sie auf 5 Elemente kürzen und Icons hinzufügen, während alle bestehenden Links erhalten bleiben.
+**Kontext:** Ein Shop hat eine unübersichtliche Bottom Tab Bar mit 8 Elementen und möchte sie auf 5 Elemente kürzen und Icons hinzufügen, während alle bestehenden Links erhalten bleiben.
 
 1. **Backup:** ⋮ Mehr → Backup / Restore → speichere eine Kopie.
 2. **Schritt 1 — Trainiere die KI:** Öffne Claude (Opus 4.7), klicke in Navi+ auf **Trainingsdokumente öffnen**, kopiere alles und füge es in Claude ein.
@@ -81,4 +81,4 @@ Wiederhole die Schritte 3–4, bis das Menü richtig aussieht, und klicke dann a
 5. **Schritt 4 — Anwenden:** Claude gibt neues JSON zurück. Kopiere es, füge es in das Feld **Anwenden** in Navi+ ein → klicke auf **Anwenden**.
 6. Prüfen: 5 Elemente, vollständige Icons, ursprüngliche Links intakt. Weitere Anpassungen nötig? Wiederhole die Schritte 3–4. Zufrieden? Klicke auf **Speichern**.
 
-**Ergebnis:** Eine aufgeräumte Tab Bar mit 5 Elementen und Icons, alle Links erhalten — ohne jedes Element von Hand zu bearbeiten.
+**Ergebnis:** Eine aufgeräumte Bottom Tab Bar mit 5 Elementen und Icons, alle Links erhalten — ohne jedes Element von Hand zu bearbeiten.

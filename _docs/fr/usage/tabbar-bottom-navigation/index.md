@@ -3,9 +3,9 @@ description: '- Comment utiliser?'
 lang: fr
 layout: default
 permalink: /fr/docs/usage/tabbar-bottom-navigation/
-title: Tabbar (Bottom Navigation)
+title: Bottom Tab Bar
 ---
-# Tabbar (Bottom Navigation)
+# Bottom Tab Bar
 
 - [Comment utiliser?](https://help.shopifas.com/manual/website/help.naviplus.io/usage/tabbar-bottom-navigation/how-to-use.md "How to use?")
 - [Publication sur Shopify](https://help.shopifas.com/manual/website/help.naviplus.io/usage/tabbar-bottom-navigation/publishing-on-shopify.md "Publishing on Shopify")

@@ -25,9 +25,9 @@ Esto significa que si estás utilizando múltiples aplicaciones, Navi+ puede a v
 
 Actualmente, Navi+ tiene alta prioridad al cargarse en sitios web de Shopify. Sin embargo, todavía hay un cierto retraso. Abordaremos estos problemas uno por uno aquí:
 
-#### Slide Menu: Agregar un efecto de carga y bloquear el selector del disparador
+#### Hamburger Menu: Agregar un efecto de carga y bloquear el selector del disparador
 
-Muy simple: solo ingresa el selector CSS que usas para el Slide Menu en la sección de incrustación de la aplicación Navi+ (ver imagen a continuación).
+Muy simple: solo ingresa el selector CSS que usas para el Hamburger Menu en la sección de incrustación de la aplicación Navi+ (ver imagen a continuación).
 
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2FYlq4CLWLSuRLKnmYmBHj%2F1.1.png?alt=media&#x26;token=c806da22-bcf7-4bfe-b88c-b5e17d95803b" alt=""><figcaption></figcaption></figure>
 

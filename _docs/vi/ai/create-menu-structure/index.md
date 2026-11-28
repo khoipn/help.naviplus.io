@@ -52,8 +52,8 @@ AI chỉ dựng **khung cấu trúc** (các mục, cấp bậc, icon). Bạn nê
 ## Ví dụ mô tả
 
 - Cửa hàng thời trang nam: Trang chủ, Áo (Áo thun, Sơ mi, Áo khoác), Quần, Phụ kiện, Sale, Liên hệ.
-- Tab bar 5 mục cho app giao đồ ăn: Trang chủ, Tìm kiếm, Giỏ hàng, Đơn hàng, Tài khoản.
-- Slide menu cho blog: Bài mới, Chuyên mục (Công nghệ, Du lịch, Ẩm thực), Giới thiệu, Liên hệ.
+- Bottom Tab Bar 5 mục cho app giao đồ ăn: Trang chủ, Tìm kiếm, Giỏ hàng, Đơn hàng, Tài khoản.
+- Hamburger Menu cho blog: Bài mới, Chuyên mục (Công nghệ, Du lịch, Ẩm thực), Giới thiệu, Liên hệ.
 - Mega menu cho cửa hàng điện máy với 4 nhóm: Điện thoại, Laptop, Phụ kiện, Khuyến mãi — mỗi nhóm 4–5 mục con.
 
 ---

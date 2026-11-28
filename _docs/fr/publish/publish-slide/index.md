@@ -1,15 +1,15 @@
 ---
-description: Publier des menus de diaporama (contexte) dans Navi+ — activer le basculement puis configurer un déclencheur pour ouvrir le menu.
+description: Publier des Hamburger Menus dans Navi+ — activer le basculement puis configurer un déclencheur pour ouvrir le menu.
 lang: fr
 layout: default
 permalink: /fr/docs/publish/publish-slide/
-title: Publier un diaporama — Menu contextuel
+title: Publier un Hamburger Menu
 ---
-# Publier un diaporama — Menu contextuel
+# Publier un Hamburger Menu
 
-S'applique à : **Menu contextuel**
+S'applique à : **Hamburger Menu**
 
-Les menus contextuels sont **différents des Sticky** : après publication, le menu **n'apparaît pas automatiquement** sur la page. Il ne s'ouvre que lorsqu'il est déclenché par une action. C'est la distinction clé par rapport aux menus Sticky.
+Les Hamburger Menus sont **différents des Sticky** : après publication, le menu **n'apparaît pas automatiquement** sur la page. Il ne s'ouvre que lorsqu'il est déclenché par une action. C'est la distinction clé par rapport aux menus Sticky.
 
 ---
 
@@ -45,7 +45,7 @@ Après l'étape 2, le menu est chargé sur le site web mais **dans un état cach
 
 Activez le **"Publier ce menu"** basculement dans la fenêtre de publication.
 
-> Après cette étape, le menu **n'apparaîtra pas** encore sur le site web. C'est attendu — les menus contextuels nécessitent un déclencheur pour s'ouvrir.
+> Après cette étape, le menu **n'apparaîtra pas** encore sur le site web. C'est attendu — les Hamburger Menus nécessitent un déclencheur pour s'ouvrir.
 
 ---
 
@@ -66,15 +66,15 @@ open:NaviMenu(ABC123)
 Nécessite **le plan Business ou supérieur** (besoin de 2+ menus).
 
 **Mobile — cas d'utilisation courants :**
-- Un Tabbar avec un premier élément comme "☰ Menu" qui ouvre le menu contextuel — **la configuration la plus courante**
-- Un menu FAB & Support avec un seul élément qui ouvre le menu contextuel
-- Un Mega menu mobile avec un élément "☰ Menu" sous l'en-tête
+- Une Bottom Tab Bar avec un premier élément comme "☰ Menu" qui ouvre le Hamburger Menu — **la configuration la plus courante**
+- Un Floating Button (FAB & Support) avec un seul élément qui ouvre le Hamburger Menu
+- Une Top Tab Bar avec un élément "☰ Menu" sous l'en-tête
 
 **Bureau — cas d'utilisation courants :**
-- Un Mega menu de bureau avec un élément "☰ Menu" — maintient une expérience cohérente avec le mobile
-- Un Mega menu de bureau avec un seul élément "☰" placé avant le logo — reflète le hamburger mobile sur le bureau (nécessite un peu de CSS ; [contactez-nous](mailto:support@naviplus.io) si vous avez besoin d'aide)
-- Un menu FAB & Support avec un seul élément qui ouvre le menu contextuel
-- Un Tabbar avec un élément "☰ Menu"
+- Un Desktop Mega Menu avec un élément "☰ Menu" — maintient une expérience cohérente avec le mobile
+- Un Desktop Mega Menu avec un seul élément "☰" placé avant le logo — reflète le hamburger mobile sur le bureau (nécessite un peu de CSS ; [contactez-nous](mailto:support@naviplus.io) si vous avez besoin d'aide)
+- Un Floating Button (FAB & Support) avec un seul élément qui ouvre le Hamburger Menu
+- Une Bottom Tab Bar avec un élément "☰ Menu"
 
 ---
 
@@ -107,7 +107,7 @@ Une fois configuré, ajoutez un indicateur de chargement à l'élément remplac�
 
 ### Avancé (Bureau) : Barre latérale fixe
 
-Au lieu d'ouvrir/fermer, le menu contextuel peut s'afficher comme une barre latérale toujours visible sur le bureau.
+Au lieu d'ouvrir/fermer, le Hamburger Menu peut s'afficher comme une barre latérale toujours visible sur le bureau.
 
 **Comment activer :** Allez dans **Avancé** → **Direction d'apparition** → sélectionnez l'option Barre latérale fixe → activez "Afficher un menu fixe sur le bureau".
 
@@ -123,19 +123,19 @@ Appelez cette fonction depuis n'importe où dans le code de la page :
 naviman.openNaviMenu('EMBED_ID')
 ```
 
-Convient pour intégrer le menu contextuel dans une interface utilisateur personnalisée sans sélecteur fixe.
+Convient pour intégrer le Hamburger Menu dans une interface utilisateur personnalisée sans sélecteur fixe.
 
 ---
 
 ## Dépannage
 
 **Basculement activé mais le menu n'apparaît pas ?**
-→ Comportement correct. Les menus contextuels ont besoin d'un déclencheur (Étape 3). Vérifiez qu'au moins une méthode est configurée.
+→ Comportement correct. Les Hamburger Menus ont besoin d'un déclencheur (Étape 3). Vérifiez qu'au moins une méthode est configurée.
 
 **Sélecteur CSS ne fonctionne pas ?**
 1. Utilisez **Navi+ Mode Débogage** pour trouver le sélecteur exact pour l'élément.
 2. Vérifiez que l'élément existe réellement sur la page (certains thèmes cachent/suppriment des éléments à certains points de rupture).
 3. Essayez d'ajouter `(M)` ou `(D)` suffixe pour séparer par appareil.
 
-**Vous voulez plusieurs menus contextuels sur la même page ?**
+**Vous voulez plusieurs Hamburger Menus sur la même page ?**
 → Créez des menus séparés, chacun avec un `embed_id` différent, en utilisant des déclencheurs différents.

@@ -21,7 +21,7 @@ Tout le monde n'est pas expert en technologie ou en design UI/UX, ce qui rend di
 
 ### Pourquoi ce service est-il fait pour vous ?
 
-Choisir le bon menu pour votre site peut être difficile — une barre inférieure pour mobile, un menu grille pour la page d'accueil, un mega menu pour le bureau, un bouton d'action flottant (FAB) pour le support, et un menu slide pour la navigation complète ?
+Choisir le bon menu pour votre site peut être difficile — une Bottom Tab Bar pour mobile, une Category Grid pour la page d'accueil, un Desktop Mega Menu pour le bureau, un Floating Button pour le support, et un Hamburger Menu pour la navigation complète ?
 
 * Vous pourriez avoir besoin de personnaliser les couleurs, polices et style de votre menu pour correspondre au design de votre site, mais vous ne connaissez pas les outils.
 * Vous pourriez avoir besoin de l'avis d'experts en UI/UX sur la qualité visuelle et l'optimisation de votre menu.

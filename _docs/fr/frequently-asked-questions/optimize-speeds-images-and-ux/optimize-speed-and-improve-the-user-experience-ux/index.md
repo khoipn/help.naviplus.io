@@ -25,9 +25,9 @@ Cela signifie que si vous utilisez plusieurs applications, Navi+ peut parfois ê
 
 Actuellement, Navi+ a une haute priorité lors du chargement sur les sites Web Shopify. Cependant, il y a encore un certain délai. Nous allons aborder ces problèmes un par un ici :
 
-#### Slide Menu : Ajouter un effet de chargement et verrouiller le sélecteur de déclenchement
+#### Hamburger Menu : Ajouter un effet de chargement et verrouiller le sélecteur de déclenchement
 
-Très simple : il suffit d'entrer le sélecteur CSS que vous utilisez pour le Slide Menu dans la section d'intégration de l'application Navi+ (voir l'image ci-dessous).
+Très simple : il suffit d'entrer le sélecteur CSS que vous utilisez pour le Hamburger Menu dans la section d'intégration de l'application Navi+ (voir l'image ci-dessous).
 
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2FYlq4CLWLSuRLKnmYmBHj%2F1.1.png?alt=media&#x26;token=c806da22-bcf7-4bfe-b88c-b5e17d95803b" alt=""><figcaption></figcaption></figure>
 
@@ -35,7 +35,7 @@ Très simple : il suffit d'entrer le sélecteur CSS que vous utilisez pour le Sl
 
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2FgvnasnKF0IHLNHJUnl8n%2F1.3.png?alt=media&#x26;token=47ae5ab0-eb82-4fa7-99ae-264869a09059" alt=""><figcaption></figcaption></figure>
 
-#### Mega Menu (mode de remplacement) : Ajouter un effet de chargement et verrouiller le sélecteur de déclenchement
+#### Desktop Mega Menu (mode de remplacement) : Ajouter un effet de chargement et verrouiller le sélecteur de déclenchement
 
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2Fk4HYuop9Aq2GRnk4OEWT%2F2.1.png?alt=media&#x26;token=ddeb17b5-23d7-4870-b9ac-fb95b6e250b7" alt=""><figcaption></figcaption></figure>
 

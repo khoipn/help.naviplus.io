@@ -85,7 +85,7 @@ Abre componentes de UI del tema sin salir de la página.
 
 | Acción | Sintaxis |
 |---|---|
-| Abrir un menú deslizante de Navi+ | `open:NaviMenu(SF-XXXXXXXXXX)` |
+| Abrir un Hamburger Menu de Navi+ | `open:NaviMenu(SF-XXXXXXXXXX)` |
 | Hacer clic en un elemento CSS | `open:clickTo(#cart-button)` |
 | Enfocar un campo de entrada | `open:focusTo(.search-input)` |
 | Abrir búsqueda del tema / cajón del carrito | Usa el popup de ayuda → *Abrir paneles* |

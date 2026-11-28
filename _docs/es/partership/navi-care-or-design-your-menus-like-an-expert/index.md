@@ -21,7 +21,7 @@ No todo el mundo es experto en tecnología o diseño UI/UX, lo que dificulta cre
 
 ### ¿Por qué este servicio es adecuado para ti?
 
-Elegir el menú correcto para tu sitio web puede ser un desafío — ¿una barra inferior para móvil, un menú de cuadrícula para la página de inicio, un mega menú para escritorio, un botón de acción flotante (FAB) para soporte y un menú deslizante para navegación completa?
+Elegir el menú correcto para tu sitio web puede ser un desafío — ¿una barra inferior para móvil, un Category Grid para la página de inicio, un mega menú para escritorio, un botón de acción flotante (Floating Button) para soporte y un Hamburger Menu para navegación completa?
 
 * Puede que necesites personalizar los colores, fuentes y estilo de tu menú para que coincida con el diseño de tu sitio, pero no estés familiarizado con las herramientas.
 * Puede que necesites retroalimentación de expertos en UI/UX sobre si el diseño de tu menú es visualmente atractivo y está optimizado.

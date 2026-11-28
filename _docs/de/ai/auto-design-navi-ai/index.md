@@ -33,7 +33,7 @@ Lass Navi+ die gesamte KI-Arbeit übernehmen — beschreibe einfach das gewünsc
 ## So verwendest du es
 
 1. Öffne die Karte **Automatisches Design mit Navi+ AI**.
-2. Tippe eine Beschreibung in das Chatfeld, z. B. „Erstelle eine Tab Bar mit 5 Elementen für einen Modeshop, in Schwarz und Weiß."
+2. Tippe eine Beschreibung in das Chatfeld, z. B. „Erstelle eine Bottom Tab Bar mit 5 Elementen für einen Modeshop, in Schwarz und Weiß."
 3. (Optional) Hänge mit der Schaltfläche **Hochladen** ein Referenzbild an, damit die KI dem Layout/den Farben folgt.
 4. Klicke auf **Senden**. Die KI liefert ein Design und wendet es zur Vorschau auf den Editor an.
 5. Chatte weiter, um zu verfeinern („ändere das Kontakt-Icon", „entferne das letzte Element")... oder klicke auf **Neuer Chat**, um von vorne zu beginnen.
@@ -51,7 +51,7 @@ Diese Funktion ist im Plan **Business / Elite** enthalten. In einem niedrigeren 
 
 ## Beispiel-Prompts
 
-- Erstelle eine Tab Bar mit 5 Elementen für einen Kosmetikshop, in pastellrosa Tönen.
+- Erstelle eine Bottom Tab Bar mit 5 Elementen für einen Kosmetikshop, in pastellrosa Tönen.
 - Füge jedem Element ein Icon hinzu und verwandle das letzte Element in eine auffällige Kontakt-Schaltfläche.
 - Gestalte ein Mega Menu wie das Bild, das ich gerade gesendet habe. *(hänge mit der Schaltfläche Hochladen ein Bild an)*
 - Entferne das Element Blog, führe Aktionen und Sale zu einem zusammen.
@@ -60,17 +60,17 @@ Diese Funktion ist im Plan **Business / Elite** enthalten. In einem niedrigeren 
 
 ## Fallstudie — eine Kosmetik-Tab-Bar in 3 Chat-Runden bauen
 
-**Kontext:** Ein neuer Kosmetikshop ohne Menü möchte eine Tab Bar, die zu seiner pastellrosa Marke passt.
+**Kontext:** Ein neuer Kosmetikshop ohne Menü möchte eine Bottom Tab Bar, die zu seiner pastellrosa Marke passt.
 
 1. **Sichere** zur Sicherheit zuerst (⋮ Mehr → Backup / Restore).
 2. Öffne die Karte **Automatisches Design mit Navi+ AI**. Runde 1:
 
    ```
-   Erstelle eine Tab Bar mit 5 Elementen für einen Kosmetikshop: Startseite, Produkte,
+   Erstelle eine Bottom Tab Bar mit 5 Elementen für einen Kosmetikshop: Startseite, Produkte,
    Angebote, Beauty-Guide, Konto. Pastellrosa Töne.
    ```
 
-   Die KI baut die Tab Bar und zeigt sie sofort in der Vorschau an.
+   Die KI baut die Bottom Tab Bar und zeigt sie sofort in der Vorschau an.
 3. Runde 2 — hänge mit der Schaltfläche **Hochladen** ein Beispiel-UI-Bild an und tippe dann:
 
    ```
@@ -85,4 +85,4 @@ Diese Funktion ist im Plan **Business / Elite** enthalten. In einem niedrigeren 
 
 5. Zufrieden, klicke auf **Speichern**. Wenn du das nächste Mal Änderungen brauchst, klicke auf **Verlauf**, um diese Sitzung erneut zu öffnen.
 
-**Ergebnis:** Eine Tab Bar, die zur Marke passt, in 3 Chat-Runden fertiggestellt, ohne Navi+ zu verlassen.
+**Ergebnis:** Eine Bottom Tab Bar, die zur Marke passt, in 3 Chat-Runden fertiggestellt, ohne Navi+ zu verlassen.

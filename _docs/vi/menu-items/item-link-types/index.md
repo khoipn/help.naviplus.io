@@ -85,7 +85,7 @@ Open theme UI components without leaving the page.
 
 | Action | Syntax |
 |---|---|
-| Open a Navi+ Slide menu | `open:NaviMenu(SF-XXXXXXXXXX)` |
+| Open a Navi+ Hamburger Menu | `open:NaviMenu(SF-XXXXXXXXXX)` |
 | Click a CSS element | `open:clickTo(#cart-button)` |
 | Focus an input field | `open:focusTo(.search-input)` |
 | Open theme search / cart drawer | Use the help popup → *Open panels* |

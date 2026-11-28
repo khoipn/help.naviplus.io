@@ -27,8 +27,8 @@ Veuillez prêter attention aux raccourcis clavier ci-dessous pour travailler plu
 
 Vous pouvez ensuite le coller dans les paramètres du **Publish Menu** pour :
 
-* Mega Menu / Grid Menu : pour insérer le menu avant, après ou remplacer le sélecteur CSS cible
-* Slide Menu : pour déclencher le slide menu lorsque le sélecteur CSS cible est cliqué ou tapé
+* Mega Menu / Category Grid : pour insérer le menu avant, après ou remplacer le sélecteur CSS cible
+* Hamburger Menu : pour déclencher le menu coulissant lorsque le sélecteur CSS cible est cliqué ou tapé
 
 **Raccourci 2.** Naviguer entre les niveaux de sélecteurs
 

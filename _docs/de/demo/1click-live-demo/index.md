@@ -15,11 +15,11 @@ Besuchen Sie die Demo unter [showcase.naviplus.io](https://showcase.naviplus.io/
 
 Verwenden Sie den Geräteschalter (Mobil / Tablet / Desktop) und den Standortauswähler, um verschiedene Store-Konfigurationen mit:
 
-* **Tab Bar** — feste Navigationsleiste am unteren Rand für mobile Geräte
-* **Mega Menu** — reichhaltiges Dropdown mit Spalten, Bildern und Links (Desktop)
-* **Slide Menu** — schiebendes Panel mit mehrstufiger Navigation
+* **Bottom Tab Bar** — feste Navigationsleiste am unteren Rand für mobile Geräte
+* **Desktop Mega Menu** — reichhaltiges Dropdown mit Spalten, Bildern und Links (Desktop)
+* **Hamburger Menu** — schiebendes Panel mit mehrstufiger Navigation
 * **Sticky Navbar** — Navigationsleiste, die beim Scrollen haften bleibt
-* **FAB / Floating Menu** — schwebende Schaltfläche für schnellen Zugriff (WhatsApp, Chat & mehr)
-* **Grid Menu** — Bildraster zur Präsentation der Hauptkategorien
+* **Floating Button** — schwebende Schaltfläche für schnellen Zugriff (WhatsApp, Chat & mehr)
+* **Category Grid** — Bildraster zur Präsentation der Hauptkategorien
 
 Besuchen Sie [showcase.naviplus.io](https://showcase.naviplus.io/ "showcase.naviplus.io") auf jedem Gerät oder scannen Sie den QR-Code auf der Demoseite, um ihn auf Ihrem Telefon zu öffnen.

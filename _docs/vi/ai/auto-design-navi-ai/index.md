@@ -85,4 +85,4 @@ Tính năng này thuộc gói **Business / Elite**. Nếu đang dùng gói thấ
 
 5. Ưng ý, bấm **Save**. Lần sau cần sửa, bấm **History** để mở lại phiên này.
 
-**Kết quả:** Tab bar đúng tông thương hiệu, hoàn thành trong 3 lượt trò chuyện, không rời khỏi Navi+.
+**Kết quả:** Bottom Tab Bar đúng tông thương hiệu, hoàn thành trong 3 lượt trò chuyện, không rời khỏi Navi+.

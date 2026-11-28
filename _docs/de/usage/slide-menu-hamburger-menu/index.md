@@ -3,9 +3,9 @@ description: '- Wie benutzt man?'
 lang: de
 layout: default
 permalink: /de/docs/usage/slide-menu-hamburger-menu/
-title: Slide menu (Hamburger Menu)
+title: Hamburger Menu
 ---
-# Slide menu (Hamburger Menu)
+# Hamburger Menu
 
 - [Wie benutzt man?](https://help.shopifas.com/manual/website/help.naviplus.io/usage/slide-menu-hamburger-menu/how-to-use.md "How to use?")
 - [Veröffentlichungsbeispiele](https://help.shopifas.com/manual/website/help.naviplus.io/usage/slide-menu-hamburger-menu/publishing-examples.md "Publishing examples")

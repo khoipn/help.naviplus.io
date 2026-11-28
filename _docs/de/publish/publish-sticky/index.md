@@ -1,13 +1,13 @@
 ---
-description: Veröffentlichen Sie Sticky-Menüs (Tabbar, Mobile Header, FAB) in Navi+ — unter Verwendung von App-Embeds für Shopify oder Skripteinfügungen für globale Seiten.
+description: Veröffentlichen Sie Sticky-Menüs (Bottom Tab Bar, Mobile Header, Floating Button) in Navi+ — unter Verwendung von App-Embeds für Shopify oder Skripteinfügungen für globale Seiten.
 lang: de
 layout: default
 permalink: /de/docs/publish/publish-sticky/
-title: Veröffentlichen Sie Sticky — Tabbar & FAB
+title: Veröffentlichen Sie Sticky — Bottom Tab Bar & Floating Button
 ---
-# Veröffentlichen Sie Sticky — Tabbar & FAB
+# Veröffentlichen Sie Sticky — Bottom Tab Bar & Floating Button
 
-Gilt für: **Tabbar**, **Mobile Header**, **FAB / Supportleiste**
+Gilt für: **Bottom Tab Bar**, **Mobile Header**, **Floating Button / Supportleiste**
 
 Sticky-Menüs sind schwebend — sie erscheinen immer auf dem Bildschirm und sind nicht an eine feste DOM-Position gebunden. Die Einbettungsmethode ist die einfachste: aktivieren Sie sie seitenweit über ein einzelnes Skript.
 
@@ -36,7 +36,7 @@ Siehe [Publish Filter](/docs/publish/publish-filter/) für Details.
 
 ### Schritt 1: Installieren Sie die Navi+ App aus dem Wix App Market
 
-Installieren Sie einfach die Navi+ App — sie wird automatisch eingebettet und alle Sticky-Menüs (Tabbar, FAB) sind sofort live. Keine Code-Einbettung erforderlich.
+Installieren Sie einfach die Navi+ App — sie wird automatisch eingebettet und alle Sticky-Menüs (Bottom Tab Bar, Floating Button) sind sofort live. Keine Code-Einbettung erforderlich.
 
 ### Schritt 2 (optional): Konfigurieren Sie die Sichtbarkeit von Geräten und Seiten
 
@@ -75,8 +75,8 @@ Siehe [Publish Filter](/docs/publish/publish-filter/) für Details.
 | Menü | Einschränkung |
 |---|---|
 | Mobile Header | Desktop-Schalter deaktiviert — nur mobil |
-| FAB / Supportleiste | Kein Positionsauswähler (FAB hat seine eigene Positionierung im Einstellungs-Tab) |
-| Tabbar | Vollständige mobile + Desktop-Optionen verfügbar |
+| Floating Button / Supportleiste | Kein Positionsauswähler (Floating Button hat seine eigene Positionierung im Einstellungs-Tab) |
+| Bottom Tab Bar | Vollständige mobile + Desktop-Optionen verfügbar |
 
 ---
 

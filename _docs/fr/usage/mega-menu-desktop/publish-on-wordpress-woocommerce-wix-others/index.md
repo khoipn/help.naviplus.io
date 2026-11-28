@@ -7,7 +7,7 @@ title: Publier sur Squarespace / Autres
 ---
 # Publier sur Squarespace / Autres
 
-> **Sur WordPress ?** Utilisez le [plugin Naviplus Menu Builder]({{ site.baseurl }}/docs/usage/mega-menu-desktop/publish-on-wordpress/) au lieu de l'intégration manuelle ci-dessous — pas d'éditions de thème, placez le Mega Menu via shortcode ou bloc Gutenberg.
+> **Sur WordPress ?** Utilisez le [plugin Naviplus Menu Builder]({{ site.baseurl }}/docs/usage/mega-menu-desktop/publish-on-wordpress/) au lieu de l'intégration manuelle ci-dessous — pas d'éditions de thème, placez le Desktop Mega Menu via shortcode ou bloc Gutenberg.
 
 > **Sur Shopify ?** Installez l'[application Shopify](https://apps.shopify.com/pronavi-navigation-design) dédiée — elle est optimisée pour la plateforme avec des options de publication intégrées.
 
@@ -17,7 +17,7 @@ Cette page couvre la méthode **d'intégration de script manuelle**, qui est le 
 
 ### 1. Intégrer Navi+ sur Votre Site Web
 
-Cette méthode d'implémentation convient à tous les types de menus que Navi+ prend actuellement en charge, y compris : Tabbar, Mega menu, Slide menu, FAB, et Grid menu. Ce code n'a besoin d'être utilisé qu'une seule fois pour tous les menus.
+Cette méthode d'implémentation convient à tous les types de menus que Navi+ prend actuellement en charge, y compris : Bottom Tab Bar, Desktop Mega Menu, Hamburger Menu, Floating Button, Top Tab Bar et Category Grid. Ce code n'a besoin d'être utilisé qu'une seule fois pour tous les menus.
 
 ```html
 <!-- Insérez ce code dans le <head> du site Web. (c) naviplus.io -->
@@ -94,7 +94,7 @@ Pour trouver le Sélecteur CSS correct pour votre site Web, vous pouvez utiliser
 <details><summary>Option 2 : Insérer Après</summary>
 <p>Insère le menu Navi+ immédiatement <strong>après</strong> l'élément sélectionné.</p>
 <p><strong>Exemple :</strong> Sélecteur CSS <code>header</code> → le menu apparaît juste en dessous de l'en-tête.</p>
-<p>C'est la configuration la plus courante pour un Mega Menu de bureau.</p>
+<p>C'est la configuration la plus courante pour un Desktop Mega Menu.</p>
 <p>Sélecteurs CSS courants pour cette option :</p>
 <ul>
 <li><code>header</code> — fonctionne sur la plupart des plateformes</li>
@@ -106,7 +106,7 @@ Pour trouver le Sélecteur CSS correct pour votre site Web, vous pouvez utiliser
 
 <details><summary>Option 3 : Remplacer</summary>
 <p>Remplace complètement l'élément sélectionné par le menu Navi+. L'élément original est masqué et Navi+ prend sa place.</p>
-<p><strong>Exemple :</strong> Sélecteur CSS <code>.main-nav</code> → la navigation par défaut du site est masquée et remplacée par votre Mega Menu Navi+.</p>
+<p><strong>Exemple :</strong> Sélecteur CSS <code>.main-nav</code> → la navigation par défaut du site est masquée et remplacée par votre Desktop Mega Menu Navi+.</p>
 <p>Sélecteurs CSS courants pour cette option :</p>
 <ul>
 <li><code>nav</code> — élément de navigation générique</li>
@@ -132,7 +132,7 @@ Vous pouvez contrôler si le Sélecteur CSS s'applique sur mobile, bureau, ou le
 - `header(M)` — insère ou remplace uniquement sur mobile
 - `header` — insère ou remplace sur les deux plateformes
 
-**I.4. Important ! Optimiser la vitesse du Mega Menu et l'expérience utilisateur (mode Remplacer)**
+**I.4. Important ! Optimiser la vitesse du Desktop Mega Menu et l'expérience utilisateur (mode Remplacer)**
 
 Lorsque vous remplacez un menu par un autre, Navi+ attend que l'ancien menu soit affiché puis l'échange instantanément avec le nouveau. Bien que cela se produise presque immédiatement, il y a encore un bref moment où l'ancien menu apparaît, ce qui peut confondre les utilisateurs.
 
@@ -142,7 +142,7 @@ Avec cette étape, vous pouvez complètement masquer l'ancien menu et montrer un
 
 ### 3. Insérer un Menu Navi+ à Tout Moment sur Votre Site Web
 
-Le code ci-dessous peut être utilisé plusieurs fois sur un site Web avec différentes informations d'insertion (en particulier l'**ID Intégré**, tel que SF-123456789). Lorsque le site Web est rendu, le menu sera déployé et affiché à l'endroit où le code est inséré lorsque les conditions sont remplies. Ce type de menu convient à : Mega menu, Grid, etc.
+Le code ci-dessous peut être utilisé plusieurs fois sur un site Web avec différentes informations d'insertion (en particulier l'**ID Intégré**, tel que SF-123456789). Lorsque le site Web est rendu, le menu sera déployé et affiché à l'endroit où le code est inséré lorsque les conditions sont remplies. Ce type de menu convient à : Desktop Mega Menu, Category Grid, etc.
 
 ```html
 <!-- Insérez le code où le menu SF-123456789 apparaît. (c) naviplus.io -->

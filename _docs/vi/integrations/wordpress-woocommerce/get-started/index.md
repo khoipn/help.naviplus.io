@@ -36,7 +36,7 @@ Bạn **không** cần tạo tài khoản Navi+ trước khi cài đặt plugin 
 
 ## 3. Thiết kế bố cục
 
-Bên trong trình chỉnh sửa, chọn một loại menu (Tab Bar, Slide / hamburger, Mega Menu, Grid, FAB), sau đó thiết kế bố cục. Tài liệu của trình chỉnh sửa:
+Bên trong trình chỉnh sửa, chọn một loại menu (Bottom Tab Bar, Hamburger Menu, Mega Menu, Grid, Floating Button), sau đó thiết kế bố cục. Tài liệu của trình chỉnh sửa:
 
 - [Tổng quan về các loại menu]({{ site.baseurl }}/docs/usage/explore-common-menus/)
 - [Các mục menu — mục, liên kết, biểu tượng, huy hiệu]({{ site.baseurl }}/docs/menu-items/item-overview/)
@@ -48,7 +48,7 @@ Cấu trúc và kiểu dáng menu được lưu trữ trên dịch vụ Navi+; W
 
 ## 4. Xác minh kết nối
 
-Mở giao diện trước của trang bạn. Các menu dính (Tab Bar, FAB) mà bạn đánh dấu là **Đã xuất bản** trong trình chỉnh sửa sẽ xuất hiện tự động trên toàn trang.
+Mở giao diện trước của trang bạn. Các menu dính (Bottom Tab Bar, Floating Button) mà bạn đánh dấu là **Đã xuất bản** trong trình chỉnh sửa sẽ xuất hiện tự động trên toàn trang.
 
 Để xác nhận runtime đang tải, sử dụng một trong hai cách:
 
@@ -59,4 +59,4 @@ Mở giao diện trước của trang bạn. Các menu dính (Tab Bar, FAB) mà 
 
 ## Bước tiếp theo
 
-Đối với Mega Menu và Grid Menu — được đặt ở các vị trí cụ thể trên một trang — xem **[Xuất bản menu của bạn]({{ site.baseurl }}/docs/integrations/wordpress-woocommerce/publish-menus/)** để biết mã ngắn `[naviwp]` và khối Gutenberg.
+Đối với Mega Menu và Category Grid — được đặt ở các vị trí cụ thể trên một trang — xem **[Xuất bản menu của bạn]({{ site.baseurl }}/docs/integrations/wordpress-woocommerce/publish-menus/)** để biết mã ngắn `[naviwp]` và khối Gutenberg.

@@ -101,11 +101,11 @@ Chaque marqueur d'onglet peut être stylisé indépendamment :
 
 Tab Slide fonctionne avec **tous les types de menus Navi+** :
 
-* ✅ Tab Bar
-* ✅ Slide Menu
-* ✅ Mega Menu
-* ✅ FAB Menu
-* ✅ Grid menu
+* ✅ Bottom Tab Bar
+* ✅ Hamburger Menu
+* ✅ Desktop Mega Menu
+* ✅ Floating Button
+* ✅ Category Grid
 
 Il fonctionne également à **n'importe quel niveau de menu** — pas seulement le menu principal, mais aussi à l'intérieur des sous-menus (niveau 2, niveau 3).
 

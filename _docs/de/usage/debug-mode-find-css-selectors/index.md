@@ -27,8 +27,8 @@ Bitte beachten Sie die folgenden Tastenkombinationen, um effizienter zu arbeiten
 
 Sie können ihn dann in die Einstellungen des **Publish Menu** für:
 
-* Mega Menu / Grid Menu: um das Menü vor, nach oder anstelle des Ziel-CSS-Selektors einzufügen
-* Slide Menu: um das Slide Menu auszulösen, wenn der Ziel-CSS-Selektor angeklickt oder angetippt wird
+* Mega Menu / Category Grid: um das Menü vor, nach oder anstelle des Ziel-CSS-Selektors einzufügen
+* Hamburger Menu: um das Hamburger Menu auszulösen, wenn der Ziel-CSS-Selektor angeklickt oder angetippt wird
 
 **Tastenkombination 2.** Navigieren zwischen Selektor-Ebenen
 

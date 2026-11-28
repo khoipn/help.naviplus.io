@@ -1,5 +1,5 @@
 ---
-description: Publish a Navi+ Mega Menu (Mobile) on WordPress with the Navi+ plugin. Insert it where it should appear via the [naviwp embed_id="..."] shortcode or Gutenberg block.
+description: Publish a Navi+ Top Tab Bar on WordPress with the Navi+ plugin. Insert it where it should appear via the [naviwp embed_id="..."] shortcode or Gutenberg block.
 lang: de
 layout: default
 permalink: /de/docs/usage/mega-menu-mobile/publish-on-wordpress/
@@ -7,7 +7,7 @@ title: Auf WordPress veröffentlichen
 ---
 # Auf WordPress veröffentlichen
 
-A **Mega Menu (Mobile)** is a **section** menu — it renders at the spot in the page where you embed it. On WordPress, the Navi+ plugin places it via shortcode or Gutenberg block; you never edit theme files.
+A **Top Tab Bar** is a **section** menu — it renders at the spot in the page where you embed it. On WordPress, the Navi+ plugin places it via shortcode or Gutenberg block; you never edit theme files.
 
 > Other platforms (Wix, Squarespace, Webflow, custom sites): see [Publish on Wix / Squarespace / Others]({{ site.baseurl }}/docs/usage/mega-menu-mobile/publish-on-wordpress-woocommerce-wix-others/).
 
@@ -16,7 +16,7 @@ A **Mega Menu (Mobile)** is a **section** menu — it renders at the spot in the
 ## Steps
 
 1. **Install the plugin** — see [Install the Navi+ plugin]({{ site.baseurl }}/docs/integrations/wordpress-woocommerce/install-plugin/).
-2. **Build your Mega Menu (Mobile)** in **Appearance → Naviplus Menu Builder**. See [Mega Menu (Mobile) — How to use]({{ site.baseurl }}/docs/usage/mega-menu-mobile/how-to-use/).
+2. **Build your Top Tab Bar** in **Appearance → Naviplus Menu Builder**. See [Top Tab Bar — How to use]({{ site.baseurl }}/docs/usage/mega-menu-mobile/how-to-use/).
 3. **Copy the Embed ID** (e.g. `SF-123456789`).
 4. **Embed it** using one of the methods below.
 
@@ -51,9 +51,9 @@ Use a **Shortcode** widget with `[naviwp embed_id="SF-..."]`, or an **HTML** wid
 ## Mobile-first tips
 
 - Make tap targets at least 44 × 44 px — use the editor's spacing and padding controls; preview on a real device.
-- Avoid more than 2 nesting levels — deep submenus are frustrating on touchscreens. For deeper trees consider a [Slide Menu]({{ site.baseurl }}/docs/usage/slide-menu-hamburger-menu/) instead.
-- Pair this with a [Mega Menu (Desktop)]({{ site.baseurl }}/docs/usage/mega-menu-desktop/publish-on-wordpress/) and use **Display rules → Device** to render each menu only on its target breakpoint.
-- Watch for overlap with sticky elements (Tab Bar, FAB, chat widgets). See [Menu overlapping other elements]({{ site.baseurl }}/docs/troubleshooting/menu-overlapping/).
+- Avoid more than 2 nesting levels — deep submenus are frustrating on touchscreens. For deeper trees consider a [Hamburger Menu]({{ site.baseurl }}/docs/usage/slide-menu-hamburger-menu/) instead.
+- Pair this with a [Desktop Mega Menu]({{ site.baseurl }}/docs/usage/mega-menu-desktop/publish-on-wordpress/) and use **Display rules → Device** to render each menu only on its target breakpoint.
+- Watch for overlap with sticky elements (Bottom Tab Bar, Floating Button, chat widgets). See [Menu overlapping other elements]({{ site.baseurl }}/docs/troubleshooting/menu-overlapping/).
 
 ---
 
@@ -67,4 +67,4 @@ Edits in the editor apply on the next front-end page load — no WordPress cache
 
 - [WordPress / WooCommerce — overview]({{ site.baseurl }}/docs/integrations/wordpress-woocommerce/)
 - [Publish your menus on WordPress]({{ site.baseurl }}/docs/integrations/wordpress-woocommerce/publish-menus/)
-- [Mega Menu (Mobile) — How to use]({{ site.baseurl }}/docs/usage/mega-menu-mobile/how-to-use/)
+- [Top Tab Bar — How to use]({{ site.baseurl }}/docs/usage/mega-menu-mobile/how-to-use/)

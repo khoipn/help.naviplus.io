@@ -45,8 +45,8 @@ El límite de profundidad depende del **tipo de menú**, no del plan.
 | Tipo de menú | Niveles máximos |
 |---|:---:|
 | Cuadrícula móvil | 1 (sin anidación) |
-| FAB | 2 |
-| Tab Bar, Mega Menu, Slide Menu, Desktop Mega Menu | 3 |
+| Floating Button | 2 |
+| Bottom Tab Bar, Top Tab Bar, Hamburger Menu, Desktop Mega Menu | 3 |
 
 > Si intentas sangrar más allá del límite, el editor lo bloqueará y mostrará un mensaje.
 

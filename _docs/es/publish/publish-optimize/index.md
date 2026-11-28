@@ -7,7 +7,7 @@ title: Publicar optimizar — Velocidad y UX
 ---
 # Publicar Optimizar — Velocidad y UX
 
-Cuando se utiliza **Insertar/Reemplazar** (menú de sección) o **activador de Selector CSS** (menú deslizante), el sitio web necesita un breve momento para cargar Navi+. Durante ese tiempo, el elemento original (el antiguo menú del tema) sigue siendo visible — causando un **parpadeo** o cambio de diseño.
+Cuando se utiliza **Insertar/Reemplazar** (menú de sección) o **activador de Selector CSS** (Hamburger Menu), el sitio web necesita un breve momento para cargar Navi+. Durante ese tiempo, el elemento original (el antiguo menú del tema) sigue siendo visible — causando un **parpadeo** o cambio de diseño.
 
 ---
 
@@ -15,9 +15,9 @@ Cuando se utiliza **Insertar/Reemplazar** (menú de sección) o **activador de S
 
 | Método | ¿Necesita optimización? |
 |---|---|
-| Sticky / FAB (Incrustaciones de App / `<head>`) | No — el menú se agrega al DOM, nada se reemplaza |
-| Menú deslizante — Método 1 (abrir desde el elemento de Navi+) | No — el botón de activación es un elemento de Navi+ |
-| **Menú deslizante — Método 2 (activador de Selector CSS)** | **Sí** — el elemento de activación original permanece visible hasta que se carga Navi+ |
+| Sticky / Floating Button (Incrustaciones de App / `<head>`) | No — el menú se agrega al DOM, nada se reemplaza |
+| Hamburger Menu — Método 1 (abrir desde el elemento de Navi+) | No — el botón de activación es un elemento de Navi+ |
+| **Hamburger Menu — Método 2 (activador de Selector CSS)** | **Sí** — el elemento de activación original permanece visible hasta que se carga Navi+ |
 | **Sección — Reemplazar** | **Sí** — el menú original se muestra primero, luego es reemplazado por Navi+ |
 | Sección — Insertar Antes/Después | No requerido — dos menús aparecen uno al lado del otro |
 
@@ -62,9 +62,9 @@ nav.header__inline-menu ul.list-menu::before {
 
 ---
 
-## Caso especial: Menú deslizante con activador de Selector CSS
+## Caso especial: Hamburger Menu con activador de Selector CSS
 
-Cuando un menú deslizante utiliza un activador de Selector CSS (Método 2), el elemento de activación original (por ejemplo, el botón de hamburguesa del tema) sigue siendo visible y **sigue funcionando** (abre el panel deslizante del tema) hasta que se carga Navi+ y anula el evento.
+Cuando un Hamburger Menu utiliza un activador de Selector CSS (Método 2), el elemento de activación original (por ejemplo, el botón de hamburguesa del tema) sigue siendo visible y **sigue funcionando** (abre el panel deslizante del tema) hasta que se carga Navi+ y anula el evento.
 
 ### Solución A: Ocultar el elemento original, usar el elemento de Navi+ como activador en su lugar
 

@@ -21,8 +21,8 @@ Contrôle l'espacement extérieur et intérieur de **l'ensemble du conteneur de 
 | **Rembourrage Haut / Droit / Bas / Gauche (px)** | Espace à l'intérieur du conteneur de menu, avant que les éléments ne soient affichés |
 
 **Quand utiliser :**
-- Pousser un Tabbar au-dessus de la barre de navigation du navigateur sur iOS : `Marge Bas = 34`
-- Ajouter de l'espace entre un Mega Menu et l'en-tête : `Marge Haut = 8`
+- Pousser une Bottom Tab Bar au-dessus de la barre de navigation du navigateur sur iOS : `Marge Bas = 34`
+- Ajouter de l'espace entre un Desktop Mega Menu et l'en-tête : `Marge Haut = 8`
 
 ---
 
@@ -44,7 +44,7 @@ Valeurs de référence courantes : les en-têtes de thème sont généralement `
 
 ## Largeur du sous-menu
 
-S'applique aux sous-menus déroulants (Tabbar, Mega Menu à une colonne).
+S'applique aux sous-menus déroulants (Bottom Tab Bar, Desktop Mega Menu à une colonne).
 
 | Champ | Description | Par défaut |
 |---|---|---|

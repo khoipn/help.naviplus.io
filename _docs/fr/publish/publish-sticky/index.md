@@ -1,13 +1,13 @@
 ---
-description: Publier des menus collants (Tabbar, En-tête mobile, FAB) dans Navi+ — en utilisant des App Embeds pour Shopify ou l'injection de script pour les sites globaux.
+description: Publier des menus collants (Bottom Tab Bar, En-tête mobile, Floating Button) dans Navi+ — en utilisant des App Embeds pour Shopify ou l'injection de script pour les sites globaux.
 lang: fr
 layout: default
 permalink: /fr/docs/publish/publish-sticky/
-title: Publier collant — Tabbar & FAB
+title: Publier collant — Bottom Tab Bar & Floating Button
 ---
-# Publier collant — Tabbar & FAB
+# Publier collant — Bottom Tab Bar & Floating Button
 
-S'applique à : **Tabbar**, **En-tête mobile**, **FAB / Barre de support**
+S'applique à : **Bottom Tab Bar**, **En-tête mobile**, **Floating Button / Barre de support**
 
 Les menus collants sont flottants — ils apparaissent toujours à l'écran et ne sont pas attachés à une position DOM fixe. La méthode d'intégration est la plus simple : activez-la sur tout le site via un seul script.
 
@@ -65,8 +65,8 @@ Voir [Filtre de publication](/docs/publish/publish-filter/) pour plus de détail
 | Menu | Restriction |
 |---|---|
 | En-tête mobile | Commutateur de bureau désactivé — mobile uniquement |
-| FAB / Barre de support | Pas de sélecteur de position (FAB a son propre positionnement dans l'onglet Paramètres) |
-| Tabbar | Options complètes pour mobile + bureau disponibles |
+| Floating Button / Barre de support | Pas de sélecteur de position (le Floating Button a son propre positionnement dans l'onglet Paramètres) |
+| Bottom Tab Bar | Options complètes pour mobile + bureau disponibles |
 
 ---
 

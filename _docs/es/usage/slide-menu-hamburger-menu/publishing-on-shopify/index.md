@@ -42,14 +42,14 @@ Paso 3: Selecciona el método de visualización
 
 **Método 1: Abre este menú desde otro elemento del menú Navi+ usando la sintaxis open:NaviMenu**
 
-Este método te permite abrir un menú deslizante cuando el usuario hace clic o toca un elemento del menú de otro menú Navi+ (por ejemplo: en una barra de pestañas, un FAB en la esquina inferior de la pantalla, o un mega menú). Los principales propósitos de este método:
+Este método te permite abrir un Hamburger Menu cuando el usuario hace clic o toca un elemento del menú de otro menú Navi+ (por ejemplo: en una Bottom Tab Bar, un Floating Button en la esquina inferior de la pantalla, o un mega menú). Los principales propósitos de este método:
 
-<details><summary>Propósito 1: Mejora de la visibilidad y la experiencia del usuario al mostrar el mapa del sitio completo en el menú deslizante mientras se mantiene fácil de acceder.</summary>
-<p>El menú deslizante es ideal para mostrar tu mapa del sitio completo gracias a su gran espacio y diseño flexible, lo que lo hace perfecto para mostrar todo el catálogo de productos, enlaces a páginas clave, blogs, herramientas de soporte, etc. Sin embargo, el menú deslizante a menudo es menos visible por defecto. Para mejorar la descubribilidad, puedes usar otro menú Navi+ (como una barra de pestañas) para presentar tus enlaces más importantes y reconocibles, y colocar un elemento de menú destacado que active el menú deslizante. Esto asegura una mejor visibilidad y compromiso del usuario para el menú deslizante.</p>
+<details><summary>Propósito 1: Mejora de la visibilidad y la experiencia del usuario al mostrar el mapa del sitio completo en el Hamburger Menu mientras se mantiene fácil de acceder.</summary>
+<p>El Hamburger Menu es ideal para mostrar tu mapa del sitio completo gracias a su gran espacio y diseño flexible, lo que lo hace perfecto para mostrar todo el catálogo de productos, enlaces a páginas clave, blogs, herramientas de soporte, etc. Sin embargo, el Hamburger Menu a menudo es menos visible por defecto. Para mejorar la descubribilidad, puedes usar otro menú Navi+ (como una Bottom Tab Bar) para presentar tus enlaces más importantes y reconocibles, y colocar un elemento de menú destacado que active el Hamburger Menu. Esto asegura una mejor visibilidad y compromiso del usuario para el Hamburger Menu.</p>
 </details>
 
 <details><summary>Propósito 2: <strong>Profundidad de menú ilimitada con una estructura de menú grande y flexible (Solo Navi+)</strong></summary>
-<p>En lugar de mostrar un popup con espacio limitado cuando se hace clic en un elemento del menú, puedes abrir otro menú deslizante con tres niveles y múltiples formas de presentar información. Esto se puede repetir para otros elementos del menú, o incluso para el mismo menú deslizante, permitiéndote crear una profundidad prácticamente ilimitada para tus menús Navi+.</p>
+<p>En lugar de mostrar un popup con espacio limitado cuando se hace clic en un elemento del menú, puedes abrir otro Hamburger Menu con tres niveles y múltiples formas de presentar información. Esto se puede repetir para otros elementos del menú, o incluso para el mismo Hamburger Menu, permitiéndote crear una profundidad prácticamente ilimitada para tus menús Navi+.</p>
 </details>
 
 **Método 2: Cuando se hace clic o se toca un elemento de la interfaz de usuario (definido por un selector CSS como #id_of_element o .class_name), se mostrará este menú.**
@@ -98,9 +98,9 @@ Sin embargo, (1) esto te ayudará a entender la idea principal, y (2) si deseas 
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2FLRuBf54qvUapZFUBiB6Z%2FHelp.MenuTree.1.4.9.png?alt=media&#x26;token=c885d99d-6566-4eb2-a780-6c75be5853b4" alt=""><figcaption></figcaption></figure>
 </details>
 
-#### 2.3. ¡Importante! Optimiza la velocidad del menú deslizante, agrega un efecto de carga y previene menús duplicados
+#### 2.3. ¡Importante! Optimiza la velocidad del Hamburger Menu, agrega un efecto de carga y previene menús duplicados
 
-No es algo que necesites arreglar de inmediato, pero a largo plazo es importante para la experiencia del menú deslizante creada por Navi+. Antes de que Navi+ reemplace completamente el antiguo menú deslizante, el menú original del tema sigue activo. Por un breve momento—alrededor de medio segundo—si un usuario carga el menú y toca rápidamente el botón de hamburguesa (un caso raro, pero aún posible), el antiguo menú del tema puede aparecer y causar un error visual.
+No es algo que necesites arreglar de inmediato, pero a largo plazo es importante para la experiencia del Hamburger Menu creada por Navi+. Antes de que Navi+ reemplace completamente el antiguo menú deslizante, el menú original del tema sigue activo. Por un breve momento—alrededor de medio segundo—si un usuario carga el menú y toca rápidamente el botón de hamburguesa (un caso raro, pero aún posible), el antiguo menú del tema puede aparecer y causar un error visual.
 
 <details><summary>Navi+ proporciona una solución simple para optimizar la experiencia del usuario y la velocidad como sigue</summary>
 <p><strong>¿Por qué necesitas hacer esto? ¿No es Navi+ ya rápido?</strong></p>
@@ -130,7 +130,7 @@ No es algo que necesites arreglar de inmediato, pero a largo plazo es importante
 <li>No dejes sufijo si deseas que se aplique en ambas plataformas.</li>
 </ul>
 <p><strong>Actualización: Vista previa instantánea del esqueleto de carga</strong></p>
-<p>Tan pronto como el usuario toca el disparador mientras Navi+ aún se está cargando, aparece un cajón de esqueleto ligero de inmediato — un panel de marcador de posición con barras de brillo animadas — en lugar de dejar el toque sin retroalimentación visible. Se desvanece automáticamente y cede el control al Slide Menu real en el momento en que Navi+ termina de cargar. Al tocar el botón de cierre o el fondo oscurecido se cancela el toque pendiente, por lo que el menú no se abrirá repentinamente después.</p>
+<p>Tan pronto como el usuario toca el disparador mientras Navi+ aún se está cargando, aparece un cajón de esqueleto ligero de inmediato — un panel de marcador de posición con barras de brillo animadas — en lugar de dejar el toque sin retroalimentación visible. Se desvanece automáticamente y cede el control al Hamburger Menu real en el momento en que Navi+ termina de cargar. Al tocar el botón de cierre o el fondo oscurecido se cancela el toque pendiente, por lo que el menú no se abrirá repentinamente después.</p>
 <p>Puede personalizar la apariencia del esqueleto agregando opciones adicionales dentro de los mismos paréntesis utilizados para <strong>(M)</strong>/<strong>(D)</strong> arriba, separadas por <code>|</code>:</p>
 <pre class="codehilite"><code>.your-hamburger-selector (Device:M,D | Color:#1a1a1a | Direction:left | Width:85%)
 </code></pre>

@@ -1,5 +1,5 @@
 ---
-description: Un **FAB (Floating Action Button)** est un menu simple qui flotte toujours en bas de l'écran, généralement utilisé pour le support. Les FAB fournissent souvent des outils de chat...
+description: Un **Floating Button** (bouton d'action flottant, FAB) est un menu simple qui flotte toujours en bas de l'écran, généralement utilisé pour le support. Les Floating Buttons fournissent souvent des outils de chat...
 lang: fr
 layout: default
 permalink: /fr/docs/usage/fab-floating-menu-quick-access/how-to-use/
@@ -7,12 +7,12 @@ title: Comment utiliser?
 ---
 # Comment utiliser?
 
-Un **FAB (Floating Action Button)** est un menu simple qui flotte toujours en bas de l'écran, généralement utilisé pour le support. Les FAB fournissent souvent des outils de chat tels que WhatsApp, messagerie, email, ainsi que des liens vers des ressources de support et des canaux de médias sociaux pour promouvoir votre site web.
+Un **Floating Button** (bouton d'action flottant, FAB) est un menu simple qui flotte toujours en bas de l'écran, généralement utilisé pour le support. Les Floating Buttons fournissent souvent des outils de chat tels que WhatsApp, messagerie, email, ainsi que des liens vers des ressources de support et des canaux de médias sociaux pour promouvoir votre site web.
 
 **Avantages clés :**
 
 * Simple, généralement utilisé pour le support.
-* Peut être utilisé pour regrouper des boutons flottants d'autres applications ou pour déclencher un Slide Menu.
+* Peut être utilisé pour regrouper des boutons flottants d'autres applications ou pour déclencher un Hamburger Menu.
 * Place des liens importants à portée de main pour un accès rapide et pratique
 * Centralise la navigation clé, aidant les utilisateurs et les moteurs de recherche à mieux comprendre votre site – excellent pour le SEO
 
@@ -53,7 +53,7 @@ Support
 
 ```
 
-C'est un arbre de menu à 2 niveaux. Vous pouvez créer jusqu'à 3 niveaux sur un FAB selon votre créativité ; cependant, pour des raisons de simplicité, 2 niveaux sont généralement le choix optimal.
+C'est un arbre de menu à 2 niveaux. Vous pouvez créer jusqu'à 3 niveaux sur un Floating Button selon votre créativité ; cependant, pour des raisons de simplicité, 2 niveaux sont généralement le choix optimal.
 
 Vous passerez la plupart de votre temps à construire cet arbre de menu pour votre site web, aidant les clients à trouver le contenu qu'ils recherchent.
 

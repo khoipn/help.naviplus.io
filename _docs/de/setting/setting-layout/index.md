@@ -21,7 +21,7 @@ Steuert den äußeren und inneren Abstand des **gesamten Menücontainers** — a
 | **Abstand Oben / Rechts / Unten / Links (px)** | Abstand innerhalb des Menücontainers, bevor die Elemente angezeigt werden |
 
 **Wann zu verwenden:**
-- Drücken Sie eine Tabbar über die Browser-Navigationsleiste auf iOS: `Margin Bottom = 34`
+- Drücken Sie eine Bottom Tab Bar über die Browser-Navigationsleiste auf iOS: `Margin Bottom = 34`
 - Fügen Sie Abstand zwischen einem Mega Menu und dem Header hinzu: `Margin Top = 8`
 
 ---
@@ -44,7 +44,7 @@ Häufige Referenzwerte: Themen-Header sind normalerweise `1000–9999`; Chat-Wid
 
 ## Breite des Untermenüs
 
-Gilt für Dropdown-Untermenüs (Tabbar, einspaltiges Mega Menu).
+Gilt für Dropdown-Untermenüs (Bottom Tab Bar, einspaltiges Mega Menu).
 
 | Feld | Beschreibung | Standard |
 |---|---|---|

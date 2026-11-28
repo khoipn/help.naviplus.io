@@ -119,16 +119,16 @@ Quieres un elemento de menú "Ofertas VIP" visible solo para clientes etiquetado
 
 **Cómo hacerlo:** Etiqueta el grupo de clientes VIP a través de Shopify Flow/Customer Segment (Segment → Flow "Customer enters segment" → aplicar etiqueta). En el elemento, haz clic en **Setup the Visibility rules** → habilita **Customer tag** = `vip`.
 
-### 4. Tab Bar Premium para clientes VIP (nivel de menú)
+### 4. Bottom Tab Bar Premium para clientes VIP (nivel de menú)
 
 Tu tienda quiere que los clientes VIP tengan una experiencia de navegación diferente — fondo oscuro, efectos brillantes, sensación premium — en lugar de compartir la interfaz estándar con todos los demás.
 
-**Cómo hacerlo:** Construye una Tab Bar separada con una plantilla oscura premium, publícala en la misma posición de Tab Bar que tu tienda usa por defecto. Ve a **Setting → Visibility Rules**, habilita **Customer tag** = `vip` (etiqueta a través de Shopify Flow/Customer Segment como en el ejemplo 3). Resultado: los clientes etiquetados como VIP ven la Tab Bar premium; los clientes regulares aún ven tu Tab Bar estándar. *(Mobile Menu usa el mismo enfoque.)*
+**Cómo hacerlo:** Construye una Bottom Tab Bar separada con una plantilla oscura premium, publícala en la misma posición de Bottom Tab Bar que tu tienda usa por defecto. Ve a **Setting → Visibility Rules**, habilita **Customer tag** = `vip` (etiqueta a través de Shopify Flow/Customer Segment como en el ejemplo 3). Resultado: los clientes etiquetados como VIP ven la Bottom Tab Bar premium; los clientes regulares aún ven tu Bottom Tab Bar estándar. *(Hamburger Menu usa el mismo enfoque.)*
 
-### 5. FAB impulsa venta adicional justo cuando el cliente añade el primer artículo (nivel de menú)
+### 5. Floating Button impulsa venta adicional justo cuando el cliente añade el primer artículo (nivel de menú)
 
-El cliente acaba de añadir su primer producto al carrito — el momento decisivo — y quieres que aparezca un botón flotante (FAB) con información de promoción ("compra más para desbloquear envío gratis", regalo gratuito...) para empujarlo hacia el checkout más rápido, en lugar de que el FAB siempre se muestre y desordenar la vista desde el inicio.
+El cliente acaba de añadir su primer producto al carrito — el momento decisivo — y quieres que aparezca un botón flotante (Floating Button) con información de promoción ("compra más para desbloquear envío gratis", regalo gratuito...) para empujarlo hacia el checkout más rápido, en lugar de que el Floating Button siempre se muestre y desordenar la vista desde el inicio.
 
-**Cómo hacerlo:** Construye un FAB (Floating Button) con contenido promocional. Ve a **Setting → Visibility Rules**, habilita **Cart contents** = `1` (mostrar solo cuando el carrito tiene 1+ productos). Resultado: el FAB permanece oculto hasta que un cliente añade el primer producto a su carrito. *Nota: la condición solo verifica el NÚMERO de productos en el carrito, no el valor del pedido — "50€+ desbloquea envío gratis" es el texto de marketing que escribes dentro del FAB, no una Visibility Rule que calcule por precio.*
+**Cómo hacerlo:** Construye un Floating Button con contenido promocional. Ve a **Setting → Visibility Rules**, habilita **Cart contents** = `1` (mostrar solo cuando el carrito tiene 1+ productos). Resultado: el Floating Button permanece oculto hasta que un cliente añade el primer producto a su carrito. *Nota: la condición solo verifica el NÚMERO de productos en el carrito, no el valor del pedido — "50€+ desbloquea envío gratis" es el texto de marketing que escribes dentro del Floating Button, no una Visibility Rule que calcule por precio.*
 
 ---

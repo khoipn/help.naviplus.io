@@ -3,9 +3,9 @@ description: Veröffentlichen Sie Folien (Kontext) Menüs in Navi+ — aktiviere
 lang: de
 layout: default
 permalink: /de/docs/publish/publish-slide/
-title: Veröffentlichen Sie die Folie — Kontext-Folienmenü
+title: Veröffentlichen Sie die Folie — Hamburger Menu
 ---
-# Veröffentlichen Sie die Folie — Kontext-Folienmenü
+# Veröffentlichen Sie die Folie — Hamburger Menu
 
 Gilt für: **Kontext-Folienmenü**
 
@@ -66,15 +66,15 @@ open:NaviMenu(ABC123)
 Erfordert **Business-Plan oder höher** (benötigt 2+ Menüs).
 
 **Mobile — häufige Anwendungsfälle:**
-- Eine Tabbar mit einem ersten Element wie "☰ Menü", das das Folienmenü öffnet — **die häufigste Einrichtung**
-- Ein FAB & Support-Menü mit einem einzelnen Element, das das Folienmenü öffnet
+- Eine Bottom Tab Bar mit einem ersten Element wie "☰ Menü", das das Folienmenü öffnet — **die häufigste Einrichtung**
+- Ein Floating Button & Support-Menü mit einem einzelnen Element, das das Folienmenü öffnet
 - Ein mobiles Mega-Menü mit einem "☰ Menü" Element unter der Kopfzeile
 
 **Desktop — häufige Anwendungsfälle:**
 - Ein Desktop-Mega-Menü mit einem "☰ Menü" Element — sorgt für ein konsistentes Erlebnis mit mobil
 - Ein Desktop-Mega-Menü mit einem einzelnen "☰" Element, das vor dem Logo platziert ist — spiegelt das mobile Hamburger-Menü auf dem Desktop wider (benötigt etwas CSS; [kontaktieren Sie uns](mailto:support@naviplus.io), wenn Sie Hilfe benötigen)
-- Ein FAB & Support-Menü mit einem einzelnen Element, das das Folienmenü öffnet
-- Eine Tabbar mit einem "☰ Menü" Element
+- Ein Floating Button & Support-Menü mit einem einzelnen Element, das das Folienmenü öffnet
+- Eine Bottom Tab Bar mit einem "☰ Menü" Element
 
 ---
 

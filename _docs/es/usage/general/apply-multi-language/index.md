@@ -11,7 +11,7 @@ Navi+ admite completamente múltiples idiomas en dos partes:
 
 **1) Use la sintaxis para mostrar automáticamente el idioma correcto.**
 
-Por ejemplo, imagina que tienes un Tabbar de Navi+ mostrado en tu sitio web con 3 idiomas: inglés (predeterminado), francés y vietnamita. El código corto para francés es `fr` y para vietnamita es `vi`.
+Por ejemplo, imagina que tienes un Bottom Tab Bar de Navi+ mostrado en tu sitio web con 3 idiomas: inglés (predeterminado), francés y vietnamita. El código corto para francés es `fr` y para vietnamita es `vi`.
 
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2F6k6V0wCgNOrg7o30S7PT%2FHelp.MenuTree.1.1.2.png?alt=media&#x26;token=5eb3293f-9f55-4917-87e1-dacff684ca9e" alt=""><figcaption></figcaption></figure>
 
@@ -21,7 +21,7 @@ Para mostrar el elemento del menú **Inicio** en el idioma correcto, usa esta si
 Inicio <fr: Maison> <vi: Trang chủ>
 ```
 
-Cuando tu Tabbar se muestre, Navi+ comprobará automáticamente el idioma actual.
+Cuando tu Bottom Tab Bar se muestre, Navi+ comprobará automáticamente el idioma actual.
 
 * Si el predeterminado es inglés, muestra **Inicio**.
 * Si se selecciona francés, muestra **Maison**.

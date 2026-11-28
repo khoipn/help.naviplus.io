@@ -54,7 +54,7 @@ checkout, account/login
 
 Le menu est masqué sur les pages de paiement et de connexion ; visible partout ailleurs.
 
-**Exemple :** Masquer la Tabbar pendant le paiement pour éviter de distraire le client.
+**Exemple :** Masquer la Bottom Tab Bar pendant le paiement pour éviter de distraire le client.
 
 ---
 

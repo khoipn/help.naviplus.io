@@ -1,5 +1,5 @@
 ---
-description: '**Grid Menu** est un type de menu populaire utilisé sur de nombreuses applications et sites web de commerce électronique. Il affiche généralement des catalogues ou des fonctionnalités clés et est souvent montré sur la page d''accueil...'
+description: '**Category Grid** est un type de menu populaire utilisé sur de nombreuses applications et sites web de commerce électronique. Il affiche généralement des catalogues ou des fonctionnalités clés et est souvent montré sur la page d''accueil...'
 lang: fr
 layout: default
 permalink: /fr/docs/usage/grid-menu/how-to-use/
@@ -7,7 +7,7 @@ title: Comment utiliser?
 ---
 # Comment utiliser?
 
-**Grid Menu** est un type de menu populaire utilisé sur de nombreuses applications et sites web de commerce électronique. Il affiche généralement des catalogues ou des fonctionnalités clés et est souvent montré sur la page d'accueil.
+**Category Grid** (grid menu) est un type de menu populaire utilisé sur de nombreuses applications et sites web de commerce électronique. Il affiche généralement des catalogues ou des fonctionnalités clés et est souvent montré sur la page d'accueil.
 
 Le menu Grid mobile prend de l'espace à l'écran puisqu'il flotte sur l'écran. En tant que menu de section, il défile avec la page.
 

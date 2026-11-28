@@ -27,8 +27,8 @@ Vui lòng chú ý đến các phím tắt dưới đây để làm việc hiệu
 
 Bạn có thể dán nó vào cài đặt **Publish Menu** cho:
 
-* Mega Menu / Grid Menu: để chèn menu trước, sau hoặc thay thế CSS selector mục tiêu
-* Slide Menu: để kích hoạt menu trượt khi CSS selector mục tiêu được nhấp hoặc chạm vào
+* Mega Menu / Category Grid: để chèn menu trước, sau hoặc thay thế CSS selector mục tiêu
+* Hamburger Menu: để kích hoạt menu trượt khi CSS selector mục tiêu được nhấp hoặc chạm vào
 
 **Phím tắt 2.** Điều hướng giữa các cấp độ selector
 

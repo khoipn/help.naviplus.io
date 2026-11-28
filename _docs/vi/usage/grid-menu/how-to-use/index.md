@@ -1,5 +1,5 @@
 ---
-description: '**Grid Menu** là một loại menu phổ biến được sử dụng trên nhiều ứng dụng và trang web thương mại điện tử. Nó thường hiển thị các danh mục hoặc tính năng chính và thường được hiển thị trên trang chủ...'
+description: '**Category Grid** là một loại menu phổ biến được sử dụng trên nhiều ứng dụng và trang web thương mại điện tử. Nó thường hiển thị các danh mục hoặc tính năng chính và thường được hiển thị trên trang chủ...'
 lang: vi
 layout: default
 permalink: /vi/docs/usage/grid-menu/how-to-use/
@@ -7,7 +7,7 @@ title: Cách sử dụng?
 ---
 # Cách sử dụng?
 
-**Grid Menu** là một loại menu phổ biến được sử dụng trên nhiều ứng dụng và trang web thương mại điện tử. Nó thường hiển thị các danh mục hoặc tính năng chính và thường được hiển thị trên trang chủ.
+**Category Grid** là một loại menu phổ biến được sử dụng trên nhiều ứng dụng và trang web thương mại điện tử. Nó thường hiển thị các danh mục hoặc tính năng chính và thường được hiển thị trên trang chủ.
 
 Menu Grid di động chiếm không gian màn hình vì chúng nổi trên màn hình. Là một menu phần, chúng cuộn theo trang.
 

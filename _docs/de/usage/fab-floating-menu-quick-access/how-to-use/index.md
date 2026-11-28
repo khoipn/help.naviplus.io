@@ -1,5 +1,5 @@
 ---
-description: Ein **FAB (Floating Action Button)** ist ein einfaches Menü, das immer am unteren Rand des Bildschirms schwebt und typischerweise für Unterstützung verwendet wird. FABs bieten oft Chat-Tools...
+description: Ein **Floating Button** ist ein einfaches Menü, das immer am unteren Rand des Bildschirms schwebt und typischerweise für Unterstützung verwendet wird. Floating Buttons bieten oft Chat-Tools...
 lang: de
 layout: default
 permalink: /de/docs/usage/fab-floating-menu-quick-access/how-to-use/
@@ -7,12 +7,12 @@ title: Wie benutzt man?
 ---
 # Wie benutzt man?
 
-Ein **FAB (Floating Action Button)** ist ein einfaches Menü, das immer am unteren Rand des Bildschirms schwebt und typischerweise für Unterstützung verwendet wird. FABs bieten oft Chat-Tools wie WhatsApp, Messaging, E-Mail sowie Links zu Unterstützungsressourcen und sozialen Medien, um Ihre Website zu fördern.
+Ein **Floating Button** ist ein einfaches Menü, das immer am unteren Rand des Bildschirms schwebt und typischerweise für Unterstützung verwendet wird. Floating Buttons bieten oft Chat-Tools wie WhatsApp, Messaging, E-Mail sowie Links zu Unterstützungsressourcen und sozialen Medien, um Ihre Website zu fördern.
 
 **Hauptvorteile:**
 
 * Einfach, wird normalerweise für Unterstützung verwendet.
-* Kann verwendet werden, um schwebende Schaltflächen von anderen Apps zu gruppieren oder ein Slide Menu auszulösen.
+* Kann verwendet werden, um schwebende Schaltflächen von anderen Apps zu gruppieren oder ein Hamburger Menu auszulösen.
 * Platziert wichtige Links in greifbarer Nähe für schnellen, bequemen Zugriff
 * Zentralisiert die Hauptnavigation, was Benutzern und Suchmaschinen hilft, Ihre Seite besser zu verstehen – großartig für SEO
 
@@ -53,7 +53,7 @@ Support
 
 ```
 
-Dies ist ein 2-stufiger Menübaum. Sie können je nach Ihrer Kreativität bis zu 3 Ebenen auf einem FAB erstellen; jedoch sind 2 Ebenen normalerweise die optimale Wahl für die Einfachheit.
+Dies ist ein 2-stufiger Menübaum. Sie können je nach Ihrer Kreativität bis zu 3 Ebenen auf einem Floating Button erstellen; jedoch sind 2 Ebenen normalerweise die optimale Wahl für die Einfachheit.
 
 Sie werden die meiste Zeit damit verbringen, diesen Menübaum für Ihre Website zu erstellen, um den Kunden zu helfen, die Inhalte zu finden, die sie suchen.
 

@@ -1,5 +1,5 @@
 ---
-description: Publish a Navi+ Grid Menu on WordPress with the Navi+ plugin. Insert it where it should appear using the [naviwp embed_id="..."] shortcode or Gutenberg block.
+description: Publish a Navi+ Category Grid on WordPress with the Navi+ plugin. Insert it where it should appear using the [naviwp embed_id="..."] shortcode or Gutenberg block.
 lang: de
 layout: default
 permalink: /de/docs/usage/grid-menu/publish-on-wordpress/
@@ -7,7 +7,7 @@ title: Auf WordPress veröffentlichen
 ---
 # Auf WordPress veröffentlichen
 
-Ein **Grid Menu** ist ein **Abschnitts**-Menü — es wird an der Stelle auf der Seite angezeigt, an der Sie es einfügen. Es eignet sich hervorragend für Kategorienverknüpfungen, Hub-Seiten und "was möchten Sie tun?" Panels. Auf WordPress platziert das Navi+-Plugin es über Shortcode oder Gutenberg-Block; Sie bearbeiten niemals die Theme-Dateien.
+Ein **Category Grid** ist ein **Abschnitts**-Menü — es wird an der Stelle auf der Seite angezeigt, an der Sie es einfügen. Es eignet sich hervorragend für Kategorienverknüpfungen, Hub-Seiten und "was möchten Sie tun?" Panels. Auf WordPress platziert das Navi+-Plugin es über Shortcode oder Gutenberg-Block; Sie bearbeiten niemals die Theme-Dateien.
 
 > Andere Plattformen (Wix, Squarespace, Webflow, benutzerdefinierte Seiten): siehe [Publish on Wix / Squarespace / Others]({{ site.baseurl }}/docs/usage/grid-menu/publish-on-wordpress-woocommerce-wix-others/).
 
@@ -16,7 +16,7 @@ Ein **Grid Menu** ist ein **Abschnitts**-Menü — es wird an der Stelle auf der
 ## Schritte
 
 1. **Installieren Sie das Plugin** — siehe [Install the Navi+ plugin]({{ site.baseurl }}/docs/integrations/wordpress-woocommerce/install-plugin/).
-2. **Erstellen Sie Ihr Grid Menu** in **Aussehen → Naviplus Menu Builder**. Siehe [Grid Menu — How to use]({{ site.baseurl }}/docs/usage/grid-menu/how-to-use/) und [Responsive Grid Menu]({{ site.baseurl }}/docs/usage/grid-menu/responsive-grid-menu/).
+2. **Erstellen Sie Ihr Category Grid** in **Aussehen → Naviplus Menu Builder**. Siehe [Category Grid — How to use]({{ site.baseurl }}/docs/usage/grid-menu/how-to-use/) und [Responsive Category Grid]({{ site.baseurl }}/docs/usage/grid-menu/responsive-grid-menu/).
 3. **Kopieren Sie die Embed-ID** (z. B. `SF-123456789`).
 4. **Fügen Sie es ein** mit einer der Methoden unten.
 
@@ -67,9 +67,9 @@ Um den richtigen CSS-Selektor zu finden, verwenden Sie:
 In der Navi+ App: klicken Sie auf **Publish to website** → aktivieren Sie **"Publish menu by Insert/Replace method"** → geben Sie Ihren CSS-Selektor ein und wählen Sie eine Option:
 
 <details><summary>Option A: Vorher einfügen</summary>
-<p>Fügt das Grid Menu sofort <strong>vor</strong> dem ausgewählten Element ein, angezeigt als voller Abschnitt.</p>
-<p><strong>Beispiel:</strong> <code>main</code> → das Grid Menu erscheint über dem Hauptinhalt.</p>
-<p>Dies ist die häufigste Einrichtung für ein Grid Menu auf WordPress.</p>
+<p>Fügt das Category Grid sofort <strong>vor</strong> dem ausgewählten Element ein, angezeigt als voller Abschnitt.</p>
+<p><strong>Beispiel:</strong> <code>main</code> → das Category Grid erscheint über dem Hauptinhalt.</p>
+<p>Dies ist die häufigste Einrichtung für ein Category Grid auf WordPress.</p>
 <p>Häufige Selektoren für WordPress-Themes:</p>
 <ul>
 <li><code>main</code> — die meisten Themes</li>
@@ -80,8 +80,8 @@ In der Navi+ App: klicken Sie auf **Publish to website** → aktivieren Sie **"P
 </details>
 
 <details><summary>Option B: Nachher einfügen</summary>
-<p>Fügt das Grid Menu sofort <strong>nach</strong> dem ausgewählten Element ein.</p>
-<p><strong>Beispiel:</strong> <code>header</code> → das Grid Menu erscheint direkt unter dem Header.</p>
+<p>Fügt das Category Grid sofort <strong>nach</strong> dem ausgewählten Element ein.</p>
+<p><strong>Beispiel:</strong> <code>header</code> → das Category Grid erscheint direkt unter dem Header.</p>
 <p>Häufige Selektoren für WordPress-Themes:</p>
 <ul>
 <li><code>header</code> — die meisten Themes</li>
@@ -91,7 +91,7 @@ In der Navi+ App: klicken Sie auf **Publish to website** → aktivieren Sie **"P
 </details>
 
 <details><summary>Option C: Ersetzen</summary>
-<p>Die meisten WordPress-Seiten haben kein eingebautes Grid Menu-Element zum Ersetzen. Vorher einfügen <code>main</code> ist der empfohlene Ansatz.</p>
+<p>Die meisten WordPress-Seiten haben kein eingebautes Category Grid-Element zum Ersetzen. Vorher einfügen <code>main</code> ist der empfohlene Ansatz.</p>
 <p>Wenn Ihr Theme jedoch ein gitterartiges Element hat, das Sie ersetzen möchten, verwenden Sie <a href="/docs/usage/debug-mode-find-css-selectors/">Debug Mode</a> oder <a href="/docs/usage/general/find-css-selector/">Browser DevTools</a>, um seinen Selektor zu finden.</p>
 </details>
 
@@ -105,13 +105,13 @@ Fügen Sie ein Suffix hinzu, um den Selektor nur auf einem bestimmten Gerät anz
 | `(D)` | Nur Desktop |
 | *(keins)* | Beide |
 
-Beispiel: `main(D)` — fügt das Grid Menu nur auf dem Desktop ein.
+Beispiel: `main(D)` — fügt das Category Grid nur auf dem Desktop ein.
 
 ---
 
 ## Mobile Tipps
 
-- Verwenden Sie **[Responsive Grid Menu]({{ site.baseurl }}/docs/usage/grid-menu/responsive-grid-menu/)**, um die Spaltenanzahl pro Breakpoint zu wechseln — z. B. 4 Spalten auf dem Desktop, 2 auf dem Mobilgerät.
+- Verwenden Sie **[Responsive Category Grid]({{ site.baseurl }}/docs/usage/grid-menu/responsive-grid-menu/)**, um die Spaltenanzahl pro Breakpoint zu wechseln — z. B. 4 Spalten auf dem Desktop, 2 auf dem Mobilgerät.
 - Halten Sie den Inhalt der Kacheln kurz — ein Symbol, ein ein- oder zweisilbiges Label, optional eine kleine Beschreibung. Lange Labels umbrechen unvorhersehbar.
 - Streben Sie nach Tippzielen von mindestens 44 × 44 px einschließlich Padding.
 
@@ -127,4 +127,4 @@ Beispiel: `main(D)` — fügt das Grid Menu nur auf dem Desktop ein.
 
 - [WordPress / WooCommerce — Übersicht]({{ site.baseurl }}/docs/integrations/wordpress-woocommerce/)
 - [Publish your menus on WordPress]({{ site.baseurl }}/docs/integrations/wordpress-woocommerce/publish-menus/)
-- [Responsive Grid Menu]({{ site.baseurl }}/docs/usage/grid-menu/responsive-grid-menu/)
+- [Responsive Category Grid]({{ site.baseurl }}/docs/usage/grid-menu/responsive-grid-menu/)

@@ -52,8 +52,8 @@ Die KI baut nur das **Strukturgerüst** (Elemente, Hierarchie, Icons). Du sollte
 ## Beispielbeschreibungen
 
 - Herrenmode-Shop: Startseite, Oberteile (T-Shirts, Hemden, Jacken), Hosen, Accessoires, Sale, Kontakt.
-- Tab Bar mit 5 Elementen für eine Lieferdienst-App: Startseite, Suche, Warenkorb, Bestellungen, Konto.
-- Slide-Menü für einen Blog: Neueste Beiträge, Kategorien (Technik, Reisen, Essen), Über uns, Kontakt.
+- Bottom Tab Bar mit 5 Elementen für eine Lieferdienst-App: Startseite, Suche, Warenkorb, Bestellungen, Konto.
+- Hamburger Menu für einen Blog: Neueste Beiträge, Kategorien (Technik, Reisen, Essen), Über uns, Kontakt.
 - Mega Menu für einen Elektronikshop mit 4 Gruppen: Telefone, Laptops, Zubehör, Aktionen — jeweils 4–5 Unterelemente.
 
 ---

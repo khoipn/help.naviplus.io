@@ -2,7 +2,7 @@ lang_name: "Tiếng Việt"
 lang_flag: "🇻🇳"
 
 site_title: "Navi+ Help — Hướng dẫn xây dựng menu tăng chuyển đổi"
-site_description: "Hướng dẫn từng bước xây dựng menu AI giúp chuyển đổi khách thành người mua — Mega Menu, Tab Bar, Slide Menu cho Shopify, WordPress, Wix và nhiều hơn."
+site_description: "Hướng dẫn từng bước xây dựng menu AI giúp chuyển đổi khách thành người mua — Mega Menu, Hamburger Menu, Bottom Tab Bar và hơn 10 loại menu cho Shopify, WordPress, Wix và nhiều hơn."
 
 lang_switcher: "Ngôn ngữ"
 
@@ -25,7 +25,7 @@ nav_services:
   idea3: "Đổ tiền chạy quảng cáo nhưng khách thoát ngay — menu kém phá vỡ phễu của bạn"
   idea4: "Muốn menu đẹp hơn phải thuê developer"
   idea5: "Mỗi lần đổi theme là mất sạch cấu hình menu — lại làm từ đầu"
-  idea6: "Không có bottom navigation — khách mobile cảm giác như dùng website cũ"
+  idea6: "Không có Bottom Tab Bar (bottom navigation) — khách mobile cảm giác như dùng website cũ"
 
 nav_guide:
   what_is: "Tại sao chọn Navi+?"
@@ -45,8 +45,8 @@ nav_guide:
   publish_overview: "Tổng quan xuất bản"
   publish_filter: "Lọc theo thiết bị hoặc URL"
   publish_section: "Cấu hình section mega menu"
-  publish_slide: "Thiết lập slide menu"
-  publish_sticky: "Thiết lập sticky & FAB"
+  publish_slide: "Thiết lập Hamburger Menu"
+  publish_sticky: "Thiết lập Bottom Tab Bar & Floating Button"
   developers: "Tài liệu developer"
   dev_custom_css: "CSS tùy chỉnh & phát triển"
   dev_write_css: "Cách viết CSS đúng trong Navi+"
@@ -60,11 +60,11 @@ nav_guide:
   all_help: "Tất cả trợ giúp →"
 
 nav_features:
-  tab_bar_desc: "Thanh điều hướng cố định dưới cùng cho mobile, như ứng dụng native"
-  mega_menu_desc: "Dropdown phong phú với cột, hình ảnh và liên kết"
-  slide_menu_desc: "Panel trượt mượt mà, điều hướng đa cấp"
-  fab_menu_desc: "Nút nổi truy cập nhanh cho các hành động quan trọng"
-  grid_menu_desc: "Lưới hình ảnh trực quan cho danh mục sản phẩm"
+  tab_bar_desc: "Bottom Tab Bar: thanh điều hướng cố định dưới cùng cho mobile, như ứng dụng native"
+  mega_menu_desc: "Desktop Mega Menu: dropdown phong phú với cột, hình ảnh và liên kết"
+  slide_menu_desc: "Hamburger Menu: panel trượt mượt mà, điều hướng đa cấp"
+  fab_menu_desc: "Floating Button: nút nổi truy cập nhanh cho các hành động quan trọng"
+  grid_menu_desc: "Category Grid: lưới hình ảnh trực quan cho danh mục sản phẩm"
 
 nav_toolbox:
   section_title: "Công cụ hỗ trợ miễn phí"

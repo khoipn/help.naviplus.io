@@ -17,11 +17,11 @@ Chọn loại menu phù hợp cho trường hợp sử dụng của bạn:
 
 | Loại Menu | Tốt nhất cho |
 | --- | --- |
-| **Tab Bar** | Điều hướng ưu tiên di động, cảm giác như một ứng dụng gốc |
+| **Bottom Tab Bar** | Điều hướng ưu tiên di động, cảm giác như một ứng dụng gốc |
 | **Mega Menu** | Dropdown phong phú với hình ảnh, cột & liên kết — có phiên bản Desktop và Mobile riêng biệt |
-| **Slide Menu** | Menu hamburger với hỗ trợ đa cấp |
-| **Grid Menu** | Duyệt danh mục trực quan — tuyệt vời cho thương mại điện tử |
-| **FAB** | Nút nổi truy cập nhanh, luôn trong tầm tay |
+| **Hamburger Menu** | Menu hamburger với hỗ trợ đa cấp |
+| **Category Grid** | Duyệt danh mục trực quan — tuyệt vời cho thương mại điện tử |
+| **Floating Button** | Nút nổi truy cập nhanh, luôn trong tầm tay |
 
 Bạn có thể sử dụng nhiều loại menu cùng nhau trên cùng một trang web.
 

@@ -19,10 +19,10 @@ Chọn từ năm loại menu mạnh mẽ để phù hợp với nhu cầu của 
 
 | Loại Menu          | Tốt nhất cho                                     |
 | ------------------- | ------------------------------------------------ |
-| **Tab Bar**         | Điều hướng ưu tiên di động, cảm giác như một ứng dụng gốc |
+| **Bottom Tab Bar**         | Điều hướng ưu tiên di động, cảm giác như một ứng dụng gốc |
 | **Mega Menu**       | Dropdown phong phú với hình ảnh, cột & liên kết   |
-| **Slide Menu**      | Menu hamburger mượt mà với hỗ trợ đa cấp         |
-| **Grid Menu**       | Duyệt danh mục trực quan — tuyệt vời cho thương mại điện tử |
+| **Hamburger Menu**      | Menu hamburger mượt mà với hỗ trợ đa cấp         |
+| **Category Grid**       | Duyệt danh mục trực quan — tuyệt vời cho thương mại điện tử |
 | **Floating Button** | Hành động truy cập nhanh luôn trong tầm tay      |
 
 ## Hoạt động với nền tảng của bạn

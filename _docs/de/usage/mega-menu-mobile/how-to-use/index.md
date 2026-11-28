@@ -1,5 +1,5 @@
 ---
-description: '**Mobile Mega Menüs** sind auf Mobilgeräten nicht so verbreitet wie Tabbar oder Slide Menüs, da der Tippbereich eines Mega Menüs oft zu klein für die Finger der Benutzer ist. Wie auch immer...'
+description: '**Mobile Mega Menüs** sind auf Mobilgeräten nicht so verbreitet wie Bottom Tab Bar oder Hamburger Menus, da der Tippbereich eines Mega Menüs oft zu klein für die Finger der Benutzer ist. Wie auch immer...'
 lang: de
 layout: default
 permalink: /de/docs/usage/mega-menu-mobile/how-to-use/
@@ -7,7 +7,7 @@ title: Wie benutzt man?
 ---
 # Wie benutzt man?
 
-**Mobile Mega Menüs** sind auf Mobilgeräten nicht so verbreitet wie Tabbar oder Slide Menüs, da der Tippbereich eines Mega Menüs oft zu klein für die Finger der Benutzer ist. Wie auch immer, manchmal möchten Sie möglicherweise eine konsistente Erfahrung zwischen Desktop und Mobilgerät aufrechterhalten, indem Sie ein Mega Menü auf beiden Plattformen verwenden.
+**Mobile Mega Menüs** sind auf Mobilgeräten nicht so verbreitet wie Bottom Tab Bar oder Hamburger Menus, da der Tippbereich eines Mega Menüs oft zu klein für die Finger der Benutzer ist. Wie auch immer, manchmal möchten Sie möglicherweise eine konsistente Erfahrung zwischen Desktop und Mobilgerät aufrechterhalten, indem Sie ein Mega Menü auf beiden Plattformen verwenden.
 
 Mobile Mega Menüs haben auch Vorteile: Sie sind kompakt, unter dem Header positioniert und nehmen keinen Bildschirmplatz ein, da sie auf dem Bildschirm schweben. Als Abschnittsmenü scrollen sie mit der Seite.
 

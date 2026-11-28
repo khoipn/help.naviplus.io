@@ -1,5 +1,5 @@
 ---
-description: Navi+ là menu builder không cần code cho Shopify, WordPress và Wix. Tạo Mega Menu, Tab Bar, FAB, Slide Menu, Grid Menu đẹp — không cần developer, publish trong vài phút.
+description: Navi+ là menu builder không cần code cho Shopify, WordPress và Wix. Tạo Mega Menu, Bottom Tab Bar, Floating Button, Hamburger Menu, Category Grid đẹp — không cần developer, publish trong vài phút.
 lang: vi
 layout: default
 permalink: /vi/docs/getting-started/why-navi/
@@ -47,7 +47,7 @@ Một menu chuyên nghiệp không chỉ "trông đẹp hơn". Nó phải đáp 
 
 <div style="border:1px solid var(--color-border);border-radius:12px;padding:1.2rem 1.4rem;margin-bottom:0.75rem">
 <h4 style="margin-top:0;margin-bottom:0.6rem;display:flex;align-items:center;gap:10px;font-size:0.95rem"><span style="display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;background:var(--color-primary);color:#fff;font-size:11px;font-weight:700;flex-shrink:0">1</span> Đủ dùng — và biết kể chuyện</h4>
-<p style="margin:0;font-size:14px;color:var(--color-text-secondary);line-height:1.65">Phải có đủ các kiểu trình bày phù hợp từng ngữ cảnh: <strong>Mega Menu</strong> cho desktop, <strong>Tab Bar</strong> cho mobile, <strong>Slide Menu</strong> cho hamburger, <strong>FAB</strong> cho hành động khẩn, <strong>Grid Menu</strong> cho landing page. Quan trọng hơn là phải <strong>dẫn dắt được hành trình mua hàng</strong> — gợi ý đối tượng, công dụng, dịp dùng, sản phẩm bán chạy. Menu nên là người bán hàng âm thầm, không phải bảng mục lục.</p>
+<p style="margin:0;font-size:14px;color:var(--color-text-secondary);line-height:1.65">Phải có đủ các kiểu trình bày phù hợp từng ngữ cảnh: <strong>Mega Menu</strong> cho desktop, <strong>Bottom Tab Bar</strong> cho mobile, <strong>Hamburger Menu</strong> cho hamburger, <strong>Floating Button</strong> cho hành động khẩn, <strong>Category Grid</strong> cho landing page. Quan trọng hơn là phải <strong>dẫn dắt được hành trình mua hàng</strong> — gợi ý đối tượng, công dụng, dịp dùng, sản phẩm bán chạy. Menu nên là người bán hàng âm thầm, không phải bảng mục lục.</p>
 </div>
 
 <div style="border:1px solid var(--color-border);border-radius:12px;padding:1.2rem 1.4rem;margin-bottom:0.75rem">
@@ -143,22 +143,22 @@ Bạn không phải chọn giữa "menu này hay menu kia" — Navi+ cho bạn c
   </div>
   <div class="home-menu-card">
     <span class="home-menu-icon"><i class="ri-layout-bottom-2-line"></i></span>
-    <span class="home-menu-name">Tab Bar</span>
+    <span class="home-menu-name">Bottom Tab Bar</span>
     <span class="home-menu-desc">Thanh điều hướng dính dưới cùng cho mobile, cho khách cảm giác như đang dùng app gốc thay vì website.</span>
   </div>
   <div class="home-menu-card">
     <span class="home-menu-icon"><i class="ri-menu-line"></i></span>
-    <span class="home-menu-name">Slide Menu</span>
+    <span class="home-menu-name">Hamburger Menu</span>
     <span class="home-menu-desc">Panel hamburger trượt từ bên cạnh, sạch sẽ và quen thuộc, hỗ trợ menu đa cấp không giới hạn độ sâu.</span>
   </div>
   <div class="home-menu-card">
     <span class="home-menu-icon"><i class="ri-add-circle-line"></i></span>
-    <span class="home-menu-name">FAB</span>
+    <span class="home-menu-name">Floating Button</span>
     <span class="home-menu-desc">Nút nổi cho các hành động khẩn như chat, gọi điện, "back to top", đặt lịch.</span>
   </div>
   <div class="home-menu-card">
     <span class="home-menu-icon"><i class="ri-layout-masonry-line"></i></span>
-    <span class="home-menu-name">Grid Menu</span>
+    <span class="home-menu-name">Category Grid</span>
     <span class="home-menu-desc">Lưới hình ảnh trực quan, dùng cho trang chủ, landing page, hoặc làm menu thay thế truyền thống.</span>
   </div>
 </div>

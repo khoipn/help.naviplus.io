@@ -24,9 +24,9 @@ title: Installer Navi+
 
 Navi+ utilise **trois méthodes de déploiement différentes** selon le type de menu. Comprendre cela à l'avance permet de gagner du temps lors de la configuration.
 
-### 1. Menus flottants — Tab Bar & FAB
+### 1. Menus flottants — Bottom Tab Bar & Floating Button
 
-Tab Bar et FAB sont des **menus collants** qui flottent au-dessus de votre page à une position fixe. Ils ne défilent jamais.
+La Bottom Tab Bar et le Floating Button sont des **menus collants** qui flottent au-dessus de votre page à une position fixe. Ils ne défilent jamais.
 
 <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:0.75rem;margin:1.25rem 0">
   <div style="background:#fff;border:1px solid var(--color-border);border-radius:var(--radius-md);padding:0.875rem 1rem">
@@ -45,14 +45,14 @@ Tab Bar et FAB sont des **menus collants** qui flottent au-dessus de votre page 
 
 **Un cas d'utilisation courant :** consolider d'autres éléments flottants — WhatsApp, Crisp, Messenger, widgets de chat en direct — dans des éléments de menu Navi+. Cela libère de l'espace à l'écran et élimine le désordre de plusieurs icônes flottantes empilées les unes sur les autres.
 
-### 2. Menus positionnés — Mega Menu & Grid Menu
+### 2. Menus positionnés — Desktop Mega Menu & Category Grid
 
-Mega Menu et Grid Menu doivent être **placés à un emplacement spécifique** sur votre page. Il existe plusieurs façons de le faire :
+Le Desktop Mega Menu et la Category Grid doivent être **placés à un emplacement spécifique** sur votre page. Il existe plusieurs façons de le faire :
 
 <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:0.75rem;margin:1.25rem 0">
   <div style="background:#fff;border:1px solid var(--color-border);border-radius:var(--radius-md);padding:0.875rem 1rem">
     <div style="font-size:1.4rem;margin-bottom:0.4rem">🎯</div>
-    <strong>Sélecteur CSS</strong><br>Pointez Navi+ vers n'importe quel élément de votre page. Insérez avant, après ou remplacez-le entièrement — c'est ainsi que Mega Menu peut remplacer complètement la navigation existante de votre thème.
+    <strong>Sélecteur CSS</strong><br>Pointez Navi+ vers n'importe quel élément de votre page. Insérez avant, après ou remplacez-le entièrement — c'est ainsi que le Desktop Mega Menu peut remplacer complètement la navigation existante de votre thème.
   </div>
   <div style="background:#fff;border:1px solid var(--color-border);border-radius:var(--radius-md);padding:0.875rem 1rem">
     <div style="font-size:1.4rem;margin-bottom:0.4rem">🧩</div>
@@ -66,9 +66,9 @@ Mega Menu et Grid Menu doivent être **placés à un emplacement spécifique** s
 
 > **Sélecteur CSS** est un moyen d'identifier n'importe quel point sur une page web — c'est ainsi que les navigateurs ciblent des éléments spécifiques. Navi+ l'utilise pour savoir exactement où injecter votre menu. Vous n'avez pas besoin d'écrire de CSS vous-même ; Navi+ dispose d'un sélecteur visuel qui trouve le sélecteur pour vous.
 
-### 3. Menus déclenchés — Slide Menu
+### 3. Menus déclenchés — Hamburger Menu
 
-Slide Menu **n'apparaît pas de lui-même**. Il reste caché jusqu'à ce que quelque chose le déclenche :
+Le Hamburger Menu **n'apparaît pas de lui-même**. Il reste caché jusqu'à ce que quelque chose le déclenche :
 
 <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:0.75rem;margin:1.25rem 0">
   <div style="background:#fff;border:1px solid var(--color-border);border-radius:var(--radius-md);padding:0.875rem 1rem">
@@ -81,11 +81,11 @@ Slide Menu **n'apparaît pas de lui-même**. Il reste caché jusqu'à ce que que
   </div>
   <div style="background:#fff;border:1px solid var(--color-border);border-radius:var(--radius-md);padding:0.875rem 1rem">
     <div style="font-size:1.4rem;margin-bottom:0.4rem">🔗</div>
-    <strong>Un autre menu Navi+</strong><br>Un élément de Tab Bar ou FAB qui ouvre le Slide Menu lorsqu'il est cliqué
+    <strong>Un autre menu Navi+</strong><br>Un élément de Bottom Tab Bar ou de Floating Button qui ouvre le Hamburger Menu lorsqu'il est cliqué
   </div>
 </div>
 
-Cela rend le Slide Menu flexible — il peut remplacer votre navigation existante sans ajouter visuellement quoi que ce soit de nouveau à la page.
+Cela rend le Hamburger Menu flexible — il peut remplacer votre navigation existante sans ajouter visuellement quoi que ce soit de nouveau à la page.
 
 ---
 

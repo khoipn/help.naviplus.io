@@ -20,7 +20,7 @@ Vấn đề này chỉ xảy ra trong Google App và **không phải do Navi+** 
 Vấn đề chỉ xảy ra khi:
 
 * Trang web đang chạy trên **Shopify**
-* Có một **Bottom Bar** (Navi+ hoặc bất kỳ ứng dụng nào khác), hoặc một **Floating Action Button (FAB)** như widget chat, nút trung thành, v.v.
+* Có một **Bottom Bar** (Navi+ hoặc bất kỳ ứng dụng nào khác), hoặc một **Floating Button** như widget chat, nút trung thành, v.v.
 * Người dùng mở trang web **qua Google App trên iPhone** (thường bằng cách tìm kiếm và nhấn vào trang web)
 
 Vấn đề **không** xảy ra khi mở trang web bằng:
@@ -45,7 +45,7 @@ Google App sử dụng một cách đặc biệt để hiển thị các trang w
 
 Khi những điều kiện này xảy ra, Google App có thể tính toán sai chiều cao viewport thực tế và tạo ra một **padding dưới cùng giả**.
 
-➡️ Đây là lý do tại sao vấn đề xuất hiện thường xuyên hơn trên các trang web Shopify sử dụng Navi+ hoặc các ứng dụng bottom bar/FAB khác.
+➡️ Đây là lý do tại sao vấn đề xuất hiện thường xuyên hơn trên các trang web Shopify sử dụng Navi+ hoặc các ứng dụng bottom bar/Floating Button khác.
 
 ***
 
@@ -54,13 +54,13 @@ Khi những điều kiện này xảy ra, Google App có thể tính toán sai c
 Không.
 Đây là một lỗi vốn có của **Google App trên iPhone**, và nó đã tồn tại nhiều năm.
 
-Ngay cả khi Navi+ bị vô hiệu hóa, các ứng dụng Shopify khác hiển thị bottom bar hoặc FAB vẫn gặp phải vấn đề tương tự trong Google App.
+Ngay cả khi Navi+ bị vô hiệu hóa, các ứng dụng Shopify khác hiển thị bottom bar hoặc Floating Button vẫn gặp phải vấn đề tương tự trong Google App.
 
 ***
 
 ### 4. Bằng chứng cho thấy vấn đề này không thể được khắc phục hoàn toàn
 
-* Nhiều ứng dụng Shopify bao gồm một bottom bar hoặc FAB gặp phải vấn đề chính xác giống nhau.
+* Nhiều ứng dụng Shopify bao gồm một bottom bar hoặc Floating Button gặp phải vấn đề chính xác giống nhau.
 * Ngay cả một số tính năng tích hợp sẵn của Shopify cũng cho thấy hành vi tương tự trong Google App.
 * Đây là một vấn đề nổi tiếng trong cộng đồng phát triển, nhưng Google App chưa giải quyết.
 * Vấn đề biến mất ngay khi người dùng **nhấn vào bất kỳ đâu trên màn hình** → Google App buộc phải tái hiển thị và tính toán lại chiều cao chính xác.

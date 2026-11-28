@@ -17,11 +17,11 @@ Elige el menú adecuado para tu caso de uso:
 
 | Tipo de Menú | Mejor Para |
 | --- | --- |
-| **Tab Bar** | Navegación móvil primero, se siente como una aplicación nativa |
+| **Bottom Tab Bar** | Navegación móvil primero, se siente como una aplicación nativa |
 | **Mega Menu** | Desplegables ricos con imágenes, columnas y enlaces — tiene versiones separadas para Desktop y Mobile |
-| **Slide Menu** | Menús tipo hamburguesa con soporte de múltiples niveles |
-| **Grid Menu** | Navegación visual por categorías — excelente para comercio electrónico |
-| **FAB** | Botón flotante de acceso rápido, siempre al alcance |
+| **Hamburger Menu** | Menús tipo hamburguesa con soporte de múltiples niveles |
+| **Category Grid** | Navegación visual por categorías — excelente para comercio electrónico |
+| **Floating Button** | Botón flotante de acceso rápido, siempre al alcance |
 
 Puedes usar múltiples tipos de menú juntos en el mismo sitio.
 

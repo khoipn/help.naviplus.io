@@ -18,7 +18,7 @@ Navi+ se ejecuta en Wix como una **aplicación nativa del Mercado de aplicacione
 ## Pasos
 
 1. **Instala Navi+ desde el [Mercado de aplicaciones de Wix](https://www.wix.com/app-market)** — se abre dentro de tu panel de control de Wix, ya conectado a tu sitio.
-2. **Crea tu Mega Menu** — consulta [Mega Menu (Escritorio) — Cómo usar]({{ site.baseurl }}/docs/usage/mega-menu-desktop/how-to-use/).
+2. **Crea tu Mega Menu** — consulta [Desktop Mega Menu — Cómo usar]({{ site.baseurl }}/docs/usage/mega-menu-desktop/how-to-use/).
 3. **Elige la colocación y publica** — en el panel de publicación del editor, elige si deseas **reemplazar** tu menú nativo o **insertar** el Mega Menu junto a él, luego publica (estado: Publicado).
 
 Navi+ se integra a sí mismo a través del Script incrustado de Wix y aplica la colocación automáticamente — sin código, sin edición de tema.
@@ -39,5 +39,5 @@ Navi+ en Wix se factura a través de **Wix** — una capa gratuita más planes *
 
 ## Relacionado
 
-- [Mega Menu (Escritorio) — Cómo usar]({{ site.baseurl }}/docs/usage/mega-menu-desktop/how-to-use/)
+- [Desktop Mega Menu — Cómo usar]({{ site.baseurl }}/docs/usage/mega-menu-desktop/how-to-use/)
 - [Instalar Navi+]({{ site.baseurl }}/docs/how-to-install-navi/)

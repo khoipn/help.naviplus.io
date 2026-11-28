@@ -36,7 +36,7 @@ Vous **n'avez pas** besoin de créer un compte Navi+ avant d'installer le plugin
 
 ## 3. Concevez la mise en page
 
-À l'intérieur de l'éditeur, choisissez un type de menu (Tab Bar, Slide / hamburger, Mega Menu, Grid, FAB), puis concevez la mise en page. Docs de l'éditeur :
+À l'intérieur de l'éditeur, choisissez un type de menu (Bottom Tab Bar, Hamburger Menu, Desktop Mega Menu, Category Grid, Floating Button…), puis concevez la mise en page. Docs de l'éditeur :
 
 - [Aperçu des types de menu]({{ site.baseurl }}/docs/usage/explore-common-menus/)
 - [Éléments de menu — éléments, liens, icônes, badges]({{ site.baseurl }}/docs/menu-items/item-overview/)
@@ -48,7 +48,7 @@ La structure et les styles du menu sont stockés sur le service Navi+ ; WordPres
 
 ## 4. Vérifiez la connexion
 
-Ouvrez l'interface de votre site. Les menus collants (Tab Bar, FAB) que vous marquez comme **Publié** dans l'éditeur apparaissent automatiquement sur le site.
+Ouvrez l'interface de votre site. Les menus collants (Bottom Tab Bar, Floating Button) que vous marquez comme **Publié** dans l'éditeur apparaissent automatiquement sur le site.
 
 Pour confirmer que le runtime se charge, utilisez l'une des options suivantes :
 
@@ -59,4 +59,4 @@ Pour confirmer que le runtime se charge, utilisez l'une des options suivantes :
 
 ## Prochaine étape
 
-Pour Mega Menu et Grid Menu — placés à des endroits spécifiques dans une page — consultez **[Publiez vos menus]({{ site.baseurl }}/docs/integrations/wordpress-woocommerce/publish-menus/)** pour le `[naviwp]` shortcode et le bloc Gutenberg.
+Pour Desktop Mega Menu, Top Tab Bar et Category Grid — placés à des endroits spécifiques dans une page — consultez **[Publiez vos menus]({{ site.baseurl }}/docs/integrations/wordpress-woocommerce/publish-menus/)** pour le `[naviwp]` shortcode et le bloc Gutenberg.

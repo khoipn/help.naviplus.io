@@ -27,4 +27,4 @@ La section **Paramètres** contrôle comment votre menu **se comporte** et **s'a
 - **Comportement** — vitesse d'animation, style d'expansion, retour tactile
 - **Mise en page** — padding/marge, z-index, largeur du sous-menu
 - **Règles d'affichage** — afficher par mot-clé URL, appareil, type de page Shopify
-- **Diapositive** — direction, largeur, bouton de fermeture *(Slide menu only)*
+- **Diapositive** — direction, largeur, bouton de fermeture *(Hamburger Menu only)*

@@ -43,11 +43,11 @@ Navi+ bao gồm năm định dạng điều hướng mà bạn có thể sử d�
 
 | Loại           | Tốt nhất cho                                                        |
 | -------------- | --------------------------------------------------------------- |
-| **Tab Bar**    | Điều hướng cố định ở dưới cùng cho di động — luôn hiển thị, luôn có thể truy cập |
+| **Bottom Tab Bar**    | Điều hướng cố định ở dưới cùng cho di động — luôn hiển thị, luôn có thể truy cập |
 | **Mega Menu**  | Menu phong phú trên máy tính để bàn với các cột, hình ảnh, và liên kết nổi bật     |
-| **Slide Menu** | Các bảng nhiều cấp cho danh mục sâu và cấu trúc phức tạp    |
-| **Grid Menu**  | Duyệt hình ảnh cho các cửa hàng nặng về danh mục hoặc hình ảnh đầu tiên        |
-| **FAB**        | Truy cập nhanh nổi — trò chuyện, WhatsApp, hỗ trợ, hành động tùy chỉnh |
+| **Hamburger Menu** | Các bảng nhiều cấp cho danh mục sâu và cấu trúc phức tạp    |
+| **Category Grid**  | Duyệt hình ảnh cho các cửa hàng nặng về danh mục hoặc hình ảnh đầu tiên        |
+| **Floating Button**        | Truy cập nhanh nổi — trò chuyện, WhatsApp, hỗ trợ, hành động tùy chỉnh |
 
 Không "chọn một và sống với nó." Sử dụng chúng cùng nhau — phù hợp với ngữ cảnh đúng, thiết bị đúng, khách hàng đúng.
 

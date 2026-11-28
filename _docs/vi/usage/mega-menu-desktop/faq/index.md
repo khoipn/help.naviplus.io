@@ -81,7 +81,7 @@ Theo mặc định, bất kỳ màn hình nào hẹp hơn 768px sẽ chuyển to
   <text x="76" y="160" font-size="11" fill="#6b7280">Show navigation arrows when the menu overflows</text>
   <rect x="520" y="130" width="40" height="22" rx="11" fill="#1a7a4f"/>
   <circle cx="550" cy="141" r="9" fill="#fff"/>
-  <text x="40" y="188" font-size="11" fill="#6b7280">Both cards only appear for a Desktop Mega Menu — not Tabbar, FAB, Slide, or Mobile Mega Menu.</text>
+  <text x="40" y="188" font-size="11" fill="#6b7280">Both cards only appear for a Desktop Mega Menu — not Bottom Tab Bar, Floating Button, Hamburger Menu, or Top Tab Bar.</text>
 </svg>
 
 </div>
@@ -124,11 +124,11 @@ Ví dụ: breakpoint = `600` với Menu overflow navigation bật:
 | 600px – 768px | Desktop Mega Menu, nút mũi tên giữ các mục ở một hàng |
 | Trên 768px | Desktop Mega Menu, hành vi tiêu chuẩn |
 
-Hai cài đặt này độc lập với nhau, và chỉ ảnh hưởng đến Desktop Mega Menu — không phải Tabbar, FAB, Slide menu, hoặc Mobile Mega Menu.
+Hai cài đặt này độc lập với nhau, và chỉ ảnh hưởng đến Desktop Mega Menu — không phải Bottom Tab Bar, Floating Button, Hamburger Menu, hoặc Top Tab Bar.
 
 ***
 
-#### Câu hỏi 2: Làm cách nào để hiển thị Desktop Mega Menu của tôi dưới dạng Slide menu trên di động?
+#### Câu hỏi 2: Làm cách nào để hiển thị Desktop Mega Menu của tôi dưới dạng Hamburger Menu trên di động?
 
 Đôi khi bạn muốn dùng cách responsive kiểu cũ: dựng một Desktop Mega Menu duy nhất rồi để nó tự thu gọn thành Slide (Hamburger) menu trên di động, thay vì dựng riêng một menu mobile từ đầu.
 
@@ -143,13 +143,13 @@ Hai cài đặt này độc lập với nhau, và chỉ ảnh hưởng đến De
 </div>
 </div>
 
-Với menu điều hướng chính của store, dựng riêng 1 menu cho mobile ngay từ đầu — Slide, Grid, hoặc TabBar riêng — thường đáng công maintain thêm hơn.
+Với menu điều hướng chính của store, dựng riêng 1 menu cho mobile ngay từ đầu — Slide, Grid, hoặc Bottom Tab Bar riêng — thường đáng công maintain thêm hơn.
 
-> Giải pháp trung dung: phản chiếu Desktop Mega Menu vào 1 Slide menu bằng `Smart responsive` (các bước bên dưới), kết hợp thêm 1 item TabBar mở thẳng Slide menu đó. Đặt `Link To` của item thành `open:NaviMenu(SF-xxxxxxxxxx)` (Business / Elite) — dùng embed ID của Slide menu — để khách trên mobile có hẳn 1 điểm mở ở thanh dưới thay vì trông chờ vào icon hamburger ẩn.
+> Giải pháp trung dung: phản chiếu Desktop Mega Menu vào 1 Hamburger Menu bằng `Smart responsive` (các bước bên dưới), kết hợp thêm 1 item Bottom Tab Bar mở thẳng Hamburger Menu đó. Đặt `Link To` của item thành `open:NaviMenu(SF-xxxxxxxxxx)` (Business / Elite) — dùng embed ID của Hamburger Menu — để khách trên mobile có hẳn 1 điểm mở ở thanh dưới thay vì trông chờ vào icon hamburger ẩn.
 
 ##### Thiết lập Smart responsive
 
-Mở Desktop Mega Menu của bạn → `Setting → Mobile` → thẻ `Smart responsive`. Nó nhúng một tham chiếu sống của menu này vào Slide menu — bạn chỉ chỉnh nội dung ở đây, bản mobile tự cập nhật theo.
+Mở Desktop Mega Menu của bạn → `Setting → Mobile` → thẻ `Smart responsive`. Nó nhúng một tham chiếu sống của menu này vào Hamburger Menu — bạn chỉ chỉnh nội dung ở đây, bản mobile tự cập nhật theo.
 
 <div align="center">
 
@@ -174,7 +174,7 @@ Mở Desktop Mega Menu của bạn → `Setting → Mobile` → thẻ `Smart res
   <text x="315" y="172" font-size="10" text-anchor="middle" fill="#6b7280">Smart</text>
   <text x="315" y="184" font-size="10" text-anchor="middle" fill="#6b7280">responsive</text>
 
-  <text x="360" y="20" font-size="13" font-weight="600" fill="#1a1d21">Slide menu — flattened to 1 column</text>
+  <text x="360" y="20" font-size="13" font-weight="600" fill="#1a1d21">Hamburger Menu — flattened to 1 column</text>
   <rect x="360" y="30" width="130" height="250" rx="16" fill="#1a1d21"/>
   <rect x="368" y="42" width="114" height="226" rx="4" fill="#fff"/>
   <text x="425" y="60" font-size="10.5" font-weight="600" text-anchor="middle" fill="#1a1d21">Collections</text>
@@ -193,13 +193,13 @@ Mở Desktop Mega Menu của bạn → `Setting → Mobile` → thẻ `Smart res
 </div>
 
 1. Nhấp `Copy embed item` để sao chép mẫu item này.
-2. Dán ở `level 1` của một Slide menu có sẵn — hoặc tạo Slide menu mới trước nếu chưa có.
+2. Dán ở `level 1` của một Hamburger Menu có sẵn — hoặc tạo Hamburger Menu mới trước nếu chưa có.
 
 Bố cục nhiều cột tự động được làm phẳng: các cột trở thành 1 danh sách dọc, tiêu đề cột bị bỏ, và tự chèn 1 đường kẻ ngăn ở chỗ từng là ranh giới cột — để khách chạm 1 lần là tới được mọi link thay vì 2 lần.
 
-Sau khi nhúng, thẻ hiển thị `This menu already shows on mobile` kèm link thẳng tới Slide menu, để bạn kiểm tra bất cứ lúc nào.
+Sau khi nhúng, thẻ hiển thị `This menu already shows on mobile` kèm link thẳng tới Hamburger Menu, để bạn kiểm tra bất cứ lúc nào.
 
 ##### Tinh chỉnh bản mobile
 
 - **Ẩn item chỉ hợp với desktop.** Mở item đó trên Desktop Mega Menu → `Visibility` → bật `Exclude when embedded`. Item vẫn còn trên desktop, chỉ biến mất khỏi bản mobile.
-- **Thêm item riêng cho mobile.** Slide menu không bị giới hạn chỉ những gì tham chiếu mang qua — thêm các item level-1 bình thường ngay cạnh item nhúng cho những thứ thanh desktop không cần: nút gọi/WhatsApp, giờ mở cửa, nút đổi ngôn ngữ, hay các link vốn nằm ở header/footer theme. Các item này sống trực tiếp trong Slide menu, không đụng gì tới bản desktop.
+- **Thêm item riêng cho mobile.** Hamburger Menu không bị giới hạn chỉ những gì tham chiếu mang qua — thêm các item level-1 bình thường ngay cạnh item nhúng cho những thứ thanh desktop không cần: nút gọi/WhatsApp, giờ mở cửa, nút đổi ngôn ngữ, hay các link vốn nằm ở header/footer theme. Các item này sống trực tiếp trong Hamburger Menu, không đụng gì tới bản desktop.

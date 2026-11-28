@@ -1,5 +1,5 @@
 ---
-description: '**Grid Menu** ist ein beliebter Menütet, der in vielen Apps und E-Commerce-Websites verwendet wird. Es zeigt typischerweise Kataloge oder Hauptmerkmale an und wird oft auf der Startseite angezeigt.'
+description: '**Category Grid** ist ein beliebter Menütet, der in vielen Apps und E-Commerce-Websites verwendet wird. Es zeigt typischerweise Kataloge oder Hauptmerkmale an und wird oft auf der Startseite angezeigt.'
 lang: de
 layout: default
 permalink: /de/docs/usage/grid-menu/how-to-use/
@@ -7,9 +7,9 @@ title: Wie benutzt man?
 ---
 # Wie benutzt man?
 
-**Grid Menu** ist ein beliebter Menütet, der in vielen Apps und E-Commerce-Websites verwendet wird. Es zeigt typischerweise Kataloge oder Hauptmerkmale an und wird oft auf der Startseite angezeigt.
+**Category Grid** ist ein beliebter Menütet, der in vielen Apps und E-Commerce-Websites verwendet wird. Es zeigt typischerweise Kataloge oder Hauptmerkmale an und wird oft auf der Startseite angezeigt.
 
-Mobile Grid-Menüs nehmen Platz auf dem Bildschirm ein, da sie auf dem Bildschirm schweben. Als Abschnittsmenü scrollen sie mit der Seite.
+Category Category Grids nehmen Platz auf dem Bildschirm ein, da sie auf dem Bildschirm schweben. Als Abschnittsmenü scrollen sie mit der Seite.
 
 **Hauptvorteile:**
 
@@ -41,7 +41,7 @@ Mobile Grid-Menüs nehmen Platz auf dem Bildschirm ein, da sie auf dem Bildschir
 
 Der **Menübaum** ist der wichtigste Teil jedes Menüs – er definiert die Struktur.
 
-Hier ist ein Beispiel für einen Menübaum eines mobilen Grid-Menüs:
+Hier ist ein Beispiel für einen Menübaum eines mobilen Category Grids:
 
 ```
 Events
@@ -52,7 +52,7 @@ Produkte
 ... 
 ```
 
-Dies ist ein 1-stufiger Menübaum. Grid-Menüs unterstützen keine mehreren Menüebenen, um die Einfachheit zu wahren..
+Dies ist ein 1-stufiger Menübaum. Category Grids unterstützen keine mehreren Menüebenen, um die Einfachheit zu wahren..
 
 Sie werden die meiste Zeit damit verbringen, diesen Menübaum für Ihre Website zu erstellen, um den Kunden zu helfen, die Inhalte zu finden, die sie suchen.
 

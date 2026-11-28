@@ -1,5 +1,5 @@
 ---
-description: Publiez un Menu Grille Navi+ sur WordPress avec le plugin Navi+. Insérez-le là où il doit apparaître en utilisant le shortcode [naviwp embed_id="..."] ou le bloc Gutenberg.
+description: Publiez une Category Grid Navi+ sur WordPress avec le plugin Navi+. Insérez-le là où il doit apparaître en utilisant le shortcode [naviwp embed_id="..."] ou le bloc Gutenberg.
 lang: fr
 layout: default
 permalink: /fr/docs/usage/grid-menu/publish-on-wordpress/
@@ -7,7 +7,7 @@ title: Publier sur WordPress
 ---
 # Publier sur WordPress
 
-Un **Menu Grille** est un menu de **section** — il s'affiche à l'endroit de la page où vous l'intégrez. C'est un excellent choix pour les raccourcis de catégorie, les pages centrales et les panneaux "que souhaitez-vous faire ?". Sur WordPress, le plugin Navi+ l'intègre via un shortcode ou un bloc Gutenberg ; vous n'éditez jamais les fichiers de thème.
+Une **Category Grid** est un menu de **section** — il s'affiche à l'endroit de la page où vous l'intégrez. C'est un excellent choix pour les raccourcis de catégorie, les pages centrales et les panneaux "que souhaitez-vous faire ?". Sur WordPress, le plugin Navi+ l'intègre via un shortcode ou un bloc Gutenberg ; vous n'éditez jamais les fichiers de thème.
 
 > Autres plateformes (Wix, Squarespace, Webflow, sites personnalisés) : voir [Publier sur Wix / Squarespace / Autres]({{ site.baseurl }}/docs/usage/grid-menu/publish-on-wordpress-woocommerce-wix-others/).
 
@@ -16,7 +16,7 @@ Un **Menu Grille** est un menu de **section** — il s'affiche à l'endroit de l
 ## Étapes
 
 1. **Installez le plugin** — voir [Installer le plugin Navi+]({{ site.baseurl }}/docs/integrations/wordpress-woocommerce/install-plugin/).
-2. **Construisez votre Menu Grille** dans **Apparence → Naviplus Menu Builder**. Voir [Menu Grille — Comment utiliser]({{ site.baseurl }}/docs/usage/grid-menu/how-to-use/) et [Menu Grille Réactif]({{ site.baseurl }}/docs/usage/grid-menu/responsive-grid-menu/).
+2. **Construisez votre Category Grid** dans **Apparence → Naviplus Menu Builder**. Voir [Category Grid — Comment utiliser]({{ site.baseurl }}/docs/usage/grid-menu/how-to-use/) et [Responsive Category Grid]({{ site.baseurl }}/docs/usage/grid-menu/responsive-grid-menu/).
 3. **Copiez l'ID d'intégration** (par exemple `SF-123456789`).
 4. **Intégrez-le** en utilisant l'une des méthodes ci-dessous.
 
@@ -67,9 +67,9 @@ Pour trouver le bon Sélecteur CSS, utilisez :
 Dans l'application Navi+ : cliquez sur **Publier sur le site web** → activez **"Publier le menu par méthode d'insertion/remplacement"** → entrez votre Sélecteur CSS et choisissez une option :
 
 <details><summary>Option A : Insérer Avant</summary>
-<p>Insère le Menu Grille immédiatement <strong>avant</strong> l'élément sélectionné, affiché comme une section complète.</p>
-<p><strong>Exemple :</strong> <code>main</code> → le Menu Grille apparaît au-dessus de la zone de contenu principal.</p>
-<p>C'est la configuration la plus courante pour un Menu Grille sur WordPress.</p>
+<p>Insère la Category Grid immédiatement <strong>avant</strong> l'élément sélectionné, affiché comme une section complète.</p>
+<p><strong>Exemple :</strong> <code>main</code> → la Category Grid apparaît au-dessus de la zone de contenu principal.</p>
+<p>C'est la configuration la plus courante pour une Category Grid sur WordPress.</p>
 <p>Sélecteurs courants pour les thèmes WordPress :</p>
 <ul>
 <li><code>main</code> — la plupart des thèmes</li>
@@ -80,8 +80,8 @@ Dans l'application Navi+ : cliquez sur **Publier sur le site web** → activez *
 </details>
 
 <details><summary>Option B : Insérer Après</summary>
-<p>Insère le Menu Grille immédiatement <strong>après</strong> l'élément sélectionné.</p>
-<p><strong>Exemple :</strong> <code>header</code> → le Menu Grille apparaît juste en dessous de l'en-tête.</p>
+<p>Insère la Category Grid immédiatement <strong>après</strong> l'élément sélectionné.</p>
+<p><strong>Exemple :</strong> <code>header</code> → la Category Grid apparaît juste en dessous de l'en-tête.</p>
 <p>Sélecteurs courants pour les thèmes WordPress :</p>
 <ul>
 <li><code>header</code> — la plupart des thèmes</li>
@@ -91,7 +91,7 @@ Dans l'application Navi+ : cliquez sur **Publier sur le site web** → activez *
 </details>
 
 <details><summary>Option C : Remplacer</summary>
-<p>La plupart des sites WordPress n'ont pas d'élément Menu Grille intégré à remplacer. Insérer Avant <code>main</code> est l'approche recommandée.</p>
+<p>La plupart des sites WordPress n'ont pas d'élément Category Grid intégré à remplacer. Insérer Avant <code>main</code> est l'approche recommandée.</p>
 <p>Si votre thème a un élément de style grille que vous souhaitez remplacer, utilisez <a href="/docs/usage/debug-mode-find-css-selectors/">Mode Débogage</a> ou <a href="/docs/usage/general/find-css-selector/">Outils de développement du navigateur</a> pour trouver son sélecteur.</p>
 </details>
 
@@ -105,13 +105,13 @@ Ajoutez un suffixe pour appliquer le sélecteur uniquement sur un appareil spéc
 | `(D)` | Bureau uniquement |
 | *(aucun)* | Les deux |
 
-Exemple : `main(D)` — insère le Menu Grille uniquement sur bureau.
+Exemple : `main(D)` — insère la Category Grid uniquement sur bureau.
 
 ---
 
 ## Conseils pour mobile
 
-- Utilisez **[Menu Grille Réactif]({{ site.baseurl }}/docs/usage/grid-menu/responsive-grid-menu/)** pour changer le nombre de colonnes par point de rupture — par exemple 4 colonnes sur bureau, 2 sur mobile.
+- Utilisez **[Responsive Category Grid]({{ site.baseurl }}/docs/usage/grid-menu/responsive-grid-menu/)** pour changer le nombre de colonnes par point de rupture — par exemple 4 colonnes sur bureau, 2 sur mobile.
 - Gardez le contenu des tuiles court — une icône, un label d'un ou deux mots, éventuellement une petite description. Les longs labels se replient de manière imprévisible.
 - Visez des cibles de tapotement d'au moins 44 × 44 px y compris le rembourrage.
 
@@ -127,4 +127,4 @@ Les modifications dans l'éditeur s'appliquent lors du prochain chargement de la
 
 - [WordPress / WooCommerce — aperçu]({{ site.baseurl }}/docs/integrations/wordpress-woocommerce/)
 - [Publiez vos menus sur WordPress]({{ site.baseurl }}/docs/integrations/wordpress-woocommerce/publish-menus/)
-- [Menu Grille Réactif]({{ site.baseurl }}/docs/usage/grid-menu/responsive-grid-menu/)
+- [Responsive Category Grid]({{ site.baseurl }}/docs/usage/grid-menu/responsive-grid-menu/)

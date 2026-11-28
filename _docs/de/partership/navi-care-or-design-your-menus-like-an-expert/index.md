@@ -21,7 +21,7 @@ Nicht jeder ist ein Experte für Technologie oder UI/UX-Design, was es schwer ma
 
 ### Warum ist dieser Service richtig für Sie?
 
-Die Wahl des richtigen Menüs für Ihre Website kann eine Herausforderung sein — eine Bodenleiste für Mobile, ein Grid-Menü für die Startseite, ein Mega-Menü für Desktop, ein Floating Action Button (FAB) für Support und ein Slide-Menü für vollständige Navigation?
+Die Wahl des richtigen Menüs für Ihre Website kann eine Herausforderung sein — eine Bodenleiste für Mobile, ein Category Grid für die Startseite, ein Mega-Menü für Desktop, ein Floating Button für Support und ein Hamburger Menu für vollständige Navigation?
 
 * Sie müssen möglicherweise Farben, Schriften und Stil Ihres Menüs an das Design Ihrer Website anpassen, sind aber mit den Tools nicht vertraut.
 * Sie benötigen möglicherweise Feedback von UI/UX-Experten darüber, ob Ihr Menüdesign optisch ansprechend und optimiert ist.

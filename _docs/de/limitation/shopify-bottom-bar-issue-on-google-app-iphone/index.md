@@ -20,7 +20,7 @@ Dieses Problem tritt nur in der Google App auf und wird **nicht durch Navi+** ve
 Das Problem tritt nur auf, wenn:
 
 * Die Website auf **Shopify** läuft
-* Es eine **Bottom Bar** (Navi+ oder eine andere App) oder eine **Floating Action Button (FAB)** wie Chat-Widgets, Treue-Buttons usw. gibt.
+* Es eine **Bottom Bar** (Navi+ oder eine andere App) oder eine **Floating Button** wie Chat-Widgets, Treue-Buttons usw. gibt.
 * Der Benutzer die Website **über die Google App auf dem iPhone** öffnet (normalerweise durch Suchen und Antippen der Website)
 
 Das Problem tritt **nicht** auf, wenn die Website mit:
@@ -45,7 +45,7 @@ Die Google App verwendet eine spezielle Methode zur Darstellung von Websites (Ap
 
 Wenn diese Bedingungen auftreten, kann die Google App die tatsächliche Viewport-Höhe falsch berechnen und ein **falsches unteres Padding** erzeugen.
 
-➡️ Deshalb tritt das Problem häufiger auf Shopify-Websites, die Navi+ oder andere Bottom Bar/FAB-Apps verwenden.
+➡️ Deshalb tritt das Problem häufiger auf Shopify-Websites, die Navi+ oder andere Bottom Bar/Floating-Button-Apps verwenden.
 
 ***
 
@@ -54,13 +54,13 @@ Wenn diese Bedingungen auftreten, kann die Google App die tatsächliche Viewport
 Nein.\
 Dies ist ein inhärenter Fehler der **Google App auf iPhone**, und er besteht seit vielen Jahren.
 
-Selbst wenn Navi+ deaktiviert ist, haben andere Shopify-Apps, die Bottom Bars oder FABs anzeigen, immer noch dasselbe Problem in der Google App.
+Selbst wenn Navi+ deaktiviert ist, haben andere Shopify-Apps, die Bottom Bars oder Floating Buttons anzeigen, immer noch dasselbe Problem in der Google App.
 
 ***
 
 ### 4. Beweise, dass dieses Problem nicht vollständig behoben werden kann
 
-* Viele Shopify-Apps, die eine Bottom Bar oder FAB enthalten, haben genau dasselbe Problem.
+* Viele Shopify-Apps, die eine Bottom Bar oder Floating Button enthalten, haben genau dasselbe Problem.
 * Selbst einige integrierte Shopify-Funktionen zeigen ein ähnliches Verhalten in der Google App.
 * Dies ist ein bekanntes Problem in der Entwicklergemeinschaft, aber die Google App hat es nicht angesprochen.
 * Das Problem verschwindet, sobald der Benutzer **irgendwo auf den Bildschirm tippt** → Die Google App zwingt zu einem Neurendering und berechnet die korrekte Höhe neu.

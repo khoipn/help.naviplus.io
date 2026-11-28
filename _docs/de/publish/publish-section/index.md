@@ -1,11 +1,11 @@
 ---
-description: Veröffentlichen Abschnitt Menüs (Mega-Menü, Raster) in Navi+ — Einfügen/Ersetzen mit CSS-Selektor oder App-Block auf Shopify.
+description: Veröffentlichen Abschnitt Menüs (Desktop Mega Menu, Top Tab Bar, Category Grid) in Navi+ — Einfügen/Ersetzen mit CSS-Selektor oder App-Block auf Shopify.
 lang: de
 layout: default
 permalink: /de/docs/publish/publish-section/
-title: Veröffentlichen Abschnitt — Mega-Menü & Raster
+title: Veröffentlichen Abschnitt — Desktop Mega Menu, Top Tab Bar & Category Grid
 ---
-# Veröffentlichen Abschnitt — Mega-Menü & Raster
+# Veröffentlichen Abschnitt — Desktop Mega Menu, Top Tab Bar & Category Grid
 
 Gilt für: **Mobile Mega-Menü**, **Mobile Raster**, **Desktop Mega-Menü**
 

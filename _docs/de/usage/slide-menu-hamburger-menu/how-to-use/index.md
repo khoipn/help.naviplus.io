@@ -1,5 +1,5 @@
 ---
-description: '**Slide Menu**—auch bekannt als Hamburger Menu, Sidebar Menu oder Drawer Menu—wird häufig auf Shopify-Websites verwendet, indem das Desktop-Menü für mobile Geräte angepasst wird. Typischerweise ist dieses Standardmenü einfach, ohne Bilder oder erweiterte Layouts. Navi+ bietet einen vollständigen Ersatz für dieses grundlegende Standardmenü.'
+description: '**Hamburger Menu**—auch bekannt als Hamburger Menu, Sidebar Menu oder Drawer Menu—wird häufig auf Shopify-Websites verwendet, indem das Desktop-Menü für mobile Geräte angepasst wird. Typischerweise ist dieses Standardmenü einfach, ohne Bilder oder erweiterte Layouts. Navi+ bietet einen vollständigen Ersatz für dieses grundlegende Standardmenü.'
 lang: de
 layout: default
 permalink: /de/docs/usage/slide-menu-hamburger-menu/how-to-use/
@@ -7,7 +7,7 @@ title: Wie man es benutzt?
 ---
 # Wie man es benutzt?
 
-**Slide Menu**—auch bekannt als Hamburger Menu, Sidebar Menu oder Drawer Menu—wird häufig auf Shopify-Websites verwendet, indem das Desktop-Menü für mobile Geräte angepasst wird. Typischerweise ist dieses Standardmenü einfach, ohne Bilder oder erweiterte Layouts. Navi+ bietet einen vollständigen Ersatz für dieses grundlegende Standardmenü.
+**Hamburger Menu**—auch bekannt als Hamburger Menu, Sidebar Menu oder Drawer Menu—wird häufig auf Shopify-Websites verwendet, indem das Desktop-Menü für mobile Geräte angepasst wird. Typischerweise ist dieses Standardmenü einfach, ohne Bilder oder erweiterte Layouts. Navi+ bietet einen vollständigen Ersatz für dieses grundlegende Standardmenü.
 
 **Wichtige Vorteile:**
 
@@ -39,7 +39,7 @@ title: Wie man es benutzt?
 
 Der **Menübaum** ist der wichtigste Teil jedes Menüs — er definiert die Struktur.
 
-Hier ist ein Beispiel für einen Menübaum des Slide Menüs:
+Hier ist ein Beispiel für einen Menübaum des Hamburger Menus:
 
 ```
 Slide banner  

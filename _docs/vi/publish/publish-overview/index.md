@@ -11,9 +11,9 @@ Menu Navi+ được chia thành 3 nhóm triển khai, được xác định tự
 
 | Nhóm | Loại menu | Phương pháp |
 |---|---|---|
-| **Sticky** | Tabbar, Mobile Header, FAB | App Embeds (Shopify) hoặc mã `<head>` (Global) → bật toggle |
+| **Sticky** | Bottom Tab Bar, Mobile Header, Floating Button | App Embeds (Shopify) hoặc mã `<head>` (Global) → bật toggle |
 | **Slide** | Context Slide | App Embeds / `<head>` → bật toggle → cấu hình trigger |
-| **Section** | Mobile Mega Menu, Mobile Grid, Desktop Mega Menu | Insert/Replace (CSS Selector) và/hoặc App Block (Shopify) |
+| **Section** | Top Tab Bar, Category Grid, Desktop Mega Menu | Insert/Replace (CSS Selector) và/hoặc App Block (Shopify) |
 
 ---
 

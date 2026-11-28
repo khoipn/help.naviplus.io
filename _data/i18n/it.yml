@@ -2,7 +2,7 @@ lang_name: "Italiano"
 lang_flag: "🇮🇹"
 
 site_title: "Navi+ Help — Guide per menu AI che convertono i visitatori"
-site_description: "Guide passo passo per creare menu IA che trasformano i visitatori in acquirenti — Mega Menu, Tab Bar, Slide Menu per Shopify, WordPress, Wix."
+site_description: "Guide passo passo per creare menu IA che trasformano i visitatori in acquirenti — Mega Menu, Hamburger Menu, Bottom Tab Bar e oltre 10 tipi di menu per Shopify, WordPress, Wix."
 
 lang_switcher: "Lingua"
 
@@ -45,8 +45,8 @@ nav_guide:
   publish_overview: "Panoramica della pubblicazione"
   publish_filter: "Come filtrare per dispositivo o URL"
   publish_section: "Come configurare le sezioni del mega menu"
-  publish_slide: "Come configurare il menu scorrevole"
-  publish_sticky: "Come configurare sticky & FAB"
+  publish_slide: "Come configurare l'Hamburger Menu"
+  publish_sticky: "Come configurare Bottom Tab Bar e Floating Button"
   developers: "Documentazione sviluppatori"
   dev_custom_css: "CSS personalizzato e sviluppo"
   dev_write_css: "Come scrivere CSS corretto in Navi+"

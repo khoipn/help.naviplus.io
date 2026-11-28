@@ -27,4 +27,4 @@ La **sección de Configuración** controla cómo se **comporta** y **muestra** t
 - **Comportamiento** — velocidad de animación, estilo de expansión, retroalimentación táctil
 - **Diseño** — padding/margen, z-index, ancho del submenú
 - **Reglas de Visualización** — mostrar por palabra clave de URL, dispositivo, tipo de página de Shopify
-- **Diapositiva** — dirección, ancho, botón de cerrar *(Slide menu only)*
+- **Diapositiva** — dirección, ancho, botón de cerrar *(Hamburger Menu only)*

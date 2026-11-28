@@ -11,7 +11,7 @@ Navi+ hoàn toàn hỗ trợ đa ngôn ngữ trong hai phần:
 
 **1) Sử dụng cú pháp để tự động hiển thị ngôn ngữ đúng.**
 
-Ví dụ, hãy tưởng tượng bạn có một Tabbar của Navi+ hiển thị trên trang web của bạn với 3 ngôn ngữ: tiếng Anh (mặc định), tiếng Pháp và tiếng Việt. Mã ngắn cho tiếng Pháp là `fr` và cho tiếng Việt là `vi`.
+Ví dụ, hãy tưởng tượng bạn có một Bottom Tab Bar của Navi+ hiển thị trên trang web của bạn với 3 ngôn ngữ: tiếng Anh (mặc định), tiếng Pháp và tiếng Việt. Mã ngắn cho tiếng Pháp là `fr` và cho tiếng Việt là `vi`.
 
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2F6k6V0wCgNOrg7o30S7PT%2FHelp.MenuTree.1.1.2.png?alt=media&#x26;token=5eb3293f-9f55-4917-87e1-dacff684ca9e" alt=""><figcaption></figcaption></figure>
 
@@ -21,7 +21,7 @@ Ví dụ, hãy tưởng tượng bạn có một Tabbar của Navi+ hiển thị
 Home <fr: Maison> <vi: Trang chủ>
 ```
 
-Khi Tabbar của bạn được hiển thị, Navi+ sẽ tự động kiểm tra ngôn ngữ hiện tại.
+Khi Bottom Tab Bar của bạn được hiển thị, Navi+ sẽ tự động kiểm tra ngôn ngữ hiện tại.
 
 * Nếu mặc định là tiếng Anh, nó hiển thị **Home**.
 * Nếu tiếng Pháp được chọn, nó hiển thị **Maison**.

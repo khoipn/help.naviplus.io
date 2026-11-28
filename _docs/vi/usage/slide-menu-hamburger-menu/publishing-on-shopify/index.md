@@ -42,7 +42,7 @@ Bước 3: Chọn phương pháp hiển thị
 
 **Phương pháp 1: Mở menu này từ một mục menu Navi+ khác bằng cách sử dụng cú pháp open:NaviMenu**
 
-Phương pháp này cho phép bạn mở một menu trượt khi người dùng nhấp hoặc chạm vào một mục menu từ một menu Navi+ khác (ví dụ: trên một tab bar, một FAB ở góc dưới của màn hình, hoặc một mega menu). Mục đích chính của phương pháp này:
+Phương pháp này cho phép bạn mở một menu trượt khi người dùng nhấp hoặc chạm vào một mục menu từ một menu Navi+ khác (ví dụ: trên một tab bar, một Floating Button ở góc dưới của màn hình, hoặc một mega menu). Mục đích chính của phương pháp này:
 
 <details><summary>Mục đích 1: Cải thiện khả năng hiển thị và trải nghiệm người dùng bằng cách hiển thị toàn bộ sơ đồ trang web trong menu trượt trong khi vẫn giữ cho nó dễ truy cập.</summary>
 <p>Menu trượt là lý tưởng để hiển thị toàn bộ sơ đồ trang web của bạn nhờ vào không gian lớn và bố cục linh hoạt, làm cho nó hoàn hảo để hiển thị toàn bộ danh mục sản phẩm, liên kết đến các trang chính, blog, công cụ hỗ trợ, v.v. Tuy nhiên, menu trượt thường ít hiển thị hơn theo mặc định. Để cải thiện khả năng phát hiện, bạn có thể sử dụng một menu Navi+ khác (chẳng hạn như một tab bar) để trình bày các liên kết quan trọng và dễ nhận biết nhất của bạn, và đặt một mục menu nổi bật kích hoạt menu trượt. Điều này đảm bảo khả năng hiển thị và sự tương tác của người dùng tốt hơn cho menu trượt.</p>
@@ -130,7 +130,7 @@ Tuy nhiên, (1) điều này sẽ giúp bạn hiểu ý tưởng cốt lõi, và
 <li>Không để hậu tố nếu bạn muốn nó áp dụng trên cả hai nền tảng.</li>
 </ul>
 <p><strong>Cập nhật: Bản xem trước skeleton loading tức thì</strong></p>
-<p>Ngay khi người dùng nhấn trigger trong khi Navi+ vẫn đang tải, một drawer skeleton nhẹ xuất hiện ngay lập tức — một panel giữ chỗ với các thanh shimmer động — thay vì để tap mà không có phản hồi hiển thị. Nó biến mất tự động và chuyển giao cho Slide Menu thật vào lúc Navi+ tải xong. Nhấn nút đóng hoặc nền mờ sẽ hủy tap đang chờ, để menu không bật mở đột ngột sau đó.</p>
+<p>Ngay khi người dùng nhấn trigger trong khi Navi+ vẫn đang tải, một drawer skeleton nhẹ xuất hiện ngay lập tức — một panel giữ chỗ với các thanh shimmer động — thay vì để tap mà không có phản hồi hiển thị. Nó biến mất tự động và chuyển giao cho Hamburger Menu thật vào lúc Navi+ tải xong. Nhấn nút đóng hoặc nền mờ sẽ hủy tap đang chờ, để menu không bật mở đột ngột sau đó.</p>
 <p>Bạn có thể tùy chỉnh giao diện của skeleton bằng cách thêm các tùy chọn phụ bên trong cùng dấu ngoặc đơn được dùng cho <strong>(M)</strong>/<strong>(D)</strong> ở trên, cách nhau bằng <code>|</code>:</p>
 <pre class="codehilite"><code>.your-hamburger-selector (Device:M,D | Color:#1a1a1a | Direction:left | Width:85%)
 </code></pre>

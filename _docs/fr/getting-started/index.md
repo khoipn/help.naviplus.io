@@ -19,10 +19,10 @@ Choose from five powerful menu types to match your needs:
 
 | Menu Type           | Best For                                         |
 | ------------------- | ------------------------------------------------ |
-| **Tab Bar**         | Mobile-first navigation, feels like a native app |
-| **Mega Menu**       | Rich dropdowns with images, columns & links      |
-| **Slide Menu**      | Smooth hamburger menus with multi-level support  |
-| **Grid Menu**       | Visual category browsing — great for e-commerce  |
+| **Bottom Tab Bar**  | Mobile-first navigation, feels like a native app |
+| **Desktop Mega Menu** | Rich dropdowns with images, columns & links    |
+| **Hamburger Menu**  | Smooth hamburger menus with multi-level support  |
+| **Category Grid**   | Visual category browsing — great for e-commerce  |
 | **Floating Button** | Quick-access actions always within reach         |
 
 ## Works with your platform

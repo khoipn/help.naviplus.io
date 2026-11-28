@@ -1,5 +1,5 @@
 ---
-description: '**Mega Menu** est l''un des types de menus les plus populaires et efficaces, surtout sur desktop. Les utilisateurs s''attendent naturellement à trouver un Mega Menu juste en dessous du site web ...'
+description: '**Desktop Mega Menu** est l''un des types de menus les plus populaires et efficaces, surtout sur desktop. Les utilisateurs s''attendent naturellement à trouver un Mega Menu juste en dessous du site web ...'
 lang: fr
 layout: default
 permalink: /fr/docs/usage/mega-menu-desktop/how-to-use/
@@ -7,7 +7,7 @@ title: Comment utiliser?
 ---
 # Comment utiliser?
 
-**Mega Menu** est l'un des types de menus les plus populaires et efficaces, surtout sur desktop. Les utilisateurs s'attendent naturellement à trouver un Mega Menu juste en dessous de l'en-tête du site web. Cependant, le menu par défaut de Shopify est généralement simple, manque de structure solide et offre peu ou pas de support d'image. C'est pourquoi vous devriez utiliser le Navi+ Mega Menu.
+**Desktop Mega Menu** est l'un des types de menus les plus populaires et efficaces, surtout sur desktop. Les utilisateurs s'attendent naturellement à trouver un mega menu juste en dessous de l'en-tête du site web. Cependant, le menu par défaut de Shopify est généralement simple, manque de structure solide et offre peu ou pas de support d'image. C'est pourquoi vous devriez utiliser le Navi+ Desktop Mega Menu.
 
 **Avantages clés :**
 
@@ -39,7 +39,7 @@ title: Comment utiliser?
 
 L'**arbre du menu** est la partie la plus importante de tout menu — il définit la structure.
 
-Voici un exemple d'un arbre de menu d'un méga menu complet pour desktop :
+Voici un exemple d'un arbre de menu d'un Desktop Mega Menu complet :
 
 ```
 [+] Menu  
@@ -109,9 +109,9 @@ Pour ajouter un élément de menu, vous avez deux options :
 
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2FChui5Q4pxEpW1cDVoE3E%2FHelp.MenuTree.1.1.5b.png?alt=media&#x26;token=9e29309f-3177-4d89-ac38-d319bba7a541" alt=""><figcaption></figcaption></figure>
 
-#### **1.5. IMPORTANT !** L'attribut « Est un élément de menu multi-colonnes » (disponible uniquement pour Desktop et pour les Mega menus).
+#### **1.5. IMPORTANT !** L'attribut « Est un élément de menu multi-colonnes » (disponible uniquement pour Desktop et pour les Desktop Mega Menus).
 
-C'est une fonctionnalité hautement spécialisée conçue spécifiquement pour les Mega Menus de bureau. Elle est utilisée lorsque vous avez besoin d'un élément de menu plein écran avec plusieurs colonnes. Chaque colonne peut être configurée avec des largeurs personnalisées (par exemple, 3/12, 4/12, 6/12...). L'élément de menu multi-colonnes est extrêmement puissant et flexible pour construire des mises en page de menu complexes adaptées à vos besoins.
+C'est une fonctionnalité hautement spécialisée conçue spécifiquement pour les Desktop Mega Menus. Elle est utilisée lorsque vous avez besoin d'un élément de menu plein écran avec plusieurs colonnes. Chaque colonne peut être configurée avec des largeurs personnalisées (par exemple, 3/12, 4/12, 6/12...). L'élément de menu multi-colonnes est extrêmement puissant et flexible pour construire des mises en page de menu complexes adaptées à vos besoins.
 
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2FybsBSjopbkXc3LeUUO11%2FHelp.MenuTree.1.4.3.png?alt=media&#x26;token=a04b3a4a-bbea-40f1-83d6-6dadd0b3288c" alt=""><figcaption></figcaption></figure>
 

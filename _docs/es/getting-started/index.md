@@ -19,10 +19,10 @@ Elige entre cinco tipos de menú poderosos para adaptarse a tus necesidades:
 
 | Tipo de Menú         | Mejor Para                                         |
 | -------------------  | ------------------------------------------------  |
-| **Tab Bar**          | Navegación móvil primero, se siente como una app nativa |
+| **Bottom Tab Bar**          | Navegación móvil primero, se siente como una app nativa |
 | **Mega Menu**        | Desplegables ricos con imágenes, columnas y enlaces      |
-| **Slide Menu**       | Menús de hamburguesa suaves con soporte de múltiples niveles  |
-| **Grid Menu**        | Navegación visual por categorías — excelente para comercio electrónico  |
+| **Hamburger Menu**       | Menús de hamburguesa suaves con soporte de múltiples niveles  |
+| **Category Grid**        | Navegación visual por categorías — excelente para comercio electrónico  |
 | **Floating Button**  | Acciones de acceso rápido siempre al alcance         |
 
 ## Funciona con tu plataforma

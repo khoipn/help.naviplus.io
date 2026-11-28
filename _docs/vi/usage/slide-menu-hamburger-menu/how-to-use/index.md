@@ -1,5 +1,5 @@
 ---
-description: '**Slide Menu**—còn được gọi là Hamburger Menu, Sidebar Menu, hoặc Drawer Menu—thường được sử dụng trên các trang web Shopify bằng cách điều chỉnh menu trên máy tính để phù hợp với di động. Thông thường...'
+description: '**Hamburger Menu**—còn được gọi là Hamburger Menu, Sidebar Menu, hoặc Drawer Menu—thường được sử dụng trên các trang web Shopify bằng cách điều chỉnh menu trên máy tính để phù hợp với di động. Thông thường...'
 lang: vi
 layout: default
 permalink: /vi/docs/usage/slide-menu-hamburger-menu/how-to-use/
@@ -7,7 +7,7 @@ title: Cách sử dụng?
 ---
 # Cách sử dụng?
 
-**Slide Menu**—còn được gọi là Hamburger Menu, Sidebar Menu, hoặc Drawer Menu—thường được sử dụng trên các trang web Shopify bằng cách điều chỉnh menu trên máy tính để phù hợp với di động. Thông thường, menu mặc định này rất đơn giản, không có hình ảnh hoặc bố cục nâng cao. Navi+ cung cấp một sự thay thế hoàn chỉnh cho menu mặc định cơ bản đó.
+**Hamburger Menu**—còn được gọi là Hamburger Menu, Sidebar Menu, hoặc Drawer Menu—thường được sử dụng trên các trang web Shopify bằng cách điều chỉnh menu trên máy tính để phù hợp với di động. Thông thường, menu mặc định này rất đơn giản, không có hình ảnh hoặc bố cục nâng cao. Navi+ cung cấp một sự thay thế hoàn chỉnh cho menu mặc định cơ bản đó.
 
 **Lợi ích chính:**
 
@@ -39,7 +39,7 @@ title: Cách sử dụng?
 
 Cây **menu** là phần quan trọng nhất của bất kỳ menu nào — nó xác định cấu trúc.
 
-Dưới đây là một ví dụ về cây menu của Slide menu:
+Dưới đây là một ví dụ về cây menu của Hamburger Menu:
 
 ```
 Slide banner  

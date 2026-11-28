@@ -54,7 +54,7 @@ checkout, account/login
 
 Das Menü ist auf Checkout- und Anmeldeseiten ausgeblendet; überall sonst sichtbar.
 
-**Beispiel:** Blenden Sie die Tabbar während des Checkouts aus, um den Kunden nicht abzulenken.
+**Beispiel:** Blenden Sie die Bottom Tab Bar während des Checkouts aus, um den Kunden nicht abzulenken.
 
 ---
 

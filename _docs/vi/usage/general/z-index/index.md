@@ -53,10 +53,10 @@ Meanwhile, the Navi+ developer humbly picked a smaller number—just 5—because
 <details><summary><strong>Method 3:</strong> Try and test based on our suggestions (Personal experience)</summary>
 <p>In most cases, z-index problems are rare if you’re not using too many apps. The main issue usually comes from overlaps between your menu and other interface elements like the Menu Panel or Cart Panel.</p>
 <ul>
-<li>For Navi+ sticky menus like Tabbar or FAB: We recommend keeping the z-index low, around 2 or 3. These menus take up screen space, and it would feel broken or annoying if they covered functional panels like the cart.</li>
+<li>For Navi+ sticky menus like Bottom Tab Bar or Floating Button: We recommend keeping the z-index low, around 2 or 3. These menus take up screen space, and it would feel broken or annoying if they covered functional panels like the cart.</li>
 <li>For Navi+ section menus like Mega menus: If placed at the top (in the header), you can safely set a very high z-index (e.g. 2000000000) to make sure the dropdown submenu isn’t hidden behind other components.</li>
-<li>For Navi+ Grid menus: z-index has no effect, as the menu is flat and doesn’t have layered depth.</li>
-<li>For Navi+ Slide menus: z-index should be set very high (e.g. 2000000000) to avoid being hidden behind other elements.</li>
+<li>For Navi+ Category Grids: z-index has no effect, as the menu is flat and doesn’t have layered depth.</li>
+<li>For Navi+ Hamburger Menus: z-index should be set very high (e.g. 2000000000) to avoid being hidden behind other elements.</li>
 </ul>
 </details>
 

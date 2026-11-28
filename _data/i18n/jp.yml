@@ -2,7 +2,7 @@ lang_name: "日本語"
 lang_flag: "🇯🇵"
 
 site_title: "Navi+ Help — 転換率を高めるAIメニューの作成ガイド"
-site_description: "訪問者を購入者に変えるAIメニューのステップガイド — Shopify・WordPress・WixのMega Menu・Tab Bar・Slide Menuなど。"
+site_description: "訪問者を購入者に変えるAIメニューのステップガイド — Shopify・WordPress・WixのMega Menu・Hamburger Menu・Bottom Tab Barなど10+種類のメニュー。"
 
 lang_switcher: "言語"
 
@@ -45,8 +45,8 @@ nav_guide:
   publish_overview: "公開概要"
   publish_filter: "デバイスまたはURLでフィルタリングする方法"
   publish_section: "メガメニューセクションの設定方法"
-  publish_slide: "スライドメニューの設定方法"
-  publish_sticky: "スティッキー＆FABの設定方法"
+  publish_slide: "Hamburger Menuの設定方法"
+  publish_sticky: "Bottom Tab BarとFloating Buttonの設定方法"
   developers: "開発者ドキュメント"
   dev_custom_css: "カスタムCSS＆開発"
   dev_write_css: "Navi+で正しいCSSを書く方法"

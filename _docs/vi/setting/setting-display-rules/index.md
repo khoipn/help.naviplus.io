@@ -54,7 +54,7 @@ checkout, account/login
 
 Menu bị ẩn trên các trang thanh toán và đăng nhập; hiển thị ở mọi nơi khác.
 
-**Ví dụ:** Ẩn Tabbar trong quá trình thanh toán để tránh làm phân tâm khách hàng.
+**Ví dụ:** Ẩn Bottom Tab Bar trong quá trình thanh toán để tránh làm phân tâm khách hàng.
 
 ---
 

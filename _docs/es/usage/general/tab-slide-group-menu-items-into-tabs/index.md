@@ -101,11 +101,11 @@ Cada marcador de pestaña se puede estilizar de forma independiente:
 
 Tab Slide funciona con **todos los tipos de menú de Navi+**:
 
-* ✅ Tab Bar
-* ✅ Slide Menu
+* ✅ Bottom Tab Bar
+* ✅ Hamburger Menu
 * ✅ Mega Menu
-* ✅ FAB Menu
-* ✅ Grid menu
+* ✅ Floating Button Menu
+* ✅ Category Grid
 
 También funciona en **cualquier nivel de menú** — no solo en el menú principal, sino también dentro de submenús (nivel 2, nivel 3).
 

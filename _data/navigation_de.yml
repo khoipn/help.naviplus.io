@@ -57,7 +57,7 @@
       title: Veröffentlichen auf Squarespace / Sonstiges
       url: /docs/usage/tabbar-bottom-navigation/publish-on-wordpress-woo-wix-others/
     processed_path: usage/tabbar-bottom-navigation
-    title: Tabbar (Bottom Navigation)
+    title: Bottom Tab Bar
     url: /docs/usage/tabbar-bottom-navigation/
   - children:
     - processed_path: usage/mega-menu-desktop/how-to-use
@@ -79,7 +79,7 @@
       title: FAQ
       url: /docs/usage/mega-menu-desktop/faq/
     processed_path: usage/mega-menu-desktop
-    title: Mega Menu (desktop)
+    title: Desktop Mega Menu
     url: /docs/usage/mega-menu-desktop/
   - children:
     - processed_path: usage/mega-menu-mobile/how-to-use
@@ -98,7 +98,7 @@
       title: Veröffentlichen auf Squarespace / Andere
       url: /docs/usage/mega-menu-mobile/publish-on-wordpress-woocommerce-wix-others/
     processed_path: usage/mega-menu-mobile
-    title: Mega Menu (mobile)
+    title: Top Tab Bar
     url: /docs/usage/mega-menu-mobile/
   - children:
     - processed_path: usage/slide-menu-hamburger-menu/how-to-use
@@ -120,7 +120,7 @@
       title: Veröffentlichen auf Squarespace / Andere
       url: /docs/usage/slide-menu-hamburger-menu/publish-on-wordpress-woocommerce-wix-others/
     processed_path: usage/slide-menu-hamburger-menu
-    title: Slide menu (Hamburger Menu)
+    title: Hamburger Menu
     url: /docs/usage/slide-menu-hamburger-menu/
   - children:
     - processed_path: usage/fab-floating-menu-quick-access/how-to-use
@@ -139,14 +139,14 @@
       title: Veröffentlichen auf Squarespace / Andere
       url: /docs/usage/fab-floating-menu-quick-access/publish-on-wordpress-woocommerce-wix-others/
     processed_path: usage/fab-floating-menu-quick-access
-    title: FAB - Floating Menu / Quick Access
+    title: Floating Button
     url: /docs/usage/fab-floating-menu-quick-access/
   - children:
     - processed_path: usage/grid-menu/how-to-use
       title: Wie benutzt man?
       url: /docs/usage/grid-menu/how-to-use/
     - processed_path: usage/grid-menu/responsive-grid-menu
-      title: Responsive Grid Menu
+      title: Responsive Category Grid
       url: /docs/usage/grid-menu/responsive-grid-menu/
     - processed_path: usage/grid-menu/publishing-on-shopify
       title: Veröffentlichung auf Shopify
@@ -161,7 +161,7 @@
       title: Veröffentlichen auf Squarespace / Andere
       url: /docs/usage/grid-menu/publish-on-wordpress-woocommerce-wix-others/
     processed_path: usage/grid-menu
-    title: Grid Menu
+    title: Category Grid
     url: /docs/usage/grid-menu/
   processed_path: usage
   title: Nutzung
@@ -218,7 +218,7 @@
     title: Anzeige Regeln festlegen — Bedingte Sichtbarkeit
     url: /docs/setting/setting-display-rules/
   - processed_path: setting/setting-slide
-    title: Einstellung Slide — Optionen für das Slide-Menü
+    title: Einstellung Slide — Optionen für das Hamburger Menu
     url: /docs/setting/setting-slide/
   processed_path: setting
   title: Einstellungen
@@ -228,13 +228,13 @@
     title: Veröffentlichungsübersicht — Menütpyen & Bereitstellungsmethoden
     url: /docs/publish/publish-overview/
   - processed_path: publish/publish-sticky
-    title: Veröffentlichen Sie Sticky — Tabbar & FAB
+    title: Veröffentlichen Sie Sticky — Bottom Tab Bar & Floating Button
     url: /docs/publish/publish-sticky/
   - processed_path: publish/publish-slide
-    title: Veröffentlichen Sie die Folie — Kontext-Folienmenü
+    title: Veröffentlichen Sie die Folie — Hamburger Menu
     url: /docs/publish/publish-slide/
   - processed_path: publish/publish-section
-    title: Veröffentlichen Abschnitt — Mega-Menü & Raster
+    title: Veröffentlichen Abschnitt — Desktop Mega Menu, Top Tab Bar & Category Grid
     url: /docs/publish/publish-section/
   - processed_path: publish/publish-filter
     title: Veröffentlichen Filter — Geräte- & URL-Regeln
@@ -282,7 +282,7 @@
       title: Mehrsprachigkeit (Shopify Markets)
       url: /docs/usage/shopify/use-the-multi-language-feature/
     - processed_path: usage/shopify/optimize-loading-speed-slide-and-mega-menus
-      title: Ladegeschwindigkeit optimieren (Slide & Mega Menüs)
+      title: Ladegeschwindigkeit optimieren (Hamburger & Mega Menüs)
       url: /docs/usage/shopify/optimize-loading-speed-slide-and-mega-menus/
     - processed_path: usage/shopify/how-to-other-applications-work-with-naviplus
       title: Verhindern Sie, dass Navi+ Menüs andere Apps überlappen

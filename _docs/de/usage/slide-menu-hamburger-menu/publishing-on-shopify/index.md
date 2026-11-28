@@ -42,24 +42,24 @@ Schritt 3: Wählen Sie die Anzeigemethode
 
 **Methode 1: Öffnen Sie dieses Menü von einem anderen Navi+-Menüelement mit der Syntax open:NaviMenu**
 
-Diese Methode ermöglicht es Ihnen, ein Slide-Menü zu öffnen, wenn der Benutzer auf ein Menüelement aus einem anderen Navi+-Menü klickt oder tippt (zum Beispiel: auf einer Tabbar, einem FAB in der unteren Ecke des Bildschirms oder einem Mega-Menü). Hauptzwecke dieser Methode:
+Diese Methode ermöglicht es Ihnen, ein Hamburger Menu zu öffnen, wenn der Benutzer auf ein Menüelement aus einem anderen Navi+-Menü klickt oder tippt (zum Beispiel: auf einer Bottom Tab Bar, einem Floating Button in der unteren Ecke des Bildschirms oder einem Mega-Menü). Hauptzwecke dieser Methode:
 
-<details><summary>Zweck 1: Verbesserte Sichtbarkeit und Benutzererfahrung, indem die vollständige Sitemap im Slide-Menü angezeigt wird, während der Zugriff einfach bleibt.</summary>
-<p>Das Slide-Menü ist ideal, um Ihre vollständige Sitemap anzuzeigen, dank seines großen Raums und flexiblen Layouts, was es perfekt macht, um den gesamten Produktkatalog, Links zu wichtigen Seiten, Blogs, Support-Tools usw. anzuzeigen. Das Slide-Menü ist jedoch standardmäßig oft weniger sichtbar. Um die Auffindbarkeit zu verbessern, können Sie ein anderes Navi+-Menü (wie eine Tabbar) verwenden, um Ihre wichtigsten und erkennbaren Links zu präsentieren, und ein hervorgehobenes Menüelement platzieren, das das Slide-Menü auslöst. Dies sorgt für bessere Sichtbarkeit und Benutzerengagement für das Slide-Menü.</p>
+<details><summary>Zweck 1: Verbesserte Sichtbarkeit und Benutzererfahrung, indem die vollständige Sitemap im Hamburger Menu angezeigt wird, während der Zugriff einfach bleibt.</summary>
+<p>Das Hamburger Menu ist ideal, um Ihre vollständige Sitemap anzuzeigen, dank seines großen Raums und flexiblen Layouts, was es perfekt macht, um den gesamten Produktkatalog, Links zu wichtigen Seiten, Blogs, Support-Tools usw. anzuzeigen. Das Hamburger Menu ist jedoch standardmäßig oft weniger sichtbar. Um die Auffindbarkeit zu verbessern, können Sie ein anderes Navi+-Menü (wie eine Bottom Tab Bar) verwenden, um Ihre wichtigsten und erkennbaren Links zu präsentieren, und ein hervorgehobenes Menüelement platzieren, das das Hamburger Menu auslöst. Dies sorgt für bessere Sichtbarkeit und Benutzerengagement für das Hamburger Menu.</p>
 </details>
 
 <details><summary>Zweck 2: <strong>Unbegrenzte Menütiefe mit einer großen, flexiblen Menüstruktur (Nur Navi+)</strong></summary>
-<p>Anstatt ein Popup mit begrenztem Platz anzuzeigen, wenn ein Menüelement angeklickt wird, können Sie ein anderes Slide-Menü mit drei Ebenen und mehreren Möglichkeiten zur Präsentation von Informationen öffnen. Dies kann für andere Menüelemente oder sogar für dasselbe Slide-Menü wiederholt werden, sodass Sie praktisch unbegrenzte Tiefe für Ihre Navi+-Menüs erstellen können.</p>
+<p>Anstatt ein Popup mit begrenztem Platz anzuzeigen, wenn ein Menüelement angeklickt wird, können Sie ein anderes Hamburger Menu mit drei Ebenen und mehreren Möglichkeiten zur Präsentation von Informationen öffnen. Dies kann für andere Menüelemente oder sogar für dasselbe Hamburger Menu wiederholt werden, sodass Sie praktisch unbegrenzte Tiefe für Ihre Navi+-Menüs erstellen können.</p>
 </details>
 
 **Methode 2: Wenn ein UI-Element (definiert durch einen CSS-Selektor wie #id_of_element oder .class_name) angeklickt oder angetippt wird, wird dieses Menü angezeigt.**
 
-Dies ist arguably die beste und am häufigsten verwendete Methode mit dem Slide-Menü.\
+Dies ist arguably die beste und am häufigsten verwendete Methode mit dem Hamburger Menu.\
 In diesem Leitfaden konzentrieren wir uns darauf, das Standard-Hamburger-Menü der Website auf Mobilgeräten zu ersetzen.\
 Sie können diese Methode auch kreativ anwenden, indem Sie andere CSS-Selektoren finden und verwenden, um das Menü auszulösen.
 
-<details><summary>Wie man das Standard-Hamburger-Menü Ihrer Website mit dem Navi+ Slide-Menü ersetzt (<strong>Beliebter Leitfaden)?</strong></summary>
-<p>Auf den meisten Shopify-Websites wird das Standard-Hamburger-Menü aus der Desktop-Version über responsives Design generiert. Infolgedessen ist es normalerweise sehr einfach, hat eine flache Tiefe und unterstützt keine Symbole, Bilder oder fortgeschrittene Layouts. Es durch ein Navi+ Slide-Menü zu ersetzen, ist eine gängige und praktische Wahl, um die fortschrittlichen Funktionen von Navi+ zu nutzen.</p>
+<details><summary>Wie man das Standard-Hamburger-Menü Ihrer Website mit dem Navi+ Hamburger Menu ersetzt (<strong>Beliebter Leitfaden)?</strong></summary>
+<p>Auf den meisten Shopify-Websites wird das Standard-Hamburger-Menü aus der Desktop-Version über responsives Design generiert. Infolgedessen ist es normalerweise sehr einfach, hat eine flache Tiefe und unterstützt keine Symbole, Bilder oder fortgeschrittene Layouts. Es durch ein Navi+ Hamburger Menu zu ersetzen, ist eine gängige und praktische Wahl, um die fortschrittlichen Funktionen von Navi+ zu nutzen.</p>
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2FIB9UqVXh9bL1z4AuHAQj%2FHelp.MenuTree.1.1.4.png?alt=media&#x26;token=1bef8174-8a59-4765-b2ea-e669c1d12fd6" alt=""><figcaption></figcaption></figure>
 
 <p>Um dies zu tun, identifizieren Sie einfach den CSS-Selektor des Hamburger-Menü-Icons Ihrer Website und geben Sie ihn in das Textfeld ein. Wir haben bereits die CSS-Selektoren für einige der beliebtesten Themes für Sie gefunden, die unten aufgeführt sind.</p>
@@ -98,9 +98,9 @@ Allerdings wird (1) dies Ihnen helfen, die Grundidee zu verstehen, und (2) wenn 
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2FLRuBf54qvUapZFUBiB6Z%2FHelp.MenuTree.1.4.9.png?alt=media&#x26;token=c885d99d-6566-4eb2-a780-6c75be5853b4" alt=""><figcaption></figcaption></figure>
 </details>
 
-#### 2.3. Wichtig! Optimieren Sie die Geschwindigkeit des Slide-Menüs, fügen Sie einen Ladeeffekt hinzu und verhindern Sie doppelte Menüs
+#### 2.3. Wichtig! Optimieren Sie die Geschwindigkeit des Hamburger Menus, fügen Sie einen Ladeeffekt hinzu und verhindern Sie doppelte Menüs
 
-Es ist nichts, was Sie sofort beheben müssen, aber auf lange Sicht ist es wichtig für die Erfahrung des Slide-Menüs, die von Navi+ erstellt wurde. Bevor Navi+ das alte Slide-Menü vollständig ersetzt, ist das ursprüngliche Menü des Themes weiterhin aktiv. Für einen kurzen Moment – etwa eine halbe Sekunde – kann es vorkommen, dass, wenn ein Benutzer das Menü lädt und schnell auf die Hamburger-Schaltfläche tippt (ein seltener Fall, aber dennoch möglich), das alte Theme-Menü erscheint und einen visuellen Fehler verursacht.
+Es ist nichts, was Sie sofort beheben müssen, aber auf lange Sicht ist es wichtig für die Erfahrung des Hamburger Menus, die von Navi+ erstellt wurde. Bevor Navi+ das alte Slide-Menü vollständig ersetzt, ist das ursprüngliche Menü des Themes weiterhin aktiv. Für einen kurzen Moment – etwa eine halbe Sekunde – kann es vorkommen, dass, wenn ein Benutzer das Menü lädt und schnell auf die Hamburger-Schaltfläche tippt (ein seltener Fall, aber dennoch möglich), das alte Theme-Menü erscheint und einen visuellen Fehler verursacht.
 
 <details><summary>Navi+ bietet eine einfache Lösung zur Optimierung der Benutzererfahrung und Geschwindigkeit wie folgt an</summary>
 <p><strong>Warum müssen Sie das tun? Ist Navi+ nicht bereits schnell?</strong></p>
@@ -115,8 +115,8 @@ Es ist nichts, was Sie sofort beheben müssen, aber auf lange Sicht ist es wicht
 <hr />
 <h4>Was ist meine Lösung?</h4>
 <p>Derzeit hat Navi+ beim Laden auf Shopify-Websites hohe Priorität. Es gibt jedoch immer noch eine gewisse Verzögerung. Wir werden diese Probleme hier nacheinander angehen:</p>
-<p><strong>Slide-Menü: Fügen Sie einen Ladeeffekt hinzu und sperren Sie den Auslöser-Selektor</strong></p>
-<p>Sehr einfach: Geben Sie einfach den CSS-Selektor ein, den Sie für das Slide-Menü verwenden, in den Einbettungsbereich der Navi+-App ein (siehe Bild unten).</p>
+<p><strong>Hamburger Menu: Fügen Sie einen Ladeeffekt hinzu und sperren Sie den Auslöser-Selektor</strong></p>
+<p>Sehr einfach: Geben Sie einfach den CSS-Selektor ein, den Sie für das Hamburger Menu verwenden, in den Einbettungsbereich der Navi+-App ein (siehe Bild unten).</p>
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2FYlq4CLWLSuRLKnmYmBHj%2F1.1.png?alt=media&#x26;token=c806da22-bcf7-4bfe-b88c-b5e17d95803b" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2FEIocXFLDBcobQR68F7QI%2F1.2.png?alt=media&#x26;token=f7fc10da-d538-4e33-aa46-55b40223f417" alt=""><figcaption></figcaption></figure>
@@ -130,7 +130,7 @@ Es ist nichts, was Sie sofort beheben müssen, aber auf lange Sicht ist es wicht
 <li>Kein Suffix lassen, wenn Sie möchten, dass es auf beiden Plattformen angewendet wird.</li>
 </ul>
 <p><strong>Update: Sofortige Skeleton-Ladevorschau</strong></p>
-<p>Sobald der Benutzer auf den Trigger tippt, während Navi+ noch lädt, erscheint sofort eine leichte Skeleton-Schublade — ein Platzhalter-Panel mit animierten Shimmer-Balken — anstatt den Tap ohne sichtbares Feedback zu hinterlassen. Sie verschwindet automatisch und übergibt das echte Slide Menu, sobald Navi+ das Laden beendet. Das Tippen auf die Schließschaltfläche oder den abgedunkelten Hintergrund bricht den ausstehenden Tap ab, sodass sich das Menü danach nicht plötzlich von selbst öffnet.</p>
+<p>Sobald der Benutzer auf den Trigger tippt, während Navi+ noch lädt, erscheint sofort eine leichte Skeleton-Schublade — ein Platzhalter-Panel mit animierten Shimmer-Balken — anstatt den Tap ohne sichtbares Feedback zu hinterlassen. Sie verschwindet automatisch und übergibt das echte Hamburger Menu, sobald Navi+ das Laden beendet. Das Tippen auf die Schließschaltfläche oder den abgedunkelten Hintergrund bricht den ausstehenden Tap ab, sodass sich das Menü danach nicht plötzlich von selbst öffnet.</p>
 <p>Sie können das Erscheinungsbild des Skeleton anpassen, indem Sie zusätzliche Optionen in die gleichen Klammern einfügen, die oben für <strong>(M)</strong>/<strong>(D)</strong> verwendet werden, getrennt durch <code>|</code>:</p>
 <pre class="codehilite"><code>.your-hamburger-selector (Device:M,D | Color:#1a1a1a | Direction:left | Width:85%)
 </code></pre>

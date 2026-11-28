@@ -17,7 +17,7 @@ Thêm các bản dịch trực tiếp vào nhãn của mục menu bằng cách s
 Default-content <language-code-1: Content-1><language-code-2: Content-2>
 ```
 
-**Ví dụ** — một Tab Bar hiển thị bằng tiếng Anh, tiếng Pháp và tiếng Việt:
+**Ví dụ** — một Bottom Tab Bar hiển thị bằng tiếng Anh, tiếng Pháp và tiếng Việt:
 
 ```
 Home <fr: Maison><vi: Trang chủ>

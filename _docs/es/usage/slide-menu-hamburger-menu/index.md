@@ -3,9 +3,9 @@ description: '- ¿Cómo usar?'
 lang: es
 layout: default
 permalink: /es/docs/usage/slide-menu-hamburger-menu/
-title: Menú deslizante (Menú Hamburguesa)
+title: Hamburger Menu (Menú Hamburguesa)
 ---
-# Menú deslizante (Menú Hamburguesa)
+# Hamburger Menu (Menú Hamburguesa)
 
 - [¿Cómo usar?](https://help.shopifas.com/manual/website/help.naviplus.io/usage/slide-menu-hamburger-menu/how-to-use.md "How to use?")
 - [Ejemplos de publicación](https://help.shopifas.com/manual/website/help.naviplus.io/usage/slide-menu-hamburger-menu/publishing-examples.md "Publishing examples")

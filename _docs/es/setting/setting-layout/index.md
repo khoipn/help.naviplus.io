@@ -21,7 +21,7 @@ Controla el espaciado exterior e interior de **todo el contenedor del menú** �
 | **Relleno Superior / Derecho / Inferior / Izquierdo (px)** | Espacio dentro del contenedor del menú, antes de que se muestren los ítems |
 
 **Cuándo usar:**
-- Empujar un Tabbar por encima de la barra de navegación del navegador en iOS: `Margen Inferior = 34`
+- Empujar un Bottom Tab Bar por encima de la barra de navegación del navegador en iOS: `Margen Inferior = 34`
 - Agregar espacio entre un Mega Menu y el encabezado: `Margen Superior = 8`
 
 ---
@@ -44,7 +44,7 @@ Valores de referencia comunes: los encabezados de tema suelen ser `1000–9999`;
 
 ## Ancho del Submenú
 
-Se aplica a los submenús desplegables (Tabbar, Mega Menu de una sola columna).
+Se aplica a los submenús desplegables (Bottom Tab Bar, Mega Menu de una sola columna).
 
 | Campo | Descripción | Predeterminado |
 |---|---|---|

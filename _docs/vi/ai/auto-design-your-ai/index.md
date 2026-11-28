@@ -81,4 +81,4 @@ Lặp lại Bước 3–4 đến khi menu ưng ý, sau đó bấm **Save** để
 5. **Bước 4 — Áp dụng:** Claude trả về JSON mới. Copy, dán vào ô **Áp dụng** trong Navi+ → bấm **Áp dụng**.
 6. Kiểm tra: 5 mục, icon đầy đủ, link cũ còn nguyên. Cần chỉnh thêm thì lặp lại Bước 3–4. Ưng thì bấm **Save**.
 
-**Kết quả:** Tab bar gọn còn 5 mục có icon, các liên kết được giữ nguyên — không phải sửa tay từng item.
+**Kết quả:** Bottom Tab Bar gọn còn 5 mục có icon, các liên kết được giữ nguyên — không phải sửa tay từng item.

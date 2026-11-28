@@ -20,7 +20,7 @@ Este problema solo ocurre en la aplicación de Google y **no es causado por Navi
 El problema solo ocurre cuando:
 
 * El sitio web está funcionando en **Shopify**
-* Hay una **barra inferior** (Navi+ o cualquier otra aplicación), o un **botón de acción flotante (FAB)** como widgets de chat, botones de lealtad, etc.
+* Hay una **barra inferior** (Navi+ o cualquier otra aplicación), o un **botón de acción flotante (Floating Button)** como widgets de chat, botones de lealtad, etc.
 * El usuario abre el sitio web **a través de la aplicación de Google en iPhone** (generalmente buscando y tocando el sitio web)
 
 El problema **no** ocurre al abrir el sitio web usando:
@@ -45,7 +45,7 @@ La aplicación de Google utiliza una forma especial de renderizar sitios web (We
 
 Cuando ocurren estas condiciones, la aplicación de Google puede calcular incorrectamente la altura real del viewport y crear un **relleno inferior falso**.
 
-➡️ Esta es la razón por la que el problema aparece con más frecuencia en sitios web de Shopify que utilizan Navi+ o otras aplicaciones de barra inferior/FAB.
+➡️ Esta es la razón por la que el problema aparece con más frecuencia en sitios web de Shopify que utilizan Navi+ o otras aplicaciones de barra inferior/Floating Button.
 
 ***
 
@@ -54,13 +54,13 @@ Cuando ocurren estas condiciones, la aplicación de Google puede calcular incorr
 No.
 Este es un error inherente de la **aplicación de Google en iPhone**, y ha existido durante muchos años.
 
-Incluso si Navi+ está deshabilitado, otras aplicaciones de Shopify que muestran barras inferiores o FABs aún experimentan el mismo problema dentro de la aplicación de Google.
+Incluso si Navi+ está deshabilitado, otras aplicaciones de Shopify que muestran barras inferiores o Floating Buttons aún experimentan el mismo problema dentro de la aplicación de Google.
 
 ***
 
 ### 4. Evidencia de que este problema no puede ser completamente solucionado
 
-* Muchas aplicaciones de Shopify que incluyen una barra inferior o FAB experimentan el mismo problema exacto.
+* Muchas aplicaciones de Shopify que incluyen una barra inferior o Floating Button experimentan el mismo problema exacto.
 * Incluso algunas funciones integradas de Shopify muestran un comportamiento similar dentro de la aplicación de Google.
 * Este es un problema bien conocido en la comunidad de desarrolladores, pero la aplicación de Google no lo ha abordado.
 * El problema desaparece tan pronto como el usuario **toca en cualquier parte de la pantalla** → la aplicación de Google fuerza un re-renderizado y recalcula la altura correcta.

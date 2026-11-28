@@ -66,15 +66,15 @@ open:NaviMenu(ABC123)
 Requiere **plan Business o superior** (necesita 2+ menús).
 
 **Móvil — casos de uso comunes:**
-- Un Tabbar con un primer elemento como "☰ Menú" que abre el menú de diapositiva — **la configuración más común**
-- Un menú FAB y de Soporte con un solo elemento que abre el menú de diapositiva
-- Un Mega menú móvil con un elemento "☰ Menú" bajo el encabezado
+- Un Bottom Tab Bar con un primer elemento como "☰ Menú" que abre el menú de diapositiva — **la configuración más común**
+- Un menú Floating Button y de Soporte con un solo elemento que abre el menú de diapositiva
+- Un Top Tab Bar con un elemento "☰ Menú" bajo el encabezado
 
 **Escritorio — casos de uso comunes:**
 - Un Mega menú de escritorio con un elemento "☰ Menú" — mantiene una experiencia consistente con móvil
 - Un Mega menú de escritorio con un solo elemento "☰" colocado antes del logo — refleja el menú hamburguesa móvil en escritorio (requiere algo de CSS; [contáctanos](mailto:support@naviplus.io) si necesitas ayuda)
-- Un menú FAB y de Soporte con un solo elemento que abre el menú de diapositiva
-- Un Tabbar con un elemento "☰ Menú"
+- Un menú Floating Button y de Soporte con un solo elemento que abre el menú de diapositiva
+- Un Bottom Tab Bar con un elemento "☰ Menú"
 
 ---
 

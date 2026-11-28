@@ -33,7 +33,7 @@ Ouvrir : le bouton **AI** → carte **Design automatique par Navi+ AI**.
 ## Comment l'utiliser
 
 1. Ouvrez la carte **Design automatique par Navi+ AI**.
-2. Tapez une description dans la zone de chat, par exemple « Crée une Tab Bar de 5 éléments pour une boutique de mode, en noir et blanc. »
+2. Tapez une description dans la zone de chat, par exemple « Crée une Bottom Tab Bar de 5 éléments pour une boutique de mode, en noir et blanc. »
 3. (Facultatif) Joignez une image de référence avec le bouton **Upload** pour que l'IA suive la mise en page / les couleurs.
 4. Cliquez sur **Send**. L'IA renvoie un design et l'applique à l'éditeur pour aperçu.
 5. Continuez à discuter pour affiner (« change l'icône Contact », « supprime le dernier élément »)... ou cliquez sur **New chat** pour recommencer.
@@ -51,26 +51,26 @@ Cette fonctionnalité fait partie du forfait **Business / Elite**. Avec un forfa
 
 ## Exemples de prompts
 
-- Crée une Tab Bar de 5 éléments pour une boutique de cosmétiques, tons rose pastel.
+- Crée une Bottom Tab Bar de 5 éléments pour une boutique de cosmétiques, tons rose pastel.
 - Ajoute une icône à chaque élément et transforme le dernier élément en bouton Contact bien visible.
-- Conçois un Mega Menu comme l'image que je viens d'envoyer. *(joignez une image avec le bouton Upload)*
+- Conçois un Desktop Mega Menu comme l'image que je viens d'envoyer. *(joignez une image avec le bouton Upload)*
 - Supprime l'élément Blog, fusionne Promotions et Soldes en un seul.
 
 ---
 
 ## Étude de cas — construire une tab bar de cosmétiques en 3 tours de chat
 
-**Contexte :** Une nouvelle boutique de cosmétiques sans menu pour le moment souhaite une Tab Bar correspondant à son image de marque rose pastel.
+**Contexte :** Une nouvelle boutique de cosmétiques sans menu pour le moment souhaite une Bottom Tab Bar correspondant à son image de marque rose pastel.
 
 1. **Sauvegardez** d'abord par précaution (⋮ Plus → Backup / Restore).
 2. Ouvrez la carte **Design automatique par Navi+ AI**. Tour 1 :
 
    ```
-   Crée une Tab Bar de 5 éléments pour une boutique de cosmétiques :
+   Crée une Bottom Tab Bar de 5 éléments pour une boutique de cosmétiques :
    Accueil, Produits, Offres, Guide beauté, Compte. Tons rose pastel.
    ```
 
-   L'IA construit la Tab Bar et l'affiche immédiatement dans l'aperçu.
+   L'IA construit la Bottom Tab Bar et l'affiche immédiatement dans l'aperçu.
 3. Tour 2 — joignez une image d'UI d'exemple avec le bouton **Upload**, puis tapez :
 
    ```
@@ -86,4 +86,4 @@ Cette fonctionnalité fait partie du forfait **Business / Elite**. Avec un forfa
 
 5. Satisfait, cliquez sur **Save**. La prochaine fois que vous aurez besoin de modifications, cliquez sur **History** pour rouvrir cette session.
 
-**Résultat :** Une Tab Bar correspondant à l'image de marque, terminée en 3 tours de chat sans quitter Navi+.
+**Résultat :** Une Bottom Tab Bar correspondant à l'image de marque, terminée en 3 tours de chat sans quitter Navi+.

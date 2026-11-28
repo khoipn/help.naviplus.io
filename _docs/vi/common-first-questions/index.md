@@ -1,5 +1,5 @@
 ---
-description: Navi+ là một trình tạo menu hoạt động trên bất kỳ trang web nào — Shopify, WordPress, WooCommerce, Wix, Webflow, và nhiều hơn nữa. Nó cho phép bạn thêm Tab Bars, Mega Menus, Slide Menu...
+description: Navi+ là một trình tạo menu hoạt động trên bất kỳ trang web nào — Shopify, WordPress, WooCommerce, Wix, Webflow, và nhiều hơn nữa. Nó cho phép bạn thêm Bottom Tab Bars, Mega Menus, Hamburger Menu...
 lang: vi
 layout: default
 permalink: /vi/docs/common-first-questions/
@@ -11,7 +11,7 @@ title: Câu hỏi thường gặp đầu tiên
 
 #### Navi+ là gì?
 
-Navi+ là một trình tạo menu hoạt động trên bất kỳ trang web nào — Shopify, WordPress, WooCommerce, Wix, Webflow, và nhiều hơn nữa. Nó cho phép bạn thêm Tab Bars, Mega Menus, Slide Menus, Grid Menus, và FABs mà không cần viết mã.
+Navi+ là một trình tạo menu hoạt động trên bất kỳ trang web nào — Shopify, WordPress, WooCommerce, Wix, Webflow, và nhiều hơn nữa. Nó cho phép bạn thêm Bottom Tab Bars, Mega Menus, Hamburger Menus, Category Grids, và Floating Buttons mà không cần viết mã.
 
 #### Navi+ hỗ trợ những nền tảng nào?
 
@@ -32,7 +32,7 @@ Không. Tài sản được cung cấp qua Cloudflare CDN với thời gian tả
 
 #### Navi+ cung cấp bao nhiêu loại menu?
 
-Sáu: Tab Bar, Slide Menu, FAB, Grid Menu, Mega Menu (di động), và Mega Menu (máy tính để bàn). Bạn có thể sử dụng nhiều loại cùng nhau trên cùng một trang web.
+Sáu: Bottom Tab Bar, Hamburger Menu, Floating Button, Category Grid, Top Tab Bar, và Desktop Mega Menu. Bạn có thể sử dụng nhiều loại cùng nhau trên cùng một trang web.
 
 #### Tôi có thể tạo bao nhiêu menu?
 

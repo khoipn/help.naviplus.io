@@ -25,9 +25,9 @@ Tuy nhiên, Navi+ vẫn hoạt động trong hệ sinh thái Shopify. Shopify c�
 
 Hiện tại, Navi+ có ưu tiên cao khi tải trên các trang web Shopify. Tuy nhiên, vẫn có một độ trễ nhất định. Chúng tôi sẽ giải quyết những vấn đề này từng cái một ở đây:
 
-#### Slide Menu: Thêm hiệu ứng tải và khóa bộ chọn kích hoạt
+#### Hamburger Menu: Thêm hiệu ứng tải và khóa bộ chọn kích hoạt
 
-Rất đơn giản: chỉ cần nhập bộ chọn CSS mà bạn sử dụng cho Slide Menu vào phần nhúng của ứng dụng Navi+ (xem hình dưới).
+Rất đơn giản: chỉ cần nhập bộ chọn CSS mà bạn sử dụng cho Hamburger Menu vào phần nhúng của ứng dụng Navi+ (xem hình dưới).
 
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2FYlq4CLWLSuRLKnmYmBHj%2F1.1.png?alt=media&#x26;token=c806da22-bcf7-4bfe-b88c-b5e17d95803b" alt=""><figcaption></figcaption></figure>
 

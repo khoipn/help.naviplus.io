@@ -1,5 +1,5 @@
 ---
-description: Một **FAB (Nút Hành Động Nổi)** là một menu đơn giản luôn nổi ở dưới cùng của màn hình, thường được sử dụng để hỗ trợ. Các FAB thường cung cấp các công cụ trò chuyện...
+description: Một **Floating Button** là một menu đơn giản luôn nổi ở dưới cùng của màn hình, thường được sử dụng để hỗ trợ. Các Floating Button thường cung cấp các công cụ trò chuyện...
 lang: vi
 layout: default
 permalink: /vi/docs/usage/fab-floating-menu-quick-access/how-to-use/
@@ -7,12 +7,12 @@ title: Cách sử dụng?
 ---
 # Cách sử dụng?
 
-Một **FAB (Nút Hành Động Nổi)** là một menu đơn giản luôn nổi ở dưới cùng của màn hình, thường được sử dụng để hỗ trợ. Các FAB thường cung cấp các công cụ trò chuyện như WhatsApp, nhắn tin, email, cũng như các liên kết đến tài nguyên hỗ trợ và các kênh truyền thông xã hội để quảng bá trang web của bạn.
+Một **Floating Button** là một menu đơn giản luôn nổi ở dưới cùng của màn hình, thường được sử dụng để hỗ trợ. Các Floating Button thường cung cấp các công cụ trò chuyện như WhatsApp, nhắn tin, email, cũng như các liên kết đến tài nguyên hỗ trợ và các kênh truyền thông xã hội để quảng bá trang web của bạn.
 
 **Lợi ích chính:**
 
 * Đơn giản, thường được sử dụng để hỗ trợ.
-* Có thể được sử dụng để nhóm các nút nổi từ các ứng dụng khác hoặc để kích hoạt một Slide Menu.
+* Có thể được sử dụng để nhóm các nút nổi từ các ứng dụng khác hoặc để kích hoạt một Hamburger Menu.
 * Đặt các liên kết quan trọng trong tầm tay để truy cập nhanh chóng, thuận tiện
 * Tập trung hóa điều hướng chính, giúp người dùng và các công cụ tìm kiếm hiểu rõ hơn về trang web của bạn – tuyệt vời cho SEO
 
@@ -53,7 +53,7 @@ Hỗ trợ
 
 ```
 
-Đây là một cây menu 2 cấp. Bạn có thể tạo tối đa 3 cấp trên một FAB tùy thuộc vào sự sáng tạo của bạn; tuy nhiên, để đơn giản, 2 cấp thường là lựa chọn tối ưu.
+Đây là một cây menu 2 cấp. Bạn có thể tạo tối đa 3 cấp trên một Floating Button tùy thuộc vào sự sáng tạo của bạn; tuy nhiên, để đơn giản, 2 cấp thường là lựa chọn tối ưu.
 
 Bạn sẽ dành phần lớn thời gian của mình để xây dựng cây menu này cho trang web của bạn, giúp khách hàng tìm thấy nội dung họ đang tìm kiếm.
 

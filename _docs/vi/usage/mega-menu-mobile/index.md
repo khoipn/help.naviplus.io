@@ -3,9 +3,9 @@ description: '- How to use?'
 lang: vi
 layout: default
 permalink: /vi/docs/usage/mega-menu-mobile/
-title: Mega Menu (mobile)
+title: Top Tab Bar
 ---
-# Mega Menu (mobile)
+# Top Tab Bar
 
 - [How to use?](https://help.shopifas.com/manual/website/help.naviplus.io/usage/mega-menu-mobile/how-to-use.md "How to use?")
 - [Publishing on Shopify](https://help.shopifas.com/manual/website/help.naviplus.io/usage/mega-menu-mobile/publishing-on-shopify.md "Publishing on Shopify")

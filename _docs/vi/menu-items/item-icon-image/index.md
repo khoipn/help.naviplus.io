@@ -24,7 +24,7 @@ Biểu tượng là các ký hiệu vector từ thư viện **Remixicon** tích 
 
 ### Khi nào sử dụng biểu tượng
 
-- Các mục trong **Tab Bar** — biểu tượng là cách tiêu chuẩn để gán nhãn các tab.
+- Các mục trong **Bottom Tab Bar** — biểu tượng là cách tiêu chuẩn để gán nhãn các tab.
 - Khi bạn muốn một cái nhìn sạch sẽ, nhất quán.
 - Khi bạn không có hình ảnh tùy chỉnh sẵn sàng.
 
@@ -51,7 +51,7 @@ Sử dụng ảnh, logo hoặc đồ họa của riêng bạn thay vì biểu t�
 
 ### Mẹo về hình ảnh
 
-- Sử dụng hình ảnh **vuông (1:1)** cho biểu tượng Tab Bar.
+- Sử dụng hình ảnh **vuông (1:1)** cho biểu tượng Bottom Tab Bar.
 - Sử dụng hình ảnh **ngang** cho các mục Hình ảnh Lớn.
 - **PNG với nền trong suốt** hoạt động tốt nhất cho logo và biểu tượng.
 - Giữ kích thước tệp nhỏ — hình ảnh nặng làm chậm menu trên di động.

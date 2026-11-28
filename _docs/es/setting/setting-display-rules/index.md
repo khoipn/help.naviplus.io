@@ -54,7 +54,7 @@ checkout, cuenta/iniciar-sesión
 
 El menú está oculto en páginas de checkout e inicio de sesión; visible en todas partes.
 
-**Ejemplo:** Ocultar la Tabbar durante el checkout para evitar distraer al cliente.
+**Ejemplo:** Ocultar la Bottom Tab Bar durante el checkout para evitar distraer al cliente.
 
 ---
 

@@ -17,11 +17,11 @@ Wählen Sie das richtige Menü für Ihren Anwendungsfall:
 
 | Menüt Typ | Am besten geeignet für |
 | --- | --- |
-| **Tab Bar** | Mobile-first Navigation, fühlt sich wie eine native App an |
+| **Bottom Tab Bar** | Mobile-first Navigation, fühlt sich wie eine native App an |
 | **Mega Menu** | Reichhaltige Dropdowns mit Bildern, Spalten & Links — hat separate Desktop- und Mobile-Versionen |
-| **Slide Menu** | Hamburger-Menüs mit Unterstützung für mehrere Ebenen |
-| **Grid Menu** | Visuelles Kategoriebrowsing — großartig für E-Commerce |
-| **FAB** | Schnellzugriffs-Schwebetaste, immer in Reichweite |
+| **Hamburger Menu** | Hamburger-Menüs mit Unterstützung für mehrere Ebenen |
+| **Category Grid** | Visuelles Kategoriebrowsing — großartig für E-Commerce |
+| **Floating Button** | Schnellzugriffs-Schwebetaste, immer in Reichweite |
 
 Sie können mehrere Menütypen zusammen auf derselben Seite verwenden.
 

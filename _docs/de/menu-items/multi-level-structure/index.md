@@ -44,9 +44,9 @@ Die Tiefenbegrenzung hängt vom **Menütyp** ab, nicht vom Plan.
 
 | Menütyp | Max. Ebenen |
 |---|:---:|
-| Mobile Grid | 1 (keine Verschachtelung) |
-| FAB | 2 |
-| Tab Bar, Mega Menu, Slide Menu, Desktop Mega Menu | 3 |
+| Category Grid | 1 (keine Verschachtelung) |
+| Floating Button | 2 |
+| Bottom Tab Bar, Top Tab Bar, Hamburger Menu, Desktop Mega Menu | 3 |
 
 > Wenn Sie versuchen, über das Limit hinaus einzurücken, wird der Editor dies blockieren und eine Nachricht anzeigen.
 
@@ -106,5 +106,5 @@ Tab Slide teilt Elemente in horizontale Tabs. Anstatt nach unten wie Kinder zu e
 
 - **Tab Marker können nicht in ein anderes Element verschachtelt werden.** Das Einrücken eines Tab Markers ist blockiert.
 - **Elemente innerhalb eines Tabs können weiterhin Kinder haben** — vorbehaltlich der Tiefenbegrenzung des Menütyps.
-- **Mobile Grid unterstützt keine Verschachtelung** — verwenden Sie Tab Slide, wenn Sie Gruppierungen benötigen.
+- **Category Grid unterstützt keine Verschachtelung** — verwenden Sie Tab Slide, wenn Sie Gruppierungen benötigen.
 - **Tabs neu anordnen** durch Ziehen eines Tab Markers nach oben oder unten — die darunter liegenden Elemente folgen.

@@ -1,5 +1,5 @@
 ---
-description: Publiez un Navi+ Mega Menu (Desktop) sur WordPress avec le plugin Navi+. Placez-le dans n'importe quel article, page, widget ou constructeur de page en utilisant le [naviwp embed_id="..."] shortcode ou le bloc Gutenberg.
+description: Publiez un Navi+ Desktop Mega Menu sur WordPress avec le plugin Navi+. Placez-le dans n'importe quel article, page, widget ou constructeur de page en utilisant le [naviwp embed_id="..."] shortcode ou le bloc Gutenberg.
 lang: fr
 layout: default
 permalink: /fr/docs/usage/mega-menu-desktop/publish-on-wordpress/
@@ -7,7 +7,7 @@ title: Publier sur WordPress
 ---
 # Publier sur WordPress
 
-A **Mega Menu (Desktop)** est un **menu de section** — il ne s'ancre pas à la fenêtre d'affichage, il se rend au point exact de la page où vous l'intégrez (typiquement l'en-tête du site). Sur WordPress, le plugin Navi+ l'intègre via un shortcode ou un bloc Gutenberg — vous n'éditez jamais les fichiers de thème.
+Un **Desktop Mega Menu** est un **menu de section** — il ne s'ancre pas à la fenêtre d'affichage, il se rend au point exact de la page où vous l'intégrez (typiquement l'en-tête du site). Sur WordPress, le plugin Navi+ l'intègre via un shortcode ou un bloc Gutenberg — vous n'éditez jamais les fichiers de thème.
 
 > Autres plateformes (Wix, Squarespace, Webflow, sites personnalisés) : voir [Publier sur Wix / Squarespace / Autres]({{ site.baseurl }}/docs/usage/mega-menu-desktop/publish-on-wordpress-woocommerce-wix-others/).
 
@@ -16,7 +16,7 @@ A **Mega Menu (Desktop)** est un **menu de section** — il ne s'ancre pas à la
 ## Étapes
 
 1. **Installez le plugin** — voir [Installer le plugin Navi+]({{ site.baseurl }}/docs/integrations/wordpress-woocommerce/install-plugin/).
-2. **Construisez votre Mega Menu** dans **Apparence → Naviplus Menu Builder**. Voir [Mega Menu (Desktop) — Comment utiliser]({{ site.baseurl }}/docs/usage/mega-menu-desktop/how-to-use/) pour des conseils de conception.
+2. **Construisez votre Desktop Mega Menu** dans **Apparence → Naviplus Menu Builder**. Voir [Desktop Mega Menu — Comment utiliser]({{ site.baseurl }}/docs/usage/mega-menu-desktop/how-to-use/) pour des conseils de conception.
 3. **Copiez l'ID d'intégration** du menu (affiché sur le panneau de publication — ressemble à `SF-123456789`).
 4. **Insérez le menu** où vous le souhaitez sur la page (section suivante).
 
@@ -32,7 +32,7 @@ Collez ceci dans n'importe quel article, page ou widget compatible avec les shor
 [naviwp embed_id="SF-123456789"]
 ```
 
-Pour un Mega Menu qui doit apparaître dans l'**en-tête du site** sur chaque page, l'endroit le plus propre est une zone de widget d'en-tête (si votre thème en fournit une). Sinon, utilisez un bloc d'en-tête global / une partie de modèle (thèmes d'édition complète du site), ou revenez à l'Option 3 ci-dessous.
+Pour un Desktop Mega Menu qui doit apparaître dans l'**en-tête du site** sur chaque page, l'endroit le plus propre est une zone de widget d'en-tête (si votre thème en fournit une). Sinon, utilisez un bloc d'en-tête global / une partie de modèle (thèmes d'édition complète du site), ou revenez à l'Option 3 ci-dessous.
 
 ### Option 2 — Bloc Gutenberg
 
@@ -81,7 +81,7 @@ Dans l'application Navi+ : cliquez sur **Publier sur le site web** → activez *
 <details><summary>Option B : Insérer Après</summary>
 <p>Insère le menu immédiatement <strong>après</strong> l'élément sélectionné.</p>
 <p><strong>Exemple :</strong> <code>header</code> → le menu apparaît juste en dessous de l'en-tête.</p>
-<p>C'est la configuration la plus courante pour un Mega Menu de bureau.</p>
+<p>C'est la configuration la plus courante pour un Desktop Mega Menu.</p>
 <p>Sélecteurs communs pour les thèmes WordPress :</p>
 <ul>
 <li><code>header</code> — la plupart des thèmes</li>
@@ -93,7 +93,7 @@ Dans l'application Navi+ : cliquez sur **Publier sur le site web** → activez *
 
 <details><summary>Option C : Remplacer</summary>
 <p>Remplace entièrement l'élément sélectionné par le menu Navi+. L'élément original est masqué et Navi+ prend sa place.</p>
-<p><strong>Exemple :</strong> <code>.main-navigation</code> → le menu de navigation par défaut du thème est masqué et remplacé par votre Mega Menu Navi+.</p>
+<p><strong>Exemple :</strong> <code>.main-navigation</code> → le menu de navigation par défaut du thème est masqué et remplacé par votre Desktop Mega Menu Navi+.</p>
 <p>Sélecteurs communs pour les thèmes WordPress :</p>
 <ul>
 <li><code>.main-navigation</code> — Twenty Twenty-One et de nombreux thèmes WordPress par défaut</li>
@@ -119,9 +119,9 @@ Exemple : `header(D)` — insère uniquement sur bureau.
 
 ## Considérations mobiles
 
-Un Mega Menu de bureau est, par définition, une mise en page orientée bureau. Sur les petits écrans, il ne devrait généralement pas se rendre du tout — associez-le à un [Mega Menu (Mobile)]({{ site.baseurl }}/docs/usage/mega-menu-mobile/) ou [Slide Menu]({{ site.baseurl }}/docs/usage/slide-menu-hamburger-menu/) et utilisez des règles d'affichage pour cacher chacun sur l'autre point de rupture.
+Un Desktop Mega Menu est, par définition, une mise en page orientée bureau. Sur les petits écrans, il ne devrait généralement pas se rendre du tout — associez-le à une [Top Tab Bar]({{ site.baseurl }}/docs/usage/mega-menu-mobile/) ou un [Hamburger Menu]({{ site.baseurl }}/docs/usage/slide-menu-hamburger-menu/) et utilisez des règles d'affichage pour cacher chacun sur l'autre point de rupture.
 
-Dans l'éditeur, ouvrez **Règles d'affichage → Appareil** et restreignez le Mega Menu (Desktop) à **bureau uniquement**.
+Dans l'éditeur, ouvrez **Règles d'affichage → Appareil** et restreignez le Desktop Mega Menu à **bureau uniquement**.
 
 ---
 
@@ -135,4 +135,4 @@ Modifiez le menu dans l'administration WordPress (ou dans l'application web Navi
 
 - [WordPress / WooCommerce — aperçu]({{ site.baseurl }}/docs/integrations/wordpress-woocommerce/)
 - [Publiez vos menus sur WordPress]({{ site.baseurl }}/docs/integrations/wordpress-woocommerce/publish-menus/)
-- [Mega Menu (Desktop) — FAQ]({{ site.baseurl }}/docs/usage/mega-menu-desktop/faq/)
+- [Desktop Mega Menu — FAQ]({{ site.baseurl }}/docs/usage/mega-menu-desktop/faq/)

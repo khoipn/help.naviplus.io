@@ -121,16 +121,16 @@ Muốn có 1 mục menu "Ưu đãi VIP" chỉ khách hạng VIP mới thấy, tr
 
 **Cách làm:** Gắn tag `vip` cho đúng nhóm khách qua Shopify Flow/Customer Segment (Segment → Flow "Customer enters segment" → gắn tag). Trên item, bấm **Setup the Visibility rules** → bật **Customer tag** = `vip`.
 
-### 4. Tab Bar "đẳng cấp" riêng cho khách VIP (cấp Menu)
+### 4. Bottom Tab Bar "đẳng cấp" riêng cho khách VIP (cấp Menu)
 
 Shop muốn khách VIP có trải nghiệm điều hướng khác biệt hẳn — nền đen, hiệu ứng lóng lánh, đúng cảm giác đẳng cấp — thay vì dùng chung giao diện tiêu chuẩn với mọi khách khác.
 
-**Cách làm:** Dựng riêng 1 Tab Bar theo mẫu đen sang trọng, publish vào đúng vị trí Tab Bar mặc định của shop. Vào **Setting → Visibility Rules**, bật **Customer tag** = `vip` (gắn tag qua Shopify Flow/Customer Segment như ví dụ 3). Kết quả: khách có tag `vip` thấy thanh điều hướng riêng, khách thường vẫn thấy Tab Bar mặc định như cũ. *(Mobile Menu áp dụng cùng cách.)*
+**Cách làm:** Dựng riêng 1 Bottom Tab Bar theo mẫu đen sang trọng, publish vào đúng vị trí Bottom Tab Bar mặc định của shop. Vào **Setting → Visibility Rules**, bật **Customer tag** = `vip` (gắn tag qua Shopify Flow/Customer Segment như ví dụ 3). Kết quả: khách có tag `vip` thấy thanh điều hướng riêng, khách thường vẫn thấy Bottom Tab Bar mặc định như cũ. *(Hamburger Menu áp dụng cùng cách.)*
 
-### 5. FAB mời khách xem ưu đãi ngay khi vừa thêm giỏ hàng (cấp Menu)
+### 5. Floating Button mời khách xem ưu đãi ngay khi vừa thêm giỏ hàng (cấp Menu)
 
-Khách vừa bỏ sản phẩm đầu tiên vào giỏ — đúng lúc đang cân nhắc mua thêm — shop muốn 1 nút nổi (FAB) xuất hiện mời khách bấm vào xem thông tin khuyến mãi (ví dụ "mua thêm để đạt mốc miễn phí ship", quà tặng kèm...) để kích thích chốt đơn nhanh hơn, thay vì FAB hiện sẵn gây rối mắt ngay từ đầu.
+Khách vừa bỏ sản phẩm đầu tiên vào giỏ — đúng lúc đang cân nhắc mua thêm — shop muốn 1 nút nổi (Floating Button) xuất hiện mời khách bấm vào xem thông tin khuyến mãi (ví dụ "mua thêm để đạt mốc miễn phí ship", quà tặng kèm...) để kích thích chốt đơn nhanh hơn, thay vì Floating Button hiện sẵn gây rối mắt ngay từ đầu.
 
-**Cách làm:** Dựng 1 FAB (Floating Button) chứa nội dung khuyến mãi. Vào **Setting → Visibility Rules**, bật **Cart contents** = `1` (chỉ hiện khi giỏ hàng có từ 1 sản phẩm). Kết quả: FAB ẩn hoàn toàn cho tới khi khách thêm sản phẩm đầu tiên vào giỏ thì mới hiện ra. *Lưu ý: điều kiện chỉ kiểm được SỐ LƯỢNG sản phẩm trong giỏ, không tính theo giá trị đơn hàng — mốc "miễn phí ship từ 100$" là nội dung marketing shop tự viết bên trong FAB, không phải điều kiện Visibility Rules tự tính theo giá trị đơn.*
+**Cách làm:** Dựng 1 Floating Button chứa nội dung khuyến mãi. Vào **Setting → Visibility Rules**, bật **Cart contents** = `1` (chỉ hiện khi giỏ hàng có từ 1 sản phẩm). Kết quả: Floating Button ẩn hoàn toàn cho tới khi khách thêm sản phẩm đầu tiên vào giỏ thì mới hiện ra. *Lưu ý: điều kiện chỉ kiểm được SỐ LƯỢNG sản phẩm trong giỏ, không tính theo giá trị đơn hàng — mốc "miễn phí ship từ 100$" là nội dung marketing shop tự viết bên trong Floating Button, không phải điều kiện Visibility Rules tự tính theo giá trị đơn.*
 
 ---

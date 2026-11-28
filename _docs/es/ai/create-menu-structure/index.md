@@ -52,8 +52,8 @@ La IA solo construye el **esqueleto de la estructura** (elementos, jerarquía, �
 ## Descripciones de ejemplo
 
 - Tienda de moda masculina: Inicio, Tops (Camisetas, Camisas, Chaquetas), Pantalones, Accesorios, Rebajas, Contacto.
-- Tab bar de 5 elementos para una app de entrega de comida: Inicio, Buscar, Carrito, Pedidos, Cuenta.
-- Slide menu para un blog: Últimas publicaciones, Categorías (Tecnología, Viajes, Comida), Acerca de, Contacto.
+- Bottom Tab Bar de 5 elementos para una app de entrega de comida: Inicio, Buscar, Carrito, Pedidos, Cuenta.
+- Hamburger Menu para un blog: Últimas publicaciones, Categorías (Tecnología, Viajes, Comida), Acerca de, Contacto.
 - Mega menú para una tienda de electrónica con 4 grupos: Teléfonos, Portátiles, Accesorios, Promociones — 4–5 subelementos cada uno.
 
 ---

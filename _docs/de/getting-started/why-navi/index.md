@@ -1,5 +1,5 @@
 ---
-description: Erfahre, warum Navi+ der führende No-Code-Menü-Builder für Shopify, WordPress und Wix ist. Erstelle Mega Menu, Tab Bar, FAB, Slide Menu und Grid Menu — kein Entwickler erforderlich.
+description: Erfahre, warum Navi+ der führende No-Code-Menü-Builder für Shopify, WordPress und Wix ist. Erstelle Mega Menu, Bottom Tab Bar, Floating Button, Hamburger Menu und Category Grid — kein Entwickler erforderlich.
 lang: de
 layout: default
 permalink: /de/docs/getting-started/why-navi/
@@ -46,7 +46,7 @@ Ein professionelles Menü geht weit über „hübscher aussehen" hinaus. Es muss
 
 ### 1. Leistungsstark — und in der Lage, eine Geschichte zu erzählen
 
-Ein professionelles Menü braucht genug Darstellungsformate, um jedem Kontext gerecht zu werden: **Mega Menu** für den Desktop bei vielen Kategorien, **Tab Bar** für Mobilgeräte, damit Kunden wie in einer nativen App navigieren, **Slide Menu** für ein aufgeräumtes Hamburger-Panel, **FAB** für dringende Aktionen (Chat, Anruf, Buchung), **Grid Menu** für visuelle Landingpages.
+Ein professionelles Menü braucht genug Darstellungsformate, um jedem Kontext gerecht zu werden: **Mega Menu** für den Desktop bei vielen Kategorien, **Bottom Tab Bar** für Mobilgeräte, damit Kunden wie in einer nativen App navigieren, **Hamburger Menu** für ein aufgeräumtes Hamburger-Panel, **Floating Button** für dringende Aktionen (Chat, Anruf, Buchung), **Category Grid** für visuelle Landingpages.
 
 Noch wichtiger: Das Menü muss die **Customer Journey lenken** — nicht nur Kategorien auflisten, sondern Zielgruppen, Anwendungsfälle, Anlässe und Bestseller vorschlagen. Das Menü soll ein stiller Verkäufer sein, kein Inhaltsverzeichnis.
 
@@ -126,10 +126,10 @@ Navi+-Assets werden über **Cloudflare CDN** mit einer durchschnittlichen Ladeze
 Du musst nicht zwischen „diesem oder jenem Menü" wählen — Navi+ gibt dir alle fünf, und du kombinierst sie nach Bedarf:
 
 - **Mega Menu** — mehrspaltiges Dropdown mit Bildern, Bannern und Badges, designed für den Desktop, wenn du viele Kategorien visuell präsentieren möchtest.
-- **Tab Bar** — eine fixierte untere Navigationsleiste für Mobilgeräte, die Besuchern das Gefühl einer nativen App statt einer Website gibt.
-- **Slide Menu** — ein Hamburger-Panel, das von der Seite hereingleitet, aufgeräumt und vertraut, mit unbegrenzten Verschachtelungsebenen.
-- **FAB (Floating Action Button)** — ein schwebender Button für dringende Aktionen wie Chat, Telefonanruf, „Nach oben" oder Buchung.
-- **Grid Menu** — ein visuelles Bildraster für Homepages, Landingpages oder als visuelle Alternative zu traditionellen Menüs.
+- **Bottom Tab Bar** — eine fixierte untere Navigationsleiste für Mobilgeräte, die Besuchern das Gefühl einer nativen App statt einer Website gibt.
+- **Hamburger Menu** — ein Hamburger-Panel, das von der Seite hereingleitet, aufgeräumt und vertraut, mit unbegrenzten Verschachtelungsebenen.
+- **Floating Button** — ein schwebender Button für dringende Aktionen wie Chat, Telefonanruf, „Nach oben" oder Buchung.
+- **Category Grid** — ein visuelles Bildraster für Homepages, Landingpages oder als visuelle Alternative zu traditionellen Menüs.
 
 Alles wird über eine **Drag-and-Drop-Oberfläche** gestaltet — kein Code, kein Entwickler erforderlich.
 
@@ -186,7 +186,7 @@ Alles ohne Code konfigurierbar — nur ein paar Taps im Dashboard.
 
 ### Vollständig in deinen Händen — du besitzt dein Menü
 
-Jede Änderung erfolgt über das Drag-and-Drop-Dashboard von Navi+. Bevorstehende Sale-Saison? Den Mega-Menu-Banner in 2 Minuten austauschen. Neuer Kollektionslaunch? Zur Tab Bar hinzufügen und sofort veröffentlichen. Möchtest du ein anderes Layout A/B-testen? Eine zweite Version erstellen, die Ergebnisse messen, den Gewinner behalten.
+Jede Änderung erfolgt über das Drag-and-Drop-Dashboard von Navi+. Bevorstehende Sale-Saison? Den Mega-Menu-Banner in 2 Minuten austauschen. Neuer Kollektionslaunch? Zur Bottom Tab Bar hinzufügen und sofort veröffentlichen. Möchtest du ein anderes Layout A/B-testen? Eine zweite Version erstellen, die Ergebnisse messen, den Gewinner behalten.
 
 Kein Deployment. Kein Warten auf einen Entwickler. Kein Risiko, dein Theme zu beschädigen.
 

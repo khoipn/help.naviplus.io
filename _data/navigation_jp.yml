@@ -57,7 +57,7 @@
       title: Squarespace / その他で公開
       url: /docs/usage/tabbar-bottom-navigation/publish-on-wordpress-woo-wix-others/
     processed_path: usage/tabbar-bottom-navigation
-    title: タブバー (ボトムナビゲーション)
+    title: Bottom Tab Bar
     url: /docs/usage/tabbar-bottom-navigation/
   - children:
     - processed_path: usage/mega-menu-desktop/how-to-use
@@ -79,7 +79,7 @@
       title: FAQ
       url: /docs/usage/mega-menu-desktop/faq/
     processed_path: usage/mega-menu-desktop
-    title: メガメニュー (デスクトップ)
+    title: Desktop Mega Menu
     url: /docs/usage/mega-menu-desktop/
   - children:
     - processed_path: usage/mega-menu-mobile/how-to-use
@@ -98,7 +98,7 @@
       title: Squarespace / その他で公開
       url: /docs/usage/mega-menu-mobile/publish-on-wordpress-woocommerce-wix-others/
     processed_path: usage/mega-menu-mobile
-    title: メガメニュー (モバイル)
+    title: Top Tab Bar
     url: /docs/usage/mega-menu-mobile/
   - children:
     - processed_path: usage/slide-menu-hamburger-menu/how-to-use
@@ -120,7 +120,7 @@
       title: Squarespace / その他に公開
       url: /docs/usage/slide-menu-hamburger-menu/publish-on-wordpress-woocommerce-wix-others/
     processed_path: usage/slide-menu-hamburger-menu
-    title: スライドメニュー（ハンバーガーメニュー）
+    title: Hamburger Menu
     url: /docs/usage/slide-menu-hamburger-menu/
   - children:
     - processed_path: usage/fab-floating-menu-quick-access/how-to-use
@@ -139,14 +139,14 @@
       title: Squarespace / その他に公開
       url: /docs/usage/fab-floating-menu-quick-access/publish-on-wordpress-woocommerce-wix-others/
     processed_path: usage/fab-floating-menu-quick-access
-    title: FAB - フローティングメニュー / クイックアクセス
+    title: Floating Button
     url: /docs/usage/fab-floating-menu-quick-access/
   - children:
     - processed_path: usage/grid-menu/how-to-use
       title: 使い方は？
       url: /docs/usage/grid-menu/how-to-use/
     - processed_path: usage/grid-menu/responsive-grid-menu
-      title: レスポンシブグリッドメニュー
+      title: レスポンシブCategory Grid
       url: /docs/usage/grid-menu/responsive-grid-menu/
     - processed_path: usage/grid-menu/publishing-on-shopify
       title: Shopifyでの公開
@@ -161,7 +161,7 @@
       title: Squarespace / その他での公開
       url: /docs/usage/grid-menu/publish-on-wordpress-woocommerce-wix-others/
     processed_path: usage/grid-menu
-    title: グリッドメニュー
+    title: Category Grid
     url: /docs/usage/grid-menu/
   processed_path: usage
   title: 使用法
@@ -218,7 +218,7 @@
     title: 表示ルールの設定 — 条件付き表示
     url: /docs/setting/setting-display-rules/
   - processed_path: setting/setting-slide
-    title: スライドの設定 — スライドメニューオプション
+    title: スライドの設定 — Hamburger Menuオプション
     url: /docs/setting/setting-slide/
   processed_path: setting
   title: 設定
@@ -228,13 +228,13 @@
     title: 公開概要 — メニュータイプと展開方法
     url: /docs/publish/publish-overview/
   - processed_path: publish/publish-sticky
-    title: 公開スティッキー — Tabbar & FAB
+    title: 公開スティッキー — Bottom Tab Bar & Floating Button
     url: /docs/publish/publish-sticky/
   - processed_path: publish/publish-slide
-    title: 公開スライド — コンテキストスライドメニュー
+    title: 公開スライド — Hamburger Menu
     url: /docs/publish/publish-slide/
   - processed_path: publish/publish-section
-    title: 公開セクション — メガメニュー & グリッド
+    title: 公開セクション — Mega Menu、Top Tab Bar & Category Grid
     url: /docs/publish/publish-section/
   - processed_path: publish/publish-filter
     title: 公開フィルター — デバイス & URL ルール

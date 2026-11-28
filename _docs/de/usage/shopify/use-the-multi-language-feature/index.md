@@ -17,7 +17,7 @@ Fügen Sie Übersetzungen direkt im Label eines Menüelements mit dieser Syntax 
 Default-content <language-code-1: Content-1><language-code-2: Content-2>
 ```
 
-**Beispiel** – eine Tab Bar, die auf Englisch, Französisch und Vietnamesisch angezeigt wird:
+**Beispiel** – eine Bottom Tab Bar, die auf Englisch, Französisch und Vietnamesisch angezeigt wird:
 
 ```
 Home <fr: Maison><vi: Trang chủ>

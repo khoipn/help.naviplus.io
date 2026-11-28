@@ -19,10 +19,10 @@ Wählen Sie aus fünf leistungsstarken Menütpyen, die Ihren Bedürfnissen entsp
 
 | Menütpy           | Am besten geeignet für                                         |
 | ------------------- | ------------------------------------------------ |
-| **Tabbar**         | Mobile-first Navigation, fühlt sich an wie eine native App |
+| **Bottom Tab Bar**         | Mobile-first Navigation, fühlt sich an wie eine native App |
 | **Mega menu**       | Reichhaltige Dropdowns mit Bildern, Spalten & Links      |
-| **Slide menu**      | Sanfte Hamburger-Menüs mit Unterstützung für mehrere Ebenen  |
-| **Grid menu**       | Visuelles Kategoriebrowsing — großartig für E-Commerce  |
+| **Hamburger Menu**      | Sanfte Hamburger-Menüs mit Unterstützung für mehrere Ebenen  |
+| **Category Grid**       | Visuelles Kategoriebrowsing — großartig für E-Commerce  |
 | **Floating Button** | Schneller Zugriff auf Aktionen, die immer in Reichweite sind         |
 
 ## Funktioniert mit Ihrer Plattform

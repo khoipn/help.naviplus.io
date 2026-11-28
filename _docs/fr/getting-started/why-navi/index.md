@@ -1,5 +1,5 @@
 ---
-description: Découvrez pourquoi Navi+ est le constructeur de menus sans code pour Shopify, WordPress et Wix. Créez Mega Menu, Tab Bar, FAB, Slide Menu et Grid Menu — sans développeur.
+description: Découvrez pourquoi Navi+ est le constructeur de menus sans code pour Shopify, WordPress et Wix. Créez Desktop Mega Menu, Bottom Tab Bar, Floating Button, Hamburger Menu et Category Grid — plus de 10 types de menus, sans développeur.
 lang: fr
 layout: default
 permalink: /fr/docs/getting-started/why-navi/
@@ -46,7 +46,7 @@ Un menu professionnel ne se résume pas à « avoir l'air plus joli ». Il doit 
 
 ### 1. Capable — et apte à raconter une histoire
 
-Un menu professionnel doit disposer de suffisamment de formats de présentation pour s'adapter à chaque contexte : **Mega Menu** pour le bureau quand vous avez de nombreuses catégories, **Tab Bar** pour mobile afin que les acheteurs naviguent comme dans une application native, **Slide Menu** pour un panneau hamburger épuré, **FAB** pour les actions urgentes (chat, appel, réservation), **Grid Menu** pour les landing pages visuelles.
+Un menu professionnel doit disposer de suffisamment de formats de présentation pour s'adapter à chaque contexte : **Desktop Mega Menu** pour le bureau quand vous avez de nombreuses catégories, **Bottom Tab Bar** pour mobile afin que les acheteurs naviguent comme dans une application native, **Hamburger Menu** pour un panneau hamburger épuré, **Floating Button** pour les actions urgentes (chat, appel, réservation), **Category Grid** pour les landing pages visuelles.
 
 Plus important encore, le menu doit **guider le parcours d'achat** — pas seulement lister des catégories, mais suggérer des audiences cibles, des cas d'usage, des occasions et des best-sellers. Le menu doit être un vendeur silencieux, pas une table des matières.
 
@@ -66,7 +66,7 @@ Un menu professionnel doit se charger assez vite, fonctionner sur des connexions
 
 C'est un facteur critique que presque personne ne traite correctement. On ne peut pas optimiser ce qu'on ne mesure pas — et les menus sont l'un des composants les plus difficiles à mesurer avec précision à l'aide des outils standards.
 
-Google Analytics vous dit combien de fois un lien a été cliqué, mais **il ne sait pas d'où venait ce clic** — venait-il du menu principal, d'un sous-menu de second niveau, d'une bannière dans un Mega Menu ou d'une Tab Bar en bas de l'écran ? Vous ne pouvez pas comparer : pour le même produit, combien de clics la position A obtient-elle par rapport à la position B ?
+Google Analytics vous dit combien de fois un lien a été cliqué, mais **il ne sait pas d'où venait ce clic** — venait-il du menu principal, d'un sous-menu de second niveau, d'une bannière dans un Desktop Mega Menu ou d'une Bottom Tab Bar en bas de l'écran ? Vous ne pouvez pas comparer : pour le même produit, combien de clics la position A obtient-elle par rapport à la position B ?
 
 Un menu professionnel doit mesurer deux choses séparément pour chaque élément : **combien de fois il a été affiché** (impressions) et **combien de fois il a été cliqué**. À partir de là, vous pouvez comparer des positions, des types de menus, des variantes A/B — et savoir quels choix génèrent réellement des résultats dans le temps.
 
@@ -125,11 +125,11 @@ Les assets Navi+ sont distribués via **Cloudflare CDN** avec un temps de charge
 
 Vous n'avez pas à choisir entre « ce menu ou celui-là » — Navi+ vous offre les cinq, et vous les combinez selon vos besoins :
 
-- **Mega Menu** — menus déroulants multi-colonnes avec images, bannières et badges, conçu pour le bureau quand vous avez de nombreuses catégories à présenter visuellement.
-- **Tab Bar** — une barre de navigation fixe en bas pour mobile, donnant aux visiteurs l'impression d'utiliser une application native plutôt qu'un site web.
-- **Slide Menu** — un panneau hamburger qui glisse depuis le côté, épuré et familier, supportant des niveaux d'imbrication illimités.
-- **FAB (Floating Action Button)** — un bouton flottant pour les actions urgentes comme le chat, l'appel téléphonique, « retour en haut » ou la réservation.
-- **Grid Menu** — une grille d'images visuelle pour les pages d'accueil, les landing pages ou comme alternative visuelle aux menus traditionnels.
+- **Desktop Mega Menu** — menus déroulants multi-colonnes avec images, bannières et badges, conçu pour le bureau quand vous avez de nombreuses catégories à présenter visuellement.
+- **Bottom Tab Bar** — une barre de navigation fixe en bas pour mobile, donnant aux visiteurs l'impression d'utiliser une application native plutôt qu'un site web.
+- **Hamburger Menu** — un panneau hamburger qui glisse depuis le côté, épuré et familier, supportant des niveaux d'imbrication illimités.
+- **Floating Button (FAB)** — un bouton flottant pour les actions urgentes comme le chat, l'appel téléphonique, « retour en haut » ou la réservation.
+- **Category Grid** — une grille d'images visuelle pour les pages d'accueil, les landing pages ou comme alternative visuelle aux menus traditionnels.
 
 Tout se conçoit via une **interface glisser-déposer** — pas de code, pas de développeur requis.
 
@@ -153,7 +153,7 @@ Navi+ est conçu pour **coexister harmonieusement avec le reste de votre site** 
 C'est une fonctionnalité que presque aucun autre constructeur de menu sur le marché ne propose. Navi+ suit, par élément de menu :
 
 - **Impressions** — combien de visiteurs ont réellement vu cet élément.
-- **Clics** — et depuis quelle position (menu principal, sous-menu de second niveau, bannière Mega Menu...).
+- **Clics** — et depuis quelle position (menu principal, sous-menu de second niveau, bannière Desktop Mega Menu...).
 - **CTR par élément** — pour comparer les performances selon les positions, les variantes A/B et les types de menus.
 
 Vous arrêtez de supposer « ce menu semble meilleur » et commencez à prendre des décisions basées sur des données réelles.
@@ -186,7 +186,7 @@ Tout configurable sans code — quelques taps dans le tableau de bord suffisent.
 
 ### Entièrement entre vos mains — votre menu vous appartient
 
-Chaque modification est effectuée via le tableau de bord glisser-déposer de Navi+. Prochaine saison des soldes ? Changez la bannière du Mega Menu en 2 minutes. Lancement d'une nouvelle collection ? Ajoutez-la à la Tab Bar et publiez immédiatement. Vous voulez tester une mise en page différente en A/B ? Créez une seconde version, mesurez les résultats, conservez la gagnante.
+Chaque modification est effectuée via le tableau de bord glisser-déposer de Navi+. Prochaine saison des soldes ? Changez la bannière du Desktop Mega Menu en 2 minutes. Lancement d'une nouvelle collection ? Ajoutez-la à la Bottom Tab Bar et publiez immédiatement. Vous voulez tester une mise en page différente en A/B ? Créez une seconde version, mesurez les résultats, conservez la gagnante.
 
 Pas de déploiement. Pas d'attente d'un développeur. Aucun risque de casser votre thème.
 

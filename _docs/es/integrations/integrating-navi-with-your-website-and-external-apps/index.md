@@ -39,13 +39,13 @@ Navi+ también te permite definir las asignaciones de clase y atributo (incluso 
 
 ### 4. Comunicación entre menús de Navi+
 
-Desde un elemento de menú de Navi+, puedes llamar para abrir otro menú deslizante de Navi+ usando la sintaxis: `open:NaviMenu.`\
-Con esta sintaxis, puedes expandir infinitamente los niveles de menú haciendo que los menús deslizantes llamen a otros menús deslizantes.
+Desde un elemento de menú de Navi+, puedes llamar para abrir otro Hamburger Menu de Navi+ usando la sintaxis: `open:NaviMenu.`\
+Con esta sintaxis, puedes expandir infinitamente los niveles de menú haciendo que los Hamburger Menus llamen a otros Hamburger Menus.
 
-### 5. Abre un menú deslizante desde cualquier lugar de tu sitio web
+### 5. Abre un Hamburger Menu desde cualquier lugar de tu sitio web
 
-Con los menús deslizantes, además de abrirlos a través de elementos de menú de otros menús de Navi+, también puedes activar un menú deslizante de Navi+ llamando a la función de JavaScript: `naviman.openNaviMenu()`.\
-Por ejemplo: Crea un botón flotante usando HTML y CSS, luego asigna su acción de clic para abrir un menú deslizante de Navi+ – tendrás instantáneamente un menú con apariencia profesional.
+Con los Hamburger Menus, además de abrirlos a través de elementos de menú de otros menús de Navi+, también puedes activar un Hamburger Menu de Navi+ llamando a la función de JavaScript: `naviman.openNaviMenu()`.\
+Por ejemplo: Crea un botón flotante usando HTML y CSS, luego asigna su acción de clic para abrir un Hamburger Menu de Navi+ – tendrás instantáneamente un menú con apariencia profesional.
 
 ### 6. Simular acciones del usuario (clic, enfoque, desplazamiento, etc.)
 

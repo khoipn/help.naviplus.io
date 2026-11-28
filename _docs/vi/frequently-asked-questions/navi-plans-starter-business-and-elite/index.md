@@ -7,7 +7,7 @@ title: So sánh Gói & Giá
 ---
 # So sánh Gói & Giá
 
-Tất cả các gói đều bao gồm mọi loại menu — Tab Bar, Mega Menu, Slide Menu, Grid Menu và FAB.
+Tất cả các gói đều bao gồm mọi loại menu — Bottom Tab Bar, Mega Menu, Hamburger Menu, Category Grid và Floating Button.
 
 <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin:1.75rem 0">
 
@@ -74,7 +74,7 @@ Tất cả các gói đều bao gồm mọi loại menu — Tab Bar, Mega Menu, 
 ## Starter — Miễn phí
 
 - Sử dụng trọn đời — $0/tháng, không cần thẻ tín dụng
-- 1 menu Navi+ (bất kỳ loại nào: Tab Bar, Mega Menu, Slide Menu, Grid, FAB)
+- 1 menu Navi+ (bất kỳ loại nào: Bottom Tab Bar, Mega Menu, Hamburger Menu, Grid, Floating Button)
 - Tối đa 50,000 lượt xem Navi+
 - Phân tích dữ liệu có sẵn trong 30 ngày
 - SLA hạ tầng 99.00%

@@ -15,7 +15,7 @@ Lorsque vous utilisez **Insérer/Remplacer** (menu Section) ou **déclencheur S�
 
 | Méthode | Besoin d'optimisation ? |
 |---|---|
-| Sticky / FAB (App Embeds / `<head>`) | Non — le menu est ajouté au DOM, rien n'est remplacé |
+| Sticky / Floating Button (App Embeds / `<head>`) | Non — le menu est ajouté au DOM, rien n'est remplacé |
 | Menu Slide — Méthode 1 (ouvrir depuis un élément Navi+) | Non — le bouton de déclenchement est un élément Navi+ |
 | **Menu Slide — Méthode 2 (déclencheur Sélecteur CSS)** | **Oui** — l'élément de déclenchement original reste visible jusqu'à ce que Navi+ se charge |
 | **Section — Remplacer** | **Oui** — le menu original s'affiche d'abord, puis est remplacé par Navi+ |

@@ -24,7 +24,7 @@ Les icônes sont des symboles vectoriels de la bibliothèque **Remixicon** inté
 
 ### Quand utiliser des icônes
 
-- Éléments dans une **Tab Bar** — les icônes sont le moyen standard d'étiqueter les onglets.
+- Éléments dans une **Bottom Tab Bar** — les icônes sont le moyen standard d'étiqueter les onglets.
 - Lorsque vous souhaitez un look propre et cohérent.
 - Lorsque vous n'avez pas d'images personnalisées prêtes.
 
@@ -51,7 +51,7 @@ Utilisez votre propre photo, logo ou graphique au lieu d'une icône de biblioth�
 
 ### Conseils sur les images
 
-- Utilisez des images **carrées (1:1)** pour les icônes de la Tab Bar.
+- Utilisez des images **carrées (1:1)** pour les icônes de la Bottom Tab Bar.
 - Utilisez des images **paysage** pour les éléments Big Image.
 - **PNG avec fond transparent** fonctionne le mieux pour les logos et les symboles.
 - Gardez la taille du fichier petite — les images lourdes ralentissent le menu sur mobile.

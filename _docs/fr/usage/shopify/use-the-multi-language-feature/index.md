@@ -17,7 +17,7 @@ Add translations directly in a menu item's label using this syntax:
 Default-content <language-code-1: Content-1><language-code-2: Content-2>
 ```
 
-**Example** — a Tab Bar shown in English, French, and Vietnamese:
+**Example** — a Bottom Tab Bar shown in English, French, and Vietnamese:
 
 ```
 Home <fr: Maison><vi: Trang chủ>

@@ -18,7 +18,7 @@ Navi+ chạy trên Wix như một **ứng dụng native của Wix App Market**. 
 ## Các bước
 
 1. **Cài đặt Navi+ từ [Wix App Market](https://www.wix.com/app-market)** — nó sẽ mở bên trong bảng điều khiển Wix của bạn, đã kết nối với trang web của bạn.
-2. **Xây dựng Mega Menu của bạn** — xem [Mega Menu (Desktop) — How to use]({{ site.baseurl }}/docs/usage/mega-menu-desktop/how-to-use/).
+2. **Xây dựng Mega Menu của bạn** — xem [Desktop Mega Menu — How to use]({{ site.baseurl }}/docs/usage/mega-menu-desktop/how-to-use/).
 3. **Chọn vị trí và xuất bản** — trong bảng xuất bản của trình soạn thảo, chọn **thay thế** menu native của bạn hoặc **chèn** Mega Menu bên cạnh nó, rồi xuất bản (trạng thái: Published).
 
 Navi+ tự nhúng vào thông qua Embedded Script của Wix và tự động áp dụng vị trí — không cần code, không cần chỉnh sửa theme.
@@ -39,5 +39,5 @@ Navi+ trên Wix được tính phí thông qua **Wix** — gói miễn phí cộ
 
 ## Liên quan
 
-- [Mega Menu (Desktop) — How to use]({{ site.baseurl }}/docs/usage/mega-menu-desktop/how-to-use/)
+- [Desktop Mega Menu — How to use]({{ site.baseurl }}/docs/usage/mega-menu-desktop/how-to-use/)
 - [Install Navi+]({{ site.baseurl }}/docs/how-to-install-navi/)

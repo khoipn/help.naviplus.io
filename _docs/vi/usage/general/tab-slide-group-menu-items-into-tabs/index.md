@@ -101,11 +101,11 @@ Mỗi dấu hiệu Tab có thể được định dạng độc lập:
 
 Tab Slide hoạt động với **tất cả các loại menu Navi+**:
 
-* ✅ Tab Bar
-* ✅ Slide Menu
+* ✅ Bottom Tab Bar
+* ✅ Hamburger Menu
 * ✅ Mega Menu
-* ✅ FAB Menu
-* ✅ Grid menu
+* ✅ Floating Button Menu
+* ✅ Category Grid
 
 Nó cũng hoạt động ở **bất kỳ cấp độ menu nào** — không chỉ menu chính, mà còn bên trong các menu con (cấp 2, cấp 3).
 

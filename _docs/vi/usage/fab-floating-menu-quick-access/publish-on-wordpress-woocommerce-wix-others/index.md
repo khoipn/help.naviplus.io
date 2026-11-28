@@ -7,7 +7,7 @@ title: Xuất bản trên Squarespace / Khác
 ---
 # Xuất bản trên Squarespace / Khác
 
-> **Trên WordPress?** Sử dụng [plugin Naviplus Menu Builder]({{ site.baseurl }}/docs/usage/fab-floating-menu-quick-access/publish-on-wordpress/) thay vì nhúng thủ công bên dưới — không cần chỉnh sửa giao diện, FAB sẽ tự động hiển thị trên toàn bộ trang web ngay khi được xuất bản trong trình chỉnh sửa.
+> **Trên WordPress?** Sử dụng [plugin Naviplus Menu Builder]({{ site.baseurl }}/docs/usage/fab-floating-menu-quick-access/publish-on-wordpress/) thay vì nhúng thủ công bên dưới — không cần chỉnh sửa giao diện, Floating Button sẽ tự động hiển thị trên toàn bộ trang web ngay khi được xuất bản trong trình chỉnh sửa.
 
 > **Trên Shopify?** Cài đặt [ứng dụng Shopify](https://apps.shopify.com/pronavi-navigation-design) chuyên dụng — nó được tối ưu hóa cho nền tảng với các tùy chọn xuất bản tích hợp.
 
@@ -17,7 +17,7 @@ Trang này đề cập đến phương pháp **nhúng mã thủ công**, đây l
 
 ### 1. Nhúng Navi+ vào Trang Web của Bạn
 
-Phương pháp triển khai này phù hợp cho tất cả các loại menu mà Navi+ hiện hỗ trợ, bao gồm: Tabbar, Mega menu, Slide menu, FAB, và Grid menu. Mã này chỉ cần được sử dụng một lần cho tất cả các menu.
+Phương pháp triển khai này phù hợp cho tất cả các loại menu mà Navi+ hiện hỗ trợ, bao gồm: Bottom Tab Bar, Mega menu, Hamburger Menu, Floating Button, và Category Grid. Mã này chỉ cần được sử dụng một lần cho tất cả các menu.
 
 ```html
 <!-- Chèn mã này vào <head> của trang web. (c) naviplus.io -->

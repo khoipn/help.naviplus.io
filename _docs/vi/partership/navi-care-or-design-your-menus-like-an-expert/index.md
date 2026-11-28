@@ -21,7 +21,7 @@ Không phải ai cũng là chuyên gia về công nghệ hoặc thiết kế UI/
 
 ### Tại sao dịch vụ này lại phù hợp với bạn?
 
-Việc chọn menu phù hợp cho website của bạn có thể là một thách thức - một thanh dưới cùng cho di động, một menu lưới cho trang chủ, một mega menu cho máy tính để bàn, một Floating Action Button (FAB) để hỗ trợ, và một slide menu cho điều hướng đầy đủ?
+Việc chọn menu phù hợp cho website của bạn có thể là một thách thức - một thanh dưới cùng cho di động, một Category Grid cho trang chủ, một mega menu cho máy tính để bàn, một Floating Button để hỗ trợ, và một slide menu cho điều hướng đầy đủ?
 
 * Bạn có thể cần tùy chỉnh màu sắc, phông chữ và kiểu dáng của menu để phù hợp với thiết kế website của bạn nhưng cảm thấy không quen thuộc với các công cụ.
 * Bạn có thể cần phản hồi từ các chuyên gia UI/UX về việc thiết kế menu của bạn có hấp dẫn về mặt thị giác và tối ưu hay không.

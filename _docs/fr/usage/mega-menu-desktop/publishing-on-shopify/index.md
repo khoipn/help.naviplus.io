@@ -73,7 +73,7 @@ Pour trouver le sélecteur CSS correct pour votre site web, vous pouvez utiliser
 <p>Pas dans cette liste ? Discutez avec un supporter de Navi+, ou utilisez <a href="/docs/usage/debug-mode-find-css-selectors/">Mode Débogage</a> ou <a href="/docs/usage/general/find-css-selector/">Outils de développement du navigateur</a>.</p>
 </details>
 
-<details><summary>Option 2 : Insérer Après (le plus courant pour le Mega Menu de bureau)</summary>
+<details><summary>Option 2 : Insérer Après (le plus courant pour le Desktop Mega Menu)</summary>
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2F8qcOprJA7RFqTtJUD1PB%2FHelp.MenuTree.1.4.2.png?alt=media&#x26;token=94ea06fa-2cbe-4fc8-be0b-7c5dd0864f47" alt=""><figcaption></figcaption></figure>
 <p>Insère le menu Navi+ immédiatement <strong>après</strong> l'élément sélectionné.</p>
 <p><strong>Exemple :</strong> Sélecteur CSS <code>header</code> → le menu apparaît juste en dessous de l'en-tête.</p>
@@ -89,7 +89,7 @@ Pour trouver le sélecteur CSS correct pour votre site web, vous pouvez utiliser
 <details><summary>Option 3 : Remplacer</summary>
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2FWnWkPsXB1g3zZl0ejugp%2FHelp.MenuTree.1.4.3.png?alt=media&#x26;token=ffaa1872-48b5-4092-a499-990a21a3abc3" alt=""><figcaption></figcaption></figure>
 <p>Remplace complètement l'élément sélectionné par le menu Navi+. L'élément original est masqué et Navi+ prend sa place.</p>
-<p><strong>Exemple :</strong> Sélecteur CSS <code>.header-menu</code> → la navigation par défaut du thème est remplacée par votre Mega Menu Navi+.</p>
+<p><strong>Exemple :</strong> Sélecteur CSS <code>.header-menu</code> → la navigation par défaut du thème est remplacée par votre Desktop Mega Menu Navi+.</p>
 <p>Sélecteurs CSS courants pour les thèmes Shopify (Dawn, Sense, Savor, Horizon) :</p>
 <ul>
 <li><code>.header-menu</code> — thème Shopify Dawn</li>
@@ -111,7 +111,7 @@ Vous pouvez contrôler si le sélecteur CSS s'applique sur mobile, bureau, ou le
 
 **Exemples :** `header(D)` — bureau uniquement · `header(M)` — mobile uniquement · `header` — les deux plateformes.
 
-**I.5. Important ! Optimisez la vitesse du Mega Menu et l'expérience utilisateur (mode Remplacer)**
+**I.5. Important ! Optimisez la vitesse du Desktop Mega Menu et l'expérience utilisateur (mode Remplacer)**
 
 Lorsque vous remplacez un menu par un autre, Navi+ attend que l'ancien menu soit affiché puis l'échange instantanément avec le nouveau. Bien que cela se produise presque immédiatement, il y a toujours un bref moment où l'ancien menu apparaît, ce qui peut confondre les utilisateurs.
 
@@ -155,7 +155,7 @@ Copiez l'ID d'intégration de ce menu, puis insérez-le dans le bloc nommé "Nav
 
 <details><summary>Guide pour ajouter ce menu en tant que section/bloc dans le thème Shopify</summary>
 <p>Ci-dessous se trouve un guide détaillé sur l'insertion d'un menu Navi+ en tant que section/bloc dans votre thème Shopify. Cette méthode vous permet d'ajouter le menu de manière standard, prise en charge par Shopify, bien qu'elle ne soit pas aussi flexible que les autres méthodes fournies par Navi+.</p>
-<p>Cette méthode s'applique aux <strong>Mega Menus</strong> et <strong>Grid Menus</strong>. Elle <strong>NE S'APPLIQUE PAS</strong> aux <strong>Tabbar</strong>, <strong>FAB</strong>, ou <strong>Slide Menus</strong>.</p>
+<p>Cette méthode s'applique aux <strong>Desktop Mega Menus</strong>, <strong>Top Tab Bars</strong> et <strong>Category Grids</strong>. Elle <strong>NE S'APPLIQUE PAS</strong> aux <strong>Bottom Tab Bars</strong>, <strong>Floating Buttons</strong>, ou <strong>Hamburger Menus</strong>.</p>
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2FcdnKqInMqe14B9NBOTqr%2FHelp.MenuTree.1.1.7.png?alt=media&#x26;token=dcac5183-9433-4a11-bf2e-6508101ab089" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2FF5RAjnmtKv4kXRhIMxaV%2FHelp.MenuTree.1.1.8.png?alt=media&#x26;token=8eb3748c-16c6-4508-aebe-781d00c2a8d0" alt=""><figcaption></figcaption></figure>

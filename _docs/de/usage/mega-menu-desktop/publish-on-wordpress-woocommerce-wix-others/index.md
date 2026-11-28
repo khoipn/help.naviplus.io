@@ -17,7 +17,7 @@ Diese Seite behandelt die **manuelle Skripteinbettung**-Methode, die der richtig
 
 ### 1. Navi+ auf Ihrer Website einbetten
 
-Diese Implementierungsmethode eignet sich für alle Menütypen, die Navi+ derzeit unterstützt, einschließlich: Tabbar, Mega menu, Slide menu, FAB und Grid menu. Dieser Code muss nur einmal für alle Menüs verwendet werden.
+Diese Implementierungsmethode eignet sich für alle Menütypen, die Navi+ derzeit unterstützt, einschließlich: Bottom Tab Bar, Mega menu, Hamburger Menu, Floating Button und Category Grid. Dieser Code muss nur einmal für alle Menüs verwendet werden.
 
 ```html
 <!-- Fügen Sie diesen Code in den <head> der Website ein. (c) naviplus.io -->
