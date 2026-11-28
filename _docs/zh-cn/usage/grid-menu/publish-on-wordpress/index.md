@@ -1,5 +1,5 @@
 ---
-description: 使用 Navi+ 菜单构建器插件在 WordPress 上发布 Navi+ 网格菜单。使用 [naviwp embed_id="..."] 短代码或 Gutenberg 块将其插入到应出现的位置。
+description: 使用 Navi+ 菜单构建器插件在 WordPress 上发布 Navi+ Category Grid。使用 [naviwp embed_id="..."] 短代码或 Gutenberg 块将其插入到应出现的位置。
 lang: zh-cn
 layout: default
 permalink: /zh-cn/docs/usage/grid-menu/publish-on-wordpress/
@@ -7,7 +7,7 @@ title: 在 WordPress 上发布
 ---
 # 在 WordPress 上发布
 
-一个 **网格菜单** 是一个 **部分** 菜单 — 它在您嵌入的页面位置呈现。它非常适合类别快捷方式、中心页面和 "你想做什么？" 面板。在 WordPress 上，Navi+ 菜单构建器插件通过短代码或 Gutenberg 块放置它；您无需编辑主题文件。
+一个 **Category Grid** 是一个 **部分** 菜单 — 它在您嵌入的页面位置呈现。它非常适合类别快捷方式、中心页面和 "你想做什么？" 面板。在 WordPress 上，Navi+ 菜单构建器插件通过短代码或 Gutenberg 块放置它；您无需编辑主题文件。
 
 > 其他平台（Wix、Squarespace、Webflow、自定义网站）：请参见 [在 Wix / Squarespace / 其他平台上发布]({{ site.baseurl }}/docs/usage/grid-menu/publish-on-wordpress-woocommerce-wix-others/)。
 
@@ -16,7 +16,7 @@ title: 在 WordPress 上发布
 ## 步骤
 
 1. **安装插件** — 请参见 [安装 Navi+ 菜单构建器插件]({{ site.baseurl }}/docs/integrations/wordpress-woocommerce/install-plugin/)。
-2. **在外观 → Naviplus 菜单构建器中构建您的网格菜单**。请参见 [网格菜单 — 如何使用]({{ site.baseurl }}/docs/usage/grid-menu/how-to-use/) 和 [响应式网格菜单]({{ site.baseurl }}/docs/usage/grid-menu/responsive-grid-menu/)。
+2. **在外观 → Naviplus 菜单构建器中构建您的Category Grid**。请参见 [Category Grid — 如何使用]({{ site.baseurl }}/docs/usage/grid-menu/how-to-use/) 和 [响应式Category Grid]({{ site.baseurl }}/docs/usage/grid-menu/responsive-grid-menu/)。
 3. **复制嵌入 ID**（例如 `SF-123456789`）。
 4. **使用以下方法之一嵌入它**。
 
@@ -67,9 +67,9 @@ CSS 选择器针对您页面上的特定 HTML 元素。Navi+ 使用它来准确�
 在 Navi+ 应用中：点击 **发布到网站** → 打开 **"通过插入/替换方法发布菜单"** → 输入您的 CSS 选择器并选择一个选项：
 
 <details><summary>选项 A：插入之前</summary>
-<p>在所选元素<strong>之前</strong>立即插入网格菜单，显示为完整部分。</p>
-<p><strong>示例：</strong> <code>main</code> → 网格菜单出现在主内容区域上方。</p>
-<p>这是 WordPress 上网格菜单最常见的设置。</p>
+<p>在所选元素<strong>之前</strong>立即插入Category Grid，显示为完整部分。</p>
+<p><strong>示例：</strong> <code>main</code> → Category Grid出现在主内容区域上方。</p>
+<p>这是 WordPress 上Category Grid最常见的设置。</p>
 <p>WordPress 主题的常见选择器：</p>
 <ul>
 <li><code>main</code> — 大多数主题</li>
@@ -80,8 +80,8 @@ CSS 选择器针对您页面上的特定 HTML 元素。Navi+ 使用它来准确�
 </details>
 
 <details><summary>选项 B：插入之后</summary>
-<p>在所选元素<strong>之后</strong>立即插入网格菜单。</p>
-<p><strong>示例：</strong> <code>header</code> → 网格菜单出现在标题下方。</p>
+<p>在所选元素<strong>之后</strong>立即插入Category Grid。</p>
+<p><strong>示例：</strong> <code>header</code> → Category Grid出现在标题下方。</p>
 <p>WordPress 主题的常见选择器：</p>
 <ul>
 <li><code>header</code> — 大多数主题</li>
@@ -91,7 +91,7 @@ CSS 选择器针对您页面上的特定 HTML 元素。Navi+ 使用它来准确�
 </details>
 
 <details><summary>选项 C：替换</summary>
-<p>大多数 WordPress 网站没有内置的网格菜单元素可供替换。插入之前 <code>main</code> 是推荐的方法。</p>
+<p>大多数 WordPress 网站没有内置的Category Grid元素可供替换。插入之前 <code>main</code> 是推荐的方法。</p>
 <p>如果您的主题确实有一个您想要替换的网格样式元素，请使用 <a href="/docs/usage/debug-mode-find-css-selectors/">调试模式</a> 或 <a href="/docs/usage/general/find-css-selector/">浏览器开发工具</a> 找到其选择器。</p>
 </details>
 
@@ -105,13 +105,13 @@ CSS 选择器针对您页面上的特定 HTML 元素。Navi+ 使用它来准确�
 | `(D)` | 仅桌面设备 |
 | *(无)* | 两者 |
 
-示例： `main(D)` — 仅在桌面上插入网格菜单。
+示例： `main(D)` — 仅在桌面上插入Category Grid。
 
 ---
 
 ## 移动提示
 
-- 使用 **[响应式网格菜单]({{ site.baseurl }}/docs/usage/grid-menu/responsive-grid-menu/)** 根据断点切换列数 — 例如，桌面上 4 列，移动设备上 2 列。
+- 使用 **[响应式Category Grid]({{ site.baseurl }}/docs/usage/grid-menu/responsive-grid-menu/)** 根据断点切换列数 — 例如，桌面上 4 列，移动设备上 2 列。
 - 保持图块内容简短 — 一个图标，一个一到两个字的标签，选择性地添加一个小描述。长标签会不可预测地换行。
 - 目标点击区域至少为 44 × 44 像素，包括填充。
 
@@ -127,4 +127,4 @@ CSS 选择器针对您页面上的特定 HTML 元素。Navi+ 使用它来准确�
 
 - [WordPress / WooCommerce — 概述]({{ site.baseurl }}/docs/integrations/wordpress-woocommerce/)
 - [在 WordPress 上发布您的菜单]({{ site.baseurl }}/docs/integrations/wordpress-woocommerce/publish-menus/)
-- [响应式网格菜单]({{ site.baseurl }}/docs/usage/grid-menu/responsive-grid-menu/)
+- [响应式Category Grid]({{ site.baseurl }}/docs/usage/grid-menu/responsive-grid-menu/)

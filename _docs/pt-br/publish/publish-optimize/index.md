@@ -7,7 +7,7 @@ title: Publicar otimizar — Velocidade & UX
 ---
 # Publicar Otimizar — Velocidade & UX
 
-Quando usar **Insert/Replace** (menu de Seção) ou **CSS Selector trigger** (Slide menu), o site precisa de um breve momento para carregar o Navi+. Durante esse tempo, o elemento original (o menu antigo do tema) ainda está visível — causando um **flash** ou mudança de layout.
+Quando usar **Insert/Replace** (menu de Seção) ou **CSS Selector trigger** (Hamburger Menu), o site precisa de um breve momento para carregar o Navi+. Durante esse tempo, o elemento original (o menu antigo do tema) ainda está visível — causando um **flash** ou mudança de layout.
 
 ---
 
@@ -15,9 +15,9 @@ Quando usar **Insert/Replace** (menu de Seção) ou **CSS Selector trigger** (Sl
 
 | Método | Precisa de otimização? |
 |---|---|
-| Sticky / FAB (App Embeds / `<head>`) | Não — menu é adicionado ao DOM, nada substituído |
-| Slide menu — Método 1 (abrir a partir do item Navi+) | Não — botão de gatilho é um item Navi+ |
-| **Slide menu — Método 2 (CSS Selector trigger)** | **Sim** — elemento de gatilho original permanece visível até o Navi+ carregar |
+| Sticky / Floating Button (App Embeds / `<head>`) | Não — menu é adicionado ao DOM, nada substituído |
+| Hamburger Menu — Método 1 (abrir a partir do item Navi+) | Não — botão de gatilho é um item Navi+ |
+| **Hamburger Menu — Método 2 (CSS Selector trigger)** | **Sim** — elemento de gatilho original permanece visível até o Navi+ carregar |
 | **Seção — Substituir** | **Sim** — menu original aparece primeiro, depois é substituído pelo Navi+ |
 | Seção — Inserir Antes/Depois | Não é necessário — dois menus aparecem lado a lado |
 
@@ -62,9 +62,9 @@ nav.header__inline-menu ul.list-menu::before {
 
 ---
 
-## Caso especial: Slide menu com CSS Selector trigger
+## Caso especial: Hamburger Menu com CSS Selector trigger
 
-Quando um Slide menu usa um CSS Selector trigger (Método 2), o elemento de gatilho original (por exemplo, o botão de hambúrguer do tema) ainda está visível e **ainda funciona** (abre o painel deslizante do tema) até o Navi+ carregar e substituir o evento.
+Quando um Hamburger Menu usa um CSS Selector trigger (Método 2), o elemento de gatilho original (por exemplo, o botão de hambúrguer do tema) ainda está visível e **ainda funciona** (abre o painel deslizante do tema) até o Navi+ carregar e substituir o evento.
 
 ### Solução A: Oculte o elemento original, use o item Navi+ como gatilho em vez disso
 

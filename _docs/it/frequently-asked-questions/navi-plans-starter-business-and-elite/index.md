@@ -7,7 +7,7 @@ title: Piani e confronto prezzi
 ---
 # Piani e confronto prezzi
 
-Tutti i piani includono ogni tipo di menu — Tab Bar, Mega Menu, Slide Menu, Grid Menu e FAB.
+Tutti i piani includono ogni tipo di menu — Bottom Tab Bar, Mega Menu, Hamburger Menu, Category Grid e Floating Button.
 
 <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin:1.75rem 0">
 
@@ -74,7 +74,7 @@ Tutti i piani includono ogni tipo di menu — Tab Bar, Mega Menu, Slide Menu, Gr
 ## Starter — Gratuito
 
 - Utilizzo a vita — $0/mese, nessuna carta di credito necessaria
-- 1 menu Navi+ (qualsiasi tipo: Tab Bar, Mega Menu, Slide Menu, Grid, FAB)
+- 1 menu Navi+ (qualsiasi tipo: Bottom Tab Bar, Mega Menu, Hamburger Menu, Grid, Floating Button)
 - Fino a 50.000 visualizzazioni Navi+
 - Analisi dei dati disponibili per 30 giorni
 - SLA infrastruttura 99.00%

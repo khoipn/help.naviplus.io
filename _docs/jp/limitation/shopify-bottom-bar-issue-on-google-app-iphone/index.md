@@ -20,7 +20,7 @@ iPhoneのGoogleアプリ内でNavi+を使用するShopifyウェブサイトを�
 問題が発生する条件：
 
 * ウェブサイトが **Shopify** で動作している
-* **Bottom Bar**（Navi+または他のアプリ）または **Floating Action Button（FAB）**（チャットウィジェット、ポイントボタンなど）がある
+* **Bottom Bar**（Navi+または他のアプリ）または **Floating Button（FAB）**（チャットウィジェット、ポイントボタンなど）がある
 * ユーザーが **iPhoneのGoogleアプリ経由でウェブサイトを開く**（通常は検索してウェブサイトをタップ）
 
 以下のブラウザでウェブサイトを開いた場合は**発生しません**：
@@ -54,13 +54,13 @@ GoogleアプリはAppleのWebViewという特殊な方法でウェブサイト�
 いいえ。\
 これは**iPhoneのGoogleアプリ**固有のバグであり、長年存在しています。
 
-Navi+を無効にしても、Bottom BarやFABを表示する他のShopifyアプリがGoogleアプリ内で同じ問題を経験します。
+Navi+を無効にしても、Bottom BarやFloating Buttonを表示する他のShopifyアプリがGoogleアプリ内で同じ問題を経験します。
 
 ***
 
 ### 4. この問題が完全に修正できない証拠
 
-* Bottom BarまたはFABを含む多くのShopifyアプリが全く同じ問題を経験しています。
+* Bottom BarまたはFloating Buttonを含む多くのShopifyアプリが全く同じ問題を経験しています。
 * Shopifyの一部の組み込み機能もGoogleアプリ内で同様の動作を示します。
 * これは開発者コミュニティでよく知られた問題ですが、Googleアプリはまだ対処していません。
 * ユーザーが**画面のどこかをタップする**と問題が消える → Googleアプリがレンダリングをやり直し、正しい高さを再計算します。

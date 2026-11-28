@@ -73,7 +73,7 @@ CSS 选择器是一种在您的网页上定位特定 HTML 元素的方法。Navi
 <p>不在此列表中？与 Navi+ 支持人员聊天，或使用 <a href="/docs/usage/debug-mode-find-css-selectors/">调试模式</a> 或 <a href="/docs/usage/general/find-css-selector/">浏览器开发者工具</a>。</p>
 </details>
 
-<details><summary>选项 2：插入之后（桌面 Mega Menu 最常见）</summary>
+<details><summary>选项 2：插入之后（Desktop Mega Menu 最常见）</summary>
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2F8qcOprJA7RFqTtJUD1PB%2FHelp.MenuTree.1.4.2.png?alt=media&#x26;token=94ea06fa-2cbe-4fc8-be0b-7c5dd0864f47" alt=""><figcaption></figcaption></figure>
 <p>在所选元素<strong>之后</strong>立即插入 Navi+ 菜单。</p>
 <p><strong>示例：</strong> CSS 选择器 <code>header</code> → 菜单出现在标题下方。</p>
@@ -154,7 +154,7 @@ CSS 选择器是一种在您的网页上定位特定 HTML 元素的方法。Navi
 
 <details><summary>将此菜单作为 Shopify 主题中的部分/区块添加的指南</summary>
 <p>以下是将 Navi+ 菜单作为部分/区块插入到您的 Shopify 主题中的详细指南。此方法允许您以标准的、Shopify 支持的方式添加菜单，尽管它不如 Navi+ 提供的其他方法灵活。</p>
-<p>此方法适用于<strong>Mega Menus</strong> 和 <strong>Grid Menus</strong>。它<strong>不适用于</strong> <strong>Tabbar</strong>、<strong>FAB</strong> 或 <strong>Slide Menus</strong>。</p>
+<p>此方法适用于<strong>Mega Menus</strong> 和 <strong>Category Grids</strong>。它<strong>不适用于</strong> <strong>Bottom Tab Bar</strong>、<strong>Floating Button</strong> 或 <strong>Hamburger Menus</strong>。</p>
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2FcdnKqInMqe14B9NBOTqr%2FHelp.MenuTree.1.1.7.png?alt=media&#x26;token=dcac5183-9433-4a11-bf2e-6508101ab089" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2FF5RAjnmtKv4kXRhIMxaV%2FHelp.MenuTree.1.1.8.png?alt=media&#x26;token=8eb3748c-16c6-4508-aebe-781d00c2a8d0" alt=""><figcaption></figcaption></figure>

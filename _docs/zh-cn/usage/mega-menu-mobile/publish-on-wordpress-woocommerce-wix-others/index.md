@@ -17,7 +17,7 @@ title: 在Squarespace / 其他平台上发布
 
 ### 1. 在您的网站上嵌入Navi+
 
-此实施方法适用于Navi+当前支持的所有菜单类型，包括：Tabbar、Mega menu、Slide menu、FAB和Grid menu。此代码只需使用一次即可适用于所有菜单。
+此实施方法适用于Navi+当前支持的所有菜单类型，包括：Bottom Tab Bar、Mega menu、Hamburger Menu、Floating Button和Category Grid。此代码只需使用一次即可适用于所有菜单。
 
 ```html
 <!-- 将此代码插入到网站的<head>中。 (c) naviplus.io -->
@@ -94,7 +94,7 @@ CSS选择器是一种定位网页上特定HTML元素的方法。Navi+使用它�
 <details><summary>选项2：插入之后</summary>
 <p>在所选元素<strong>之后</strong>立即插入Navi+菜单。</p>
 <p><strong>示例：</strong> CSS选择器 <code>header</code> → 菜单出现在标题下方。</p>
-<p>这是移动Mega Menu的最常见设置。</p>
+<p>这是Top Tab Bar的最常见设置。</p>
 <p>此选项的常见CSS选择器：</p>
 <ul>
 <li><code>header</code> — 适用于大多数平台</li>

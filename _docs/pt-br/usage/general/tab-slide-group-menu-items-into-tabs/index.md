@@ -101,11 +101,11 @@ Cada marcador de Aba pode ser estilizado de forma independente:
 
 O Tab Slide funciona com **todos os tipos de menu Navi+**:
 
-* ✅ Tab Bar
-* ✅ Slide Menu
+* ✅ Bottom Tab Bar
+* ✅ Hamburger Menu
 * ✅ Mega Menu
-* ✅ FAB Menu
-* ✅ Grid menu
+* ✅ Floating Button Menu
+* ✅ Category Grid
 
 Ele também funciona em **qualquer nível de menu** — não apenas no menu principal, mas também dentro de submenus (nível 2, nível 3).
 

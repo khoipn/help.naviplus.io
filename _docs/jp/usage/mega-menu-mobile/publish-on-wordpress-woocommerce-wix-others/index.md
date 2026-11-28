@@ -17,7 +17,7 @@ title: Squarespace / その他で公開
 
 ### 1. ウェブサイトにNavi+を埋め込む
 
-この実装方法は、Navi+が現在サポートしているすべてのメニュータイプに適しており、Tabbar、Mega menu、Slide menu、FAB、Grid menuが含まれます。このコードは、すべてのメニューに対して一度だけ使用する必要があります。
+この実装方法は、Navi+が現在サポートしているすべてのメニュータイプに適しており、Bottom Tab Bar、Mega menu、Hamburger Menu、Floating Button、Category Gridが含まれます。このコードは、すべてのメニューに対して一度だけ使用する必要があります。
 
 ```html
 <!-- Insert this code to the <head> of website. (c) naviplus.io -->

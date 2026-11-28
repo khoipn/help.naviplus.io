@@ -11,9 +11,9 @@ Os menus Navi+ são divididos em 3 grupos de implantação, determinados automat
 
 | Grupo | Tipos de menu | Método |
 |---|---|---|
-| **Sticky** | Tabbar, Mobile Header, FAB | App Embeds (Shopify) ou código `<head>` (Global) → habilitar toggle |
+| **Sticky** | Bottom Tab Bar, Mobile Header, Floating Button | App Embeds (Shopify) ou código `<head>` (Global) → habilitar toggle |
 | **Slide** | Context Slide | App Embeds / `<head>` → habilitar toggle → configurar gatilho |
-| **Section** | Mobile Mega Menu, Mobile Grid, Desktop Mega Menu | Inserir/Substituir (Seletor CSS) e/ou App Block (Shopify) |
+| **Section** | Top Tab Bar, Category Grid, Desktop Mega Menu | Inserir/Substituir (Seletor CSS) e/ou App Block (Shopify) |
 
 ---
 

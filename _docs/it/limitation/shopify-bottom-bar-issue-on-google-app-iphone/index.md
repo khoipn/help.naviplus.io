@@ -20,7 +20,7 @@ Questo problema si verifica solo nell'App Google ed **non è causato da Navi+**.
 Il problema si verifica solo quando:
 
 * Il sito web è in esecuzione su **Shopify**
-* C'è una **Bottom Bar** (Navi+ o qualsiasi altra app), o un **Floating Action Button (FAB)** come widget di chat, pulsanti di fedeltà, ecc.
+* C'è una **Bottom Bar** (Navi+ o qualsiasi altra app), o un **Floating Button (FAB)** come widget di chat, pulsanti di fedeltà, ecc.
 * L'utente apre il sito web **tramite l'App Google su iPhone** (di solito cercando e toccando il sito web)
 
 Il problema **non** si verifica quando si apre il sito web utilizzando:
@@ -54,13 +54,13 @@ Quando si verificano queste condizioni, l'App Google può calcolare erroneamente
 No.\
 Questo è un bug intrinseco dell'**App Google su iPhone**, e esiste da molti anni.
 
-Anche se Navi+ è disabilitato, altre app Shopify che visualizzano barre inferiori o FABs sperimentano ancora lo stesso problema all'interno dell'App Google.
+Anche se Navi+ è disabilitato, altre app Shopify che visualizzano barre inferiori o Floating Buttons sperimentano ancora lo stesso problema all'interno dell'App Google.
 
 ***
 
 ### 4. Prove che questo problema non può essere completamente risolto
 
-* Molte app Shopify che includono una barra inferiore o FAB sperimentano esattamente lo stesso problema.
+* Molte app Shopify che includono una barra inferiore o Floating Button sperimentano esattamente lo stesso problema.
 * Anche alcune funzionalità integrate di Shopify mostrano un comportamento simile all'interno dell'App Google.
 * Questo è un problema ben noto nella comunità degli sviluppatori, ma l'App Google non lo ha affrontato.
 * Il problema scompare non appena l'utente **tocca qualsiasi parte dello schermo** → l'App Google forza un nuovo rendering e ricalcola l'altezza corretta.

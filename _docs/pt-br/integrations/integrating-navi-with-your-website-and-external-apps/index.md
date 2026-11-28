@@ -42,15 +42,15 @@ O Navi+ também suporta que você defina as atribuições de classe e atributo (
 
 ### 4. Comunicação Entre Menus do Navi+
 
-A partir de um item de menu do Navi+, você pode chamar para abrir outro menu Slide do Navi+ usando a sintaxe: `open:NaviMenu.`
+A partir de um item de menu do Navi+, você pode chamar para abrir outro Hamburger Menu do Navi+ usando a sintaxe: `open:NaviMenu.`
 
 Com esta sintaxe, você pode expandir infinitamente os níveis de menu fazendo com que menus deslizantes chamem outros menus deslizantes.
 
-### 5. Abra um Menu Slide de qualquer lugar em seu site
+### 5. Abra um Hamburger Menu de qualquer lugar em seu site
 
 Com menus deslizantes, além de abri-los via itens de menu de outros menus do Navi+, você também pode acionar um menu deslizante do Navi+ chamando a função JavaScript: `naviman.openNaviMenu()`.
 
-Por exemplo: Crie um botão flutuante usando HTML e CSS, então atribua sua ação de clique para abrir um menu Slide do Navi+ – você terá instantaneamente um menu com aparência profissional.
+Por exemplo: Crie um botão flutuante usando HTML e CSS, então atribua sua ação de clique para abrir um Hamburger Menu do Navi+ – você terá instantaneamente um menu com aparência profissional.
 
 ### 6. Simular ações do usuário (clique, foco, rolagem, etc.)
 

@@ -3,9 +3,9 @@ description: '- Como usar?'
 lang: pt-br
 layout: default
 permalink: /pt-br/docs/usage/mega-menu-mobile/
-title: Mega Menu (mobile)
+title: Top Tab Bar
 ---
-# Mega Menu (mobile)
+# Top Tab Bar
 
 - [Como usar?](https://help.shopifas.com/manual/website/help.naviplus.io/usage/mega-menu-mobile/how-to-use.md "How to use?")
 - [Publicando no Shopify](https://help.shopifas.com/manual/website/help.naviplus.io/usage/mega-menu-mobile/publishing-on-shopify.md "Publishing on Shopify")

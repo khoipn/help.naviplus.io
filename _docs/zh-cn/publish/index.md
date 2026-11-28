@@ -16,7 +16,7 @@ title: 发布
 | # | 主题 | |
 |---|---|---|
 | 1 | 菜单类型和部署方法概述 | [发布概述](/docs/publish/publish-overview/) |
-| 2 | Sticky / FAB — 应用嵌入（Shopify）或 `<head>`（全局） | [发布 Sticky](/docs/publish/publish-sticky/) |
+| 2 | Sticky / Floating Button — 应用嵌入（Shopify）或 `<head>`（全局） | [发布 Sticky](/docs/publish/publish-sticky/) |
 | 3 | Slide 菜单 — 基于触发器的激活 | [发布 Slide](/docs/publish/publish-slide/) |
 | 4 | Section / Mega / Grid — 插入/替换和应用块 | [发布 Section](/docs/publish/publish-section/) |
 | 5 | 按设备和 URL 关键字过滤 | [发布过滤](/docs/publish/publish-filter/) |

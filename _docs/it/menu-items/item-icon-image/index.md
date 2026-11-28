@@ -24,7 +24,7 @@ Le icone sono simboli vettoriali dalla libreria integrata **Remixicon**. Sono ni
 
 ### Quando usare le icone
 
-- Elementi in una **Tab Bar** — le icone sono il modo standard per etichettare le schede.
+- Elementi in una **Bottom Tab Bar** — le icone sono il modo standard per etichettare le schede.
 - Quando vuoi un aspetto pulito e coerente.
 - Quando non hai immagini personalizzate pronte.
 
@@ -51,7 +51,7 @@ Usa la tua foto, logo o grafica invece di un'icona della libreria.
 
 ### Suggerimenti per le immagini
 
-- Usa immagini **quadrate (1:1)** per le icone della Tab Bar.
+- Usa immagini **quadrate (1:1)** per le icone della Bottom Tab Bar.
 - Usa immagini **in orizzontale** per gli elementi Big Image.
 - **PNG con sfondo trasparente** funziona meglio per loghi e simboli.
 - Mantieni la dimensione del file piccola — immagini pesanti rallentano il menu su mobile.

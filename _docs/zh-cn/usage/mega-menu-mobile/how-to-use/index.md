@@ -1,5 +1,5 @@
 ---
-description: '**移动 Mega 菜单** 在移动设备上并不像 Tabbar 或 Slide Menus 那样常见，因为 Mega 菜单的点击区域通常对用户的手指来说太小。然而，有时您可能希望通过在桌面和移动平台上使用 Mega 菜单来保持一致的体验。'
+description: '**Top Tab Bar** 在移动设备上并不像 Bottom Tab Bar 或 Hamburger Menus 那样常见，因为 Mega 菜单的点击区域通常对用户的手指来说太小。然而，有时您可能希望通过在桌面和移动平台上使用 Mega 菜单来保持一致的体验。'
 lang: zh-cn
 layout: default
 permalink: /zh-cn/docs/usage/mega-menu-mobile/how-to-use/
@@ -7,9 +7,9 @@ title: 如何使用？
 ---
 # 如何使用？
 
-**移动 Mega 菜单** 在移动设备上并不像 Tabbar 或 Slide Menus 那样常见，因为 Mega 菜单的点击区域通常对用户的手指来说太小。然而，有时您可能希望通过在桌面和移动平台上使用 Mega 菜单来保持一致的体验。
+**Top Tab Bar** 在移动设备上并不像 Bottom Tab Bar 或 Hamburger Menus 那样常见，因为 Mega 菜单的点击区域通常对用户的手指来说太小。然而，有时您可能希望通过在桌面和移动平台上使用 Mega 菜单来保持一致的体验。
 
-移动 Mega 菜单也有其优势：它们紧凑，位于标题下方，并且不会占用屏幕空间，因为它们浮动在屏幕上。作为一个部分菜单，它们会随着页面滚动。
+Top Tab Bar也有其优势：它们紧凑，位于标题下方，并且不会占用屏幕空间，因为它们浮动在屏幕上。作为一个部分菜单，它们会随着页面滚动。
 
 **主要优点：**
 
@@ -41,7 +41,7 @@ title: 如何使用？
 
 **菜单树** 是任何菜单中最重要的部分——它定义了结构。
 
-这是一个移动 Mega 菜单的菜单树示例：
+这是一个Top Tab Bar的菜单树示例：
 
 ```
 菜单

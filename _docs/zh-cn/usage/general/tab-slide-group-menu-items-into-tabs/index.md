@@ -101,11 +101,11 @@ title: 标签滑动 — 将菜单项分组到标签中
 
 标签滑动适用于 **所有 Navi+ 菜单类型**：
 
-* ✅ 标签栏
-* ✅ 滑动菜单
+* ✅ Bottom Tab Bar
+* ✅ Hamburger Menu
 * ✅ 大型菜单
-* ✅ FAB 菜单
-* ✅ 网格菜单
+* ✅ Floating Button 菜单
+* ✅ Category Grid
 
 它也适用于 **任何菜单级别** — 不仅仅是主菜单，还可以在子菜单中使用（级别 2，级别 3）。
 

@@ -25,9 +25,9 @@ Navi+は非常に高速です。非常に低いレイテンシ（約100ms）を�
 
 現在、Navi+はShopifyウェブサイトでの読み込み時に高い優先度を持っています。しかし、まだ一定の遅延があります。ここでこれらの問題を一つずつ解決していきます：
 
-#### スライドメニュー：読み込み効果を追加し、トリガーセレクタをロックする
+#### Hamburger Menu：読み込み効果を追加し、トリガーセレクタをロックする
 
-非常に簡単です：スライドメニューに使用しているCSSセレクタをNavi+アプリの埋め込みセクションに入力するだけです（下の画像を参照）。
+非常に簡単です：Hamburger Menuに使用しているCSSセレクタをNavi+アプリの埋め込みセクションに入力するだけです（下の画像を参照）。
 
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2FYlq4CLWLSuRLKnmYmBHj%2F1.1.png?alt=media&#x26;token=c806da22-bcf7-4bfe-b88c-b5e17d95803b" alt=""><figcaption></figcaption></figure>
 

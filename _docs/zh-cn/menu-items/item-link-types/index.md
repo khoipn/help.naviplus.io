@@ -85,7 +85,7 @@ https://brand.com/campaign@new
 
 | 动作 | 语法 |
 |---|---|
-| 打开 Navi+ 滑动菜单 | `open:NaviMenu(SF-XXXXXXXXXX)` |
+| 打开 Navi+ Hamburger Menu | `open:NaviMenu(SF-XXXXXXXXXX)` |
 | 点击 CSS 元素 | `open:clickTo(#cart-button)` |
 | 聚焦输入字段 | `open:focusTo(.search-input)` |
 | 打开主题搜索/购物车抽屉 | 使用帮助弹出窗口 → *打开面板* |

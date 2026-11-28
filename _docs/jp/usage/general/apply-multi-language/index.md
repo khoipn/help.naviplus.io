@@ -11,7 +11,7 @@ Navi+は、2つの部分で多言語を完全にサポートしています：
 
 **1) 正しい言語を自動的に表示するための構文を使用します。**
 
-例えば、あなたのウェブサイトに3つの言語（英語（デフォルト）、フランス語、ベトナム語）で表示されるNavi+ Tabbarがあると想像してください。フランス語のショートコードは`fr`、ベトナム語のショートコードは`vi`です。
+例えば、あなたのウェブサイトに3つの言語（英語（デフォルト）、フランス語、ベトナム語）で表示されるNavi+ Bottom Tab Barがあると想像してください。フランス語のショートコードは`fr`、ベトナム語のショートコードは`vi`です。
 
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2F6k6V0wCgNOrg7o30S7PT%2FHelp.MenuTree.1.1.2.png?alt=media&#x26;token=5eb3293f-9f55-4917-87e1-dacff684ca9e" alt=""><figcaption></figcaption></figure>
 
@@ -21,7 +21,7 @@ Navi+は、2つの部分で多言語を完全にサポートしています：
 Home <fr: Maison> <vi: Trang chủ>
 ```
 
-Tabbarが表示されると、Navi+は現在の言語を自動的にチェックします。
+Bottom Tab Barが表示されると、Navi+は現在の言語を自動的にチェックします。
 
 * デフォルトが英語の場合、**Home**が表示されます。
 * フランス語が選択されている場合、**Maison**が表示されます。

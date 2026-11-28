@@ -11,9 +11,9 @@ Navi+メニューは、メニュータイプ（`menu_kind`）によって自動�
 
 | グループ | メニュータイプ | 方法 |
 |---|---|---|
-| **スティッキー** | Tabbar, Mobile Header, FAB | アプリ埋め込み（Shopify）または `<head>` コード（グローバル）→ トグルを有効にする |
+| **スティッキー** | Bottom Tab Bar, Mobile Header, Floating Button | アプリ埋め込み（Shopify）または `<head>` コード（グローバル）→ トグルを有効にする |
 | **スライド** | コンテキストスライド | アプリ埋め込み / `<head>` → トグルを有効にする → トリガーを設定 |
-| **セクション** | Mobile Mega Menu, Mobile Grid, Desktop Mega Menu | 挿入/置換（CSSセレクタ）および/またはアプリブロック（Shopify） |
+| **セクション** | Top Tab Bar, Category Grid, Desktop Mega Menu | 挿入/置換（CSSセレクタ）および/またはアプリブロック（Shopify） |
 
 ---
 

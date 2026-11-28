@@ -45,8 +45,8 @@ Contact                     ← Level 1 (parent, no children)
 | 菜单类型 | 最大级别 |
 |---|:---:|
 | 移动网格 | 1（无嵌套） |
-| FAB | 2 |
-| Tab Bar, Mega Menu, Slide Menu, Desktop Mega Menu | 3 |
+| Floating Button | 2 |
+| Bottom Tab Bar, Mega Menu, Hamburger Menu, Desktop Mega Menu | 3 |
 
 > 如果您尝试超出限制进行缩进，编辑器将阻止并显示消息。
 

@@ -11,18 +11,18 @@ Navi+ 有两种发布模式——**粘性**和**部分**——WordPress 插件�
 
 | 菜单类型 | 模式 | 出现位置 |
 | --- | --- | --- |
-| Tab Bar | 粘性 | 锚定到视口，整个站点 |
-| FAB | 粘性 | 浮动按钮，整个站点 |
-| Slide Menu | 粘性 / 上下文 | 通过点击任何元素触发 |
-| Mega Menu (Desktop) | 部分 | 嵌入的位置 |
-| Mega Menu (Mobile) | 部分 | 嵌入的位置 |
-| Grid Menu | 部分 | 嵌入的位置 |
+| Bottom Tab Bar | 粘性 | 锚定到视口，整个站点 |
+| Floating Button | 粘性 | 浮动按钮，整个站点 |
+| Hamburger Menu | 粘性 / 上下文 | 通过点击任何元素触发 |
+| Desktop Mega Menu | 部分 | 嵌入的位置 |
+| Top Tab Bar | 部分 | 嵌入的位置 |
+| Category Grid | 部分 | 嵌入的位置 |
 
 请参阅 [发布概述]({{ site.baseurl }}/docs/publish/publish-overview/) 以获取完整的粘性与部分比较。
 
 ---
 
-## 粘性菜单 — Tab Bar, FAB, Slide
+## 粘性菜单 — Bottom Tab Bar, Floating Button, Slide
 
 安装插件并保存您的第一个菜单后，编辑器中标记为 **已发布** 的粘性菜单会自动在您网站的每个页面上呈现。
 

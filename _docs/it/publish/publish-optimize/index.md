@@ -7,7 +7,7 @@ title: Pubblica ottimizzazione — Velocità & UX
 ---
 # Pubblica Ottimizzazione — Velocità & UX
 
-Quando utilizzi **Insert/Replace** (menu Sezione) o **CSS Selector trigger** (Slide menu), il sito web ha bisogno di un breve momento per caricare Navi+. Durante quel tempo, l'elemento originale (il vecchio menu del tema) è ancora visibile — causando un **flash** o uno spostamento del layout.
+Quando utilizzi **Insert/Replace** (menu Sezione) o **CSS Selector trigger** (Hamburger Menu), il sito web ha bisogno di un breve momento per caricare Navi+. Durante quel tempo, l'elemento originale (il vecchio menu del tema) è ancora visibile — causando un **flash** o uno spostamento del layout.
 
 ---
 
@@ -15,9 +15,9 @@ Quando utilizzi **Insert/Replace** (menu Sezione) o **CSS Selector trigger** (Sl
 
 | Metodo | Necessita di ottimizzazione? |
 |---|---|
-| Sticky / FAB (App Embeds / `<head>`) | No — menu aggiunto al DOM, nulla sostituito |
-| Slide menu — Metodo 1 (apri dall'elemento Navi+) | No — il pulsante di attivazione è un elemento Navi+ |
-| **Slide menu — Metodo 2 (CSS Selector trigger)** | **Sì** — l'elemento di attivazione originale rimane visibile fino a quando Navi+ non si carica |
+| Sticky / Floating Button (App Embeds / `<head>`) | No — menu aggiunto al DOM, nulla sostituito |
+| Hamburger Menu — Metodo 1 (apri dall'elemento Navi+) | No — il pulsante di attivazione è un elemento Navi+ |
+| **Hamburger Menu — Metodo 2 (CSS Selector trigger)** | **Sì** — l'elemento di attivazione originale rimane visibile fino a quando Navi+ non si carica |
 | **Sezione — Sostituisci** | **Sì** — il menu originale viene mostrato per primo, poi viene sostituito da Navi+ |
 | Sezione — Inserisci Prima/Dopo | Non richiesto — due menu appaiono affiancati |
 
@@ -62,9 +62,9 @@ nav.header__inline-menu ul.list-menu::before {
 
 ---
 
-## Caso speciale: Slide menu con CSS Selector trigger
+## Caso speciale: Hamburger Menu con CSS Selector trigger
 
-Quando un Slide menu utilizza un CSS Selector trigger (Metodo 2), l'elemento di attivazione originale (ad es. il pulsante hamburger del tema) è ancora visibile e **funziona ancora** (apre il pannello laterale del tema) fino a quando Navi+ non si carica e sovrascrive l'evento.
+Quando un Hamburger Menu utilizza un CSS Selector trigger (Metodo 2), l'elemento di attivazione originale (ad es. il pulsante hamburger del tema) è ancora visibile e **funziona ancora** (apre il pannello laterale del tema) fino a quando Navi+ non si carica e sovrascrive l'evento.
 
 ### Soluzione A: Nascondere l'elemento originale, utilizzare l'elemento Navi+ come attivazione invece
 

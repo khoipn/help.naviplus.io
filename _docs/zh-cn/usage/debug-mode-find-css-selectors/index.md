@@ -27,8 +27,8 @@ title: 调试模式 - 查找 CSS 选择器
 
 然后，您可以将其粘贴到 **发布菜单** 设置中：
 
-* Mega Menu / Grid Menu：在目标 CSS 选择器之前、之后插入菜单或替换目标 CSS 选择器
-* Slide Menu：在点击或轻触目标 CSS 选择器时触发滑动菜单
+* Mega Menu / Category Grid：在目标 CSS 选择器之前、之后插入菜单或替换目标 CSS 选择器
+* Hamburger Menu：在点击或轻触目标 CSS 选择器时触发Hamburger Menu
 
 **快捷键 2.** 在选择器级别之间导航
 

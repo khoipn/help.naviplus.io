@@ -28,7 +28,7 @@ Aplica-se a todo movimento no menu (abrindo submenus, transições de itens, etc
 
 ## Estilo da Animação
 
-Controla como o menu aparece. Aplica-se apenas ao **Slide menu** e **Tabbar** — Mega Menu sempre usa Fade.
+Controla como o menu aparece. Aplica-se apenas ao **Hamburger Menu** e **Bottom Tab Bar** — Mega Menu sempre usa Fade.
 
 | Opção | Efeito |
 |---|---|
@@ -39,7 +39,7 @@ Controla como o menu aparece. Aplica-se apenas ao **Slide menu** e **Tabbar** �
 
 ## Efeito de Expansão
 
-Aplica-se apenas ao **Slide menu** — controla como os submenus se abrem.
+Aplica-se apenas ao **Hamburger Menu** — controla como os submenus se abrem.
 
 | Opção | Efeito |
 |---|---|

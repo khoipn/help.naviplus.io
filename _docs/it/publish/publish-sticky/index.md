@@ -1,13 +1,13 @@
 ---
-description: Pubblica menu Sticky (Tabbar, Mobile Header, FAB) in Navi+ — utilizzando App Embeds per Shopify o iniezione di script per siti Globali.
+description: Pubblica menu Sticky (Bottom Tab Bar, Mobile Header, Floating Button) in Navi+ — utilizzando App Embeds per Shopify o iniezione di script per siti Globali.
 lang: it
 layout: default
 permalink: /it/docs/publish/publish-sticky/
-title: Pubblica sticky — Tabbar & FAB
+title: Pubblica sticky — Bottom Tab Bar & Floating Button
 ---
-# Pubblica Sticky — Tabbar & FAB
+# Pubblica Sticky — Bottom Tab Bar & Floating Button
 
-Si applica a: **Tabbar**, **Mobile Header**, **FAB / Support bar**
+Si applica a: **Bottom Tab Bar**, **Mobile Header**, **Floating Button / Support bar**
 
 I menu sticky sono fluttuanti — appaiono sempre sullo schermo e non sono attaccati a una posizione DOM fissa. Il metodo di incorporamento è il più semplice: attiva a livello di sito tramite un singolo script.
 
@@ -65,8 +65,8 @@ Vedi [Filtro di Pubblicazione](/docs/publish/publish-filter/) per dettagli.
 | Menu | Restrizione |
 |---|---|
 | Mobile Header | Interruttore desktop disabilitato — solo mobile |
-| FAB / Support bar | Nessun selettore di posizione (FAB ha il proprio posizionamento nella scheda Impostazioni) |
-| Tabbar | Opzioni complete per mobile + desktop disponibili |
+| Floating Button / Support bar | Nessun selettore di posizione (Floating Button ha il proprio posizionamento nella scheda Impostazioni) |
+| Bottom Tab Bar | Opzioni complete per mobile + desktop disponibili |
 
 ---
 

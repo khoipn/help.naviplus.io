@@ -52,8 +52,8 @@ A IA constrói apenas o **esqueleto da estrutura** (itens, hierarquia, ícones).
 ## Descrições de exemplo
 
 - Loja de moda masculina: Início, Tops (Camisetas, Camisas, Jaquetas), Calças, Acessórios, Liquidação, Contato.
-- Tab bar de 5 itens para um app de entrega de comida: Início, Buscar, Carrinho, Pedidos, Conta.
-- Slide menu para um blog: Posts recentes, Categorias (Tecnologia, Viagem, Comida), Sobre, Contato.
+- Bottom Tab Bar de 5 itens para um app de entrega de comida: Início, Buscar, Carrinho, Pedidos, Conta.
+- Hamburger Menu para um blog: Posts recentes, Categorias (Tecnologia, Viagem, Comida), Sobre, Contato.
 - Mega menu para uma loja de eletrônicos com 4 grupos: Celulares, Laptops, Acessórios, Promoções — 4–5 subitens cada.
 
 ---

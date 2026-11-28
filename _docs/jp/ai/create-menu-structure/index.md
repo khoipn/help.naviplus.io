@@ -52,8 +52,8 @@ AI は**構造の骨組み**（項目、階層、アイコン）のみを構築�
 ## 説明の例
 
 - メンズファッションストア: Home, Tops（T-shirts, Shirts, Jackets）, Pants, Accessories, Sale, Contact。
-- フードデリバリーアプリ向けの 5 項目のタブバー: Home, Search, Cart, Orders, Account。
-- ブログ向けのスライドメニュー: Latest posts, Categories（Tech, Travel, Food）, About, Contact。
+- フードデリバリーアプリ向けの 5 項目のBottom Tab Bar: Home, Search, Cart, Orders, Account。
+- ブログ向けのHamburger Menu: Latest posts, Categories（Tech, Travel, Food）, About, Contact。
 - 電化製品ストア向けの 4 グループのメガメニュー: Phones, Laptops, Accessories, Promotions — 各グループにサブ項目 4〜5 個。
 
 ---

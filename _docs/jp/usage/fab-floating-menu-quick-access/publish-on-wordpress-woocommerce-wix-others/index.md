@@ -7,7 +7,7 @@ title: Squarespace / その他に公開
 ---
 # Squarespace / その他で公開
 
-> **WordPress をご利用ですか？** 下記の手動埋め込みの代わりに、専用の [Naviplus Menu Builder プラグイン]({{ site.baseurl }}/docs/usage/fab-floating-menu-quick-access/publish-on-wordpress/) をご使用ください — テーマの編集が不要で、FAB はエディタで公開されるとサイト全体に自動的にレンダリングされます。
+> **WordPress をご利用ですか？** 下記の手動埋め込みの代わりに、専用の [Naviplus Menu Builder プラグイン]({{ site.baseurl }}/docs/usage/fab-floating-menu-quick-access/publish-on-wordpress/) をご使用ください — テーマの編集が不要で、Floating Button はエディタで公開されるとサイト全体に自動的にレンダリングされます。
 
 > **Shopify をご利用ですか？** 専用の [Shopify アプリ](https://apps.shopify.com/pronavi-navigation-design) をインストールしてください — プラットフォームに最適化されており、組み込みの公開オプションが利用できます。
 
@@ -17,7 +17,7 @@ title: Squarespace / その他に公開
 
 ### 1. ウェブサイトにNavi+を埋め込む
 
-この実装方法は、Navi+が現在サポートしているすべてのメニュータイプに適しています。これには、Tabbar、Mega menu、Slide menu、FAB、Grid menuが含まれます。このコードは、すべてのメニューに対して一度だけ使用する必要があります。
+この実装方法は、Navi+が現在サポートしているすべてのメニュータイプに適しています。これには、Bottom Tab Bar、Mega menu、Hamburger Menu、Floating Button、Category Gridが含まれます。このコードは、すべてのメニューに対して一度だけ使用する必要があります。
 
 ```html
 <!-- Insert this code to the <head> of website. (c) naviplus.io -->

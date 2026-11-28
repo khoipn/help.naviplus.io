@@ -97,7 +97,7 @@ title: Shopifyでの公開
 
 <details><summary>Shopifyテーマにこのメニューをセクション/ブロックとして追加するガイド</summary>
 <p>以下は、ShopifyテーマにNavi+メニューをセクション/ブロックとして挿入するための詳細なガイドです。この方法では、標準のShopifyサポート方式でメニューを追加できますが、Navi+が提供する他の方法ほど柔軟ではありません。</p>
-<p>この方法は<strong>メガメニュー</strong>と<strong>グリッドメニュー</strong>に適用されます。<strong>タブバー</strong>、<strong>FAB</strong>、または<strong>スライドメニュー</strong>には<strong>適用されません</strong>。</p>
+<p>この方法は<strong>メガメニュー</strong>と<strong>Category Grid</strong>に適用されます。<strong>Bottom Tab Bar</strong>、<strong>Floating Button</strong>、または<strong>Hamburger Menu</strong>には<strong>適用されません</strong>。</p>
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2FcdnKqInMqe14B9NBOTqr%2FHelp.MenuTree.1.1.7.png?alt=media&#x26;token=dcac5183-9433-4a11-bf2e-6508101ab089" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2FF5RAjnmtKv4kXRhIMxaV%2FHelp.MenuTree.1.1.8.png?alt=media&#x26;token=8eb3748c-16c6-4508-aebe-781d00c2a8d0" alt=""><figcaption></figcaption></figure>

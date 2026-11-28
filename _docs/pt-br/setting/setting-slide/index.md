@@ -1,11 +1,11 @@
 ---
-description: Configure a direção do menu slide, largura, botão de fechar e comportamento do submenu de desktop no Navi+.
+description: Configure a direção do Hamburger Menu, largura, botão de fechar e comportamento do submenu de desktop no Navi+.
 lang: pt-br
 layout: default
 permalink: /pt-br/docs/setting/setting-slide/
-title: Configuração de Slide — Opções do Menu Slide
+title: Configuração de Slide — Opções do Hamburger Menu
 ---
-# Configuração de Slide — Opções do Menu Slide
+# Configuração de Slide — Opções do Hamburger Menu
 
 Essas configurações se aplicam **apenas aos Menus Slide** (Menu Contextual / Menu Hamburger).
 
@@ -60,7 +60,7 @@ Essas configurações se aplicam **apenas aos Menus Slide** (Menu Contextual / M
 
 **Configuração → Desktop → Direção do Submenu**
 
-Quando o menu Slide é exibido como uma barra lateral fixa no desktop, os submenus podem abrir em 4 direções:
+Quando o Hamburger Menu é exibido como uma barra lateral fixa no desktop, os submenus podem abrir em 4 direções:
 
 | Valor | Submenu abre em direção |
 |---|---|

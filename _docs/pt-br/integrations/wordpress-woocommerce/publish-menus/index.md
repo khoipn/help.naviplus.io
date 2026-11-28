@@ -11,18 +11,18 @@ Navi+ tem dois modos de publicação — **fixo** e **seção** — e o plugin d
 
 | Tipo de menu | Modo | Onde aparece |
 | --- | --- | --- |
-| Tab Bar | Fixo | Ancorado à viewport, em todo o site |
-| FAB | Fixo | Botão flutuante, em todo o site |
-| Slide Menu | Fixo / contextual | Acionado ao tocar em qualquer elemento |
-| Mega Menu (Desktop) | Seção | Na posição onde você o incorpora |
-| Mega Menu (Mobile) | Seção | Na posição onde você o incorpora |
-| Grid Menu | Seção | Na posição onde você o incorpora |
+| Bottom Tab Bar | Fixo | Ancorado à viewport, em todo o site |
+| Floating Button | Fixo | Botão flutuante, em todo o site |
+| Hamburger Menu | Fixo / contextual | Acionado ao tocar em qualquer elemento |
+| Desktop Mega Menu | Seção | Na posição onde você o incorpora |
+| Top Tab Bar | Seção | Na posição onde você o incorpora |
+| Category Grid | Seção | Na posição onde você o incorpora |
 
 Veja [Visão geral da publicação]({{ site.baseurl }}/docs/publish/publish-overview/) para a comparação completa entre fixo e seção.
 
 ---
 
-## Menus fixos — Tab Bar, FAB, Slide
+## Menus fixos — Bottom Tab Bar, Floating Button, Slide
 
 Com o plugin instalado e seu primeiro menu salvo, menus fixos marcados como **Publicado** no editor são renderizados automaticamente em cada página do seu site.
 

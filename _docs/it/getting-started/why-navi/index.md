@@ -1,5 +1,5 @@
 ---
-description: Scopri perché Navi+ è il menu builder senza codice per Shopify, WordPress e Wix. Crea Mega Menu, Tab Bar, FAB, Slide Menu e Grid Menu — senza sviluppatore, in pochi minuti.
+description: Scopri perché Navi+ è il menu builder senza codice per Shopify, WordPress e Wix. Crea Mega Menu, Bottom Tab Bar, Floating Button, Hamburger Menu e Category Grid — senza sviluppatore, in pochi minuti.
 lang: it
 layout: default
 permalink: /it/docs/getting-started/why-navi/
@@ -46,7 +46,7 @@ Un menu professionale non riguarda solo il "sembrare più bello". Deve soddisfar
 
 ### 1. Capace — e in grado di raccontare una storia
 
-Un menu professionale necessita di formati di presentazione sufficienti per adattarsi a ogni contesto: **Mega Menu** per desktop quando hai molte categorie, **Tab Bar** per mobile in modo che gli acquirenti navighino come se usassero un'app nativa, **Slide Menu** per un pannello hamburger pulito, **FAB** per azioni urgenti (chat, chiamata, prenotazione), **Grid Menu** per landing page visive.
+Un menu professionale necessita di formati di presentazione sufficienti per adattarsi a ogni contesto: **Mega Menu** per desktop quando hai molte categorie, **Bottom Tab Bar** per mobile in modo che gli acquirenti navighino come se usassero un'app nativa, **Hamburger Menu** per un pannello hamburger pulito, **Floating Button** per azioni urgenti (chat, chiamata, prenotazione), **Category Grid** per landing page visive.
 
 Ancora più importante, il menu deve **guidare il percorso d'acquisto** — non limitarsi a elencare le categorie, ma suggerire i pubblici di riferimento, i casi d'uso, le occasioni e i best-seller. Il menu dovrebbe essere un venditore silenzioso, non un indice dei contenuti.
 
@@ -66,7 +66,7 @@ Un menu professionale deve caricarsi abbastanza velocemente, funzionare su conne
 
 Questo è un fattore critico che quasi nessuno gestisce correttamente. Non puoi ottimizzare ciò che non puoi misurare — e i menu sono uno dei componenti più difficili da misurare accuratamente con gli strumenti standard.
 
-Google Analytics ti dice quante volte è stato cliccato un link, ma **non sa da dove proveniva quel clic** — era dal menu principale, un sottomenu di secondo livello, un banner all'interno di un mega menu, o una barra delle schede in basso? Non puoi confrontare: per lo stesso prodotto, quanti clic ottiene la posizione A rispetto alla posizione B?
+Google Analytics ti dice quante volte è stato cliccato un link, ma **non sa da dove proveniva quel clic** — era dal menu principale, un sottomenu di secondo livello, un banner all'interno di un mega menu, o una Bottom Tab Bar? Non puoi confrontare: per lo stesso prodotto, quanti clic ottiene la posizione A rispetto alla posizione B?
 
 Un menu professionale deve misurare due cose separatamente per ciascun elemento: **quante volte è stato mostrato** (impressioni) e **quante volte è stato cliccato**. Da lì, puoi confrontare posizioni, tipi di menu, varianti A/B — e sapere quali scelte generano davvero risultati nel tempo.
 
@@ -126,10 +126,10 @@ Le risorse di Navi+ vengono consegnate tramite **Cloudflare CDN** con un tempo d
 Non devi scegliere tra "questo menu o quello" — Navi+ te li dà tutti e cinque, e li combini secondo le tue esigenze:
 
 - **Mega Menu** — menu a tendina multi-colonna con immagini, banner e badge, progettato per il desktop quando hai molte categorie da presentare visivamente.
-- **Tab Bar** — una barra di navigazione inferiore fissa per mobile, che dà ai visitatori la sensazione di usare un'app nativa invece di un sito web.
-- **Slide Menu** — un pannello hamburger che scivola dal lato, pulito e familiare, con supporto per livelli di annidamento illimitati.
-- **FAB (Floating Action Button)** — un pulsante flottante per azioni urgenti come chat, chiamata telefonica, "torna su" o prenotazione.
-- **Grid Menu** — una griglia visiva di immagini per homepage, landing page o come alternativa visiva ai menu tradizionali.
+- **Bottom Tab Bar** — una barra di navigazione inferiore fissa per mobile, che dà ai visitatori la sensazione di usare un'app nativa invece di un sito web.
+- **Hamburger Menu** — un pannello hamburger che scivola dal lato, pulito e familiare, con supporto per livelli di annidamento illimitati.
+- **Floating Button (Floating Action Button)** — un pulsante flottante per azioni urgenti come chat, chiamata telefonica, "torna su" o prenotazione.
+- **Category Grid** — una griglia visiva di immagini per homepage, landing page o come alternativa visiva ai menu tradizionali.
 
 Tutto è progettato tramite un'**interfaccia drag-and-drop** — nessun codice, nessuno sviluppatore necessario.
 
@@ -186,7 +186,7 @@ Tutto configurabile senza codice — solo pochi tocchi nella dashboard.
 
 ### Completamente in tuo possesso — il menu è tuo
 
-Ogni modifica viene effettuata tramite la dashboard drag-and-drop di Navi+. Prossima stagione di saldi? Sostituisci il banner del mega menu in 2 minuti. Lancio di una nuova collezione? Aggiungila alla Tab Bar e pubblica immediatamente. Vuoi fare un test A/B con un layout diverso? Crea una seconda versione, misura i risultati, tieni il vincitore.
+Ogni modifica viene effettuata tramite la dashboard drag-and-drop di Navi+. Prossima stagione di saldi? Sostituisci il banner del mega menu in 2 minuti. Lancio di una nuova collezione? Aggiungila alla Bottom Tab Bar e pubblica immediatamente. Vuoi fare un test A/B con un layout diverso? Crea una seconda versione, misura i risultati, tieni il vincitore.
 
 Nessun deploy. Nessuna attesa di uno sviluppatore. Nessun rischio di rompere il tema.
 

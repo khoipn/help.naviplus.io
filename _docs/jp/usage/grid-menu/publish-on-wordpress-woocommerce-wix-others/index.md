@@ -7,7 +7,7 @@ title: Squarespace / その他での公開
 ---
 # Squarespace / その他で公開
 
-> **WordPress をご利用ですか？** 下記の手動埋め込みの代わりに、専用の [Naviplus Menu Builder プラグイン]({{ site.baseurl }}/docs/usage/grid-menu/publish-on-wordpress/) をご使用ください — テーマの編集が不要で、グリッドメニューはショートコードまたは Gutenberg ブロックで配置できます。
+> **WordPress をご利用ですか？** 下記の手動埋め込みの代わりに、専用の [Naviplus Menu Builder プラグイン]({{ site.baseurl }}/docs/usage/grid-menu/publish-on-wordpress/) をご使用ください — テーマの編集が不要で、Category Gridはショートコードまたは Gutenberg ブロックで配置できます。
 
 > **Shopify をご利用ですか？** 専用の [Shopify アプリ](https://apps.shopify.com/pronavi-navigation-design) をインストールしてください — プラットフォームに最適化されており、組み込みの公開オプションが利用できます。
 
@@ -17,7 +17,7 @@ title: Squarespace / その他での公開
 
 ### 1. ウェブサイトにNavi+を埋め込む
 
-この実装方法は、Navi+が現在サポートしているすべてのメニュータイプに適しています。これには、Tabbar、Mega menu、Slide menu、FAB、およびGrid menuが含まれます。このコードは、すべてのメニューに対して一度だけ使用する必要があります。
+この実装方法は、Navi+が現在サポートしているすべてのメニュータイプに適しています。これには、Bottom Tab Bar、Mega menu、Hamburger Menu、Floating Button、およびCategory Gridが含まれます。このコードは、すべてのメニューに対して一度だけ使用する必要があります。
 
 ```html
 <!-- Insert this code to the <head> of website. (c) naviplus.io -->
@@ -81,8 +81,8 @@ CSSセレクタは、ウェブページ上の特定のHTML要素をターゲッ�
 
 <details><summary>オプション1：前に挿入</summary>
 <p>Navi+メニューを選択した要素の<strong>前</strong>に即座に挿入します。</p>
-<p><strong>例：</strong> CSSセレクタ <code>main</code> → グリッドメニューがページのメインコンテンツエリアの上に表示され、完全なセクションとして表示されます。</p>
-<p>これは、非Shopifyプラットフォームでのグリッドメニューの最も一般的な設定です。</p>
+<p><strong>例：</strong> CSSセレクタ <code>main</code> → Category Gridがページのメインコンテンツエリアの上に表示され、完全なセクションとして表示されます。</p>
+<p>これは、非ShopifyプラットフォームでのCategory Gridの最も一般的な設定です。</p>
 <p>このオプションの一般的なCSSセレクタ：</p>
 <ul>
 <li><code>main</code> — ほとんどのプラットフォームで機能します（Webflow、Magento、カスタムサイト）</li>
@@ -94,7 +94,7 @@ CSSセレクタは、ウェブページ上の特定のHTML要素をターゲッ�
 
 <details><summary>オプション2：後に挿入</summary>
 <p>Navi+メニューを選択した要素の<strong>後</strong>に即座に挿入します。</p>
-<p><strong>例：</strong> CSSセレクタ <code>header</code> → グリッドメニューがヘッダーのすぐ下に表示されます。</p>
+<p><strong>例：</strong> CSSセレクタ <code>header</code> → Category Gridがヘッダーのすぐ下に表示されます。</p>
 <p>このオプションの一般的なCSSセレクタ：</p>
 <ul>
 <li><code>header</code> — ほとんどのプラットフォームで機能します</li>
@@ -106,7 +106,7 @@ CSSセレクタは、ウェブページ上の特定のHTML要素をターゲッ�
 
 <details><summary>オプション3：置き換え</summary>
 <p>選択した要素を完全にNavi+メニューで置き換えます。元の要素は非表示になり、Navi+がその場所を取ります。</p>
-<p>ほとんどのプラットフォームには組み込みのグリッドメニューがないため、置き換えモードはこのメニュータイプにはほとんど適用されません。前に挿入<code>main</code>が推奨されるアプローチです。</p>
+<p>ほとんどのプラットフォームには組み込みのCategory Gridがないため、置き換えモードはこのメニュータイプにはほとんど適用されません。前に挿入<code>main</code>が推奨されるアプローチです。</p>
 <p>プラットフォームに置き換えたいグリッドスタイルのナビゲーション要素がある場合は、<a href="/docs/usage/debug-mode-find-css-selectors/">デバッグモード</a>または<a href="/docs/usage/general/find-css-selector/">ブラウザDevTools</a>を使用してそのCSSセレクタを見つけてください。</p>
 </details>
 
@@ -125,7 +125,7 @@ CSSセレクタがモバイル、デスクトップ、または両方に適用�
 - `main(M)` — モバイルのみで挿入
 - `main` — 両方のプラットフォームで挿入
 
-これは、グリッドメニューを特定のデバイスにのみ表示したい場合や、モバイルとデスクトップで異なる配置が必要な場合に便利です。
+これは、Category Gridを特定のデバイスにのみ表示したい場合や、モバイルとデスクトップで異なる配置が必要な場合に便利です。
 
 ***
 

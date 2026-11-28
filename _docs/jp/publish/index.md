@@ -16,8 +16,8 @@ title: 公開
 | # | トピック | |
 |---|---|---|
 | 1 | メニュータイプと展開方法の概要 | [公開の概要](/docs/publish/publish-overview/) |
-| 2 | スティッキー / FAB — アプリ埋め込み (Shopify) または `<head>` (グローバル) | [公開スティッキー](/docs/publish/publish-sticky/) |
-| 3 | スライドメニュー — トリガーベースのアクティベーション | [公開スライド](/docs/publish/publish-slide/) |
+| 2 | スティッキー / Floating Button — アプリ埋め込み (Shopify) または `<head>` (グローバル) | [公開スティッキー](/docs/publish/publish-sticky/) |
+| 3 | Hamburger Menu — トリガーベースのアクティベーション | [公開スライド](/docs/publish/publish-slide/) |
 | 4 | セクション / メガ / グリッド — 挿入/置換とアプリブロック | [公開セクション](/docs/publish/publish-section/) |
 | 5 | デバイスとURLキーワードによるフィルタリング | [公開フィルタ](/docs/publish/publish-filter/) |
 | 6 | 公開後の速度とUXの最適化 | [公開最適化](/docs/publish/publish-optimize/) |

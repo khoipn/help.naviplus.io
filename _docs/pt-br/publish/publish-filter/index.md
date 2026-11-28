@@ -48,7 +48,7 @@ Configurado separadamente para móvel e desktop.
 
 ---
 
-### Posição da tela (Fixo / Tabbar apenas)
+### Posição da tela (Fixo / Bottom Tab Bar apenas)
 
 Escolha uma posição a partir de um seletor de botão de rádio com ilustrações visuais.
 

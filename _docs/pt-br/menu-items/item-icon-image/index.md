@@ -24,7 +24,7 @@ Os ícones são símbolos vetoriais da biblioteca integrada **Remixicon**. Eles 
 
 ### Quando usar ícones
 
-- Itens em uma **Tab Bar** — ícones são a maneira padrão de rotular abas.
+- Itens em uma **Bottom Tab Bar** — ícones são a maneira padrão de rotular abas.
 - Quando você quer uma aparência limpa e consistente.
 - Quando você não tem imagens personalizadas prontas.
 
@@ -51,7 +51,7 @@ Use sua própria foto, logotipo ou gráfico em vez de um ícone da biblioteca.
 
 ### Dicas de imagem
 
-- Use imagens **quadradas (1:1)** para ícones da Tab Bar.
+- Use imagens **quadradas (1:1)** para ícones da Bottom Tab Bar.
 - Use imagens **paisagem** para itens de Imagem Grande.
 - **PNG com fundo transparente** funciona melhor para logotipos e símbolos.
 - Mantenha o tamanho do arquivo pequeno — imagens pesadas desaceleram o menu em dispositivos móveis.

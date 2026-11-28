@@ -36,7 +36,7 @@ WordPress 管理画面で、次に進みます:
 
 ## 3. レイアウトをデザインする
 
-エディター内で、メニュータイプ (Tab Bar, Slide / hamburger, Mega Menu, Grid, FAB) を選択し、レイアウトをデザインします。エディタードキュメント:
+エディター内で、メニュータイプ (Bottom Tab Bar, Hamburger Menu, Mega Menu, Grid, Floating Button) を選択し、レイアウトをデザインします。エディタードキュメント:
 
 - [メニュータイプの概要]({{ site.baseurl }}/docs/usage/explore-common-menus/)
 - [メニューアイテム — アイテム、リンク、アイコン、バッジ]({{ site.baseurl }}/docs/menu-items/item-overview/)
@@ -48,7 +48,7 @@ WordPress 管理画面で、次に進みます:
 
 ## 4. 接続を確認する
 
-サイトのフロントエンドを開きます。エディターで **公開** とマークした固定メニュー (Tab Bar, FAB) は、サイト全体に自動的に表示されます。
+サイトのフロントエンドを開きます。エディターで **公開** とマークした固定メニュー (Bottom Tab Bar, Floating Button) は、サイト全体に自動的に表示されます。
 
 ランタイムが読み込まれていることを確認するには、次のいずれかを使用します:
 
@@ -59,4 +59,4 @@ WordPress 管理画面で、次に進みます:
 
 ## 次のステップ
 
-特定のページに配置された Mega Menu と Grid Menu については、**[メニューを公開する]({{ site.baseurl }}/docs/integrations/wordpress-woocommerce/publish-menus/)** を参照し、`[naviwp]` ショートコードと Gutenberg ブロックを確認してください。
+特定のページに配置された Mega Menu と Category Grid については、**[メニューを公開する]({{ site.baseurl }}/docs/integrations/wordpress-woocommerce/publish-menus/)** を参照し、`[naviwp]` ショートコードと Gutenberg ブロックを確認してください。

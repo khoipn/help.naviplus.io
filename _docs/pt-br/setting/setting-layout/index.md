@@ -21,7 +21,7 @@ Controla o espaçamento externo e interno do **container de menu inteiro** — d
 | **Preenchimento Superior / Direita / Inferior / Esquerda (px)** | Espaço dentro do container do menu, antes que os itens sejam exibidos |
 
 **Quando usar:**
-- Empurre um Tabbar acima da barra de navegação do navegador no iOS: `Margem Inferior = 34`
+- Empurre um Bottom Tab Bar acima da barra de navegação do navegador no iOS: `Margem Inferior = 34`
 - Adicione espaço entre um Mega Menu e o cabeçalho: `Margem Superior = 8`
 
 ---
@@ -44,7 +44,7 @@ Valores de referência comuns: cabeçalhos de tema geralmente são `1000–9999`
 
 ## Largura do Submenu
 
-Aplica-se a submenus suspensos (Tabbar, Mega Menu de coluna única).
+Aplica-se a submenus suspensos (Bottom Tab Bar, Mega Menu de coluna única).
 
 | Campo | Descrição | Padrão |
 |---|---|---|

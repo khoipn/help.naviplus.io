@@ -1,5 +1,5 @@
 ---
-description: '**I Mega Menu Mobile** non sono così comuni sui dispositivi mobili come il Tabbar o i Slide Menus, perché l''area di tocco di un Mega Menu è spesso troppo piccola per le dita degli utenti. Tuttavia...'
+description: '**I Mega Menu Mobile** non sono così comuni sui dispositivi mobili come il Bottom Tab Bar o i Hamburger Menus, perché l''area di tocco di un Mega Menu è spesso troppo piccola per le dita degli utenti. Tuttavia...'
 lang: it
 layout: default
 permalink: /it/docs/usage/mega-menu-mobile/how-to-use/
@@ -7,7 +7,7 @@ title: Come usare?
 ---
 # Come usare?
 
-**I Mega Menu Mobile** non sono così comuni sui dispositivi mobili come il Tabbar o i Slide Menus, perché l'area di tocco di un Mega Menu è spesso troppo piccola per le dita degli utenti. Tuttavia, a volte potresti voler mantenere un'esperienza coerente tra desktop e mobile utilizzando un Mega Menu su entrambe le piattaforme.
+**I Mega Menu Mobile** non sono così comuni sui dispositivi mobili come il Bottom Tab Bar o i Hamburger Menus, perché l'area di tocco di un Mega Menu è spesso troppo piccola per le dita degli utenti. Tuttavia, a volte potresti voler mantenere un'esperienza coerente tra desktop e mobile utilizzando un Mega Menu su entrambe le piattaforme.
 
 I Mega Menu Mobile hanno anche vantaggi: sono compatti, posizionati sotto l'intestazione e non occupano spazio sullo schermo poiché fluttuano sullo schermo. Come menu di sezione, scorrono insieme alla pagina.
 
@@ -41,7 +41,7 @@ I Mega Menu Mobile hanno anche vantaggi: sono compatti, posizionati sotto l'inte
 
 L'**albero del menu** è la parte più importante di qualsiasi menu: definisce la struttura.
 
-Ecco un esempio di un albero del menu di un mega menu mobile:
+Ecco un esempio di un albero del menu di una Top Tab Bar:
 
 ```
 Menu

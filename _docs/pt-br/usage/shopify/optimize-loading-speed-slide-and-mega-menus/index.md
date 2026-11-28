@@ -25,9 +25,9 @@ Isso significa que, se você estiver usando vários aplicativos, o Navi+ pode à
 
 Atualmente, o Navi+ tem alta prioridade ao carregar em sites Shopify. No entanto, ainda há um certo atraso. Vamos abordar esses problemas um por um aqui:
 
-#### Slide Menu: Adicione um efeito de carregamento e bloqueie o seletor do gatilho
+#### Hamburger Menu: Adicione um efeito de carregamento e bloqueie o seletor do gatilho
 
-Muito simples: basta inserir o seletor CSS que você usa para o Slide Menu na seção de incorporação do aplicativo Navi+ (veja a imagem abaixo).
+Muito simples: basta inserir o seletor CSS que você usa para o Hamburger Menu na seção de incorporação do aplicativo Navi+ (veja a imagem abaixo).
 
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2FYlq4CLWLSuRLKnmYmBHj%2F1.1.png?alt=media&#x26;token=c806da22-bcf7-4bfe-b88c-b5e17d95803b" alt=""><figcaption></figcaption></figure>
 

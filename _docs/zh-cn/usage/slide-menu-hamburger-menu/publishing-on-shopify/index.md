@@ -42,22 +42,22 @@ title: 在 Shopify 上发布
 
 **方法 1：使用语法 open:NaviMenu 从另一个 Navi+ 菜单项打开此菜单**
 
-此方法允许您在用户点击或轻触来自另一个 Navi+ 菜单的菜单项时打开滑动菜单（例如：在选项卡栏、屏幕右下角的 FAB 或大菜单上）。此方法的主要目的：
+此方法允许您在用户点击或轻触来自另一个 Navi+ 菜单的菜单项时打开Hamburger Menu（例如：在选项卡栏、屏幕右下角的 Floating Button 或大菜单上）。此方法的主要目的：
 
-<details><summary>目的 1：通过在滑动菜单中显示完整网站地图来改善可见性和用户体验，同时保持易于访问。</summary>
-<p>滑动菜单非常适合展示您的完整网站地图，因为它具有较大的空间和灵活的布局，非常适合展示整个产品目录、关键页面的链接、博客、支持工具等。然而，滑动菜单通常默认情况下可见性较低。为了提高可发现性，您可以使用另一个 Navi+ 菜单（例如选项卡栏）来展示您最重要和最具识别性的链接，并放置一个突出显示的菜单项来触发滑动菜单。这确保了滑动菜单的更好可见性和用户参与度。</p>
+<details><summary>目的 1：通过在Hamburger Menu中显示完整网站地图来改善可见性和用户体验，同时保持易于访问。</summary>
+<p>Hamburger Menu非常适合展示您的完整网站地图，因为它具有较大的空间和灵活的布局，非常适合展示整个产品目录、关键页面的链接、博客、支持工具等。然而，Hamburger Menu通常默认情况下可见性较低。为了提高可发现性，您可以使用另一个 Navi+ 菜单（例如选项卡栏）来展示您最重要和最具识别性的链接，并放置一个突出显示的菜单项来触发Hamburger Menu。这确保了Hamburger Menu的更好可见性和用户参与度。</p>
 </details>
 
 <details><summary>目的 2：<strong>无限菜单深度与大型灵活菜单结构（仅限 Navi+）</strong></summary>
-<p>您可以打开另一个具有三个级别和多种信息展示方式的滑动菜单，而不是在点击菜单项时显示一个空间有限的弹出窗口。这可以为其他菜单项重复——甚至为同一个滑动菜单——使您能够为您的 Navi+ 菜单创建几乎无限的深度。</p>
+<p>您可以打开另一个具有三个级别和多种信息展示方式的Hamburger Menu，而不是在点击菜单项时显示一个空间有限的弹出窗口。这可以为其他菜单项重复——甚至为同一个Hamburger Menu——使您能够为您的 Navi+ 菜单创建几乎无限的深度。</p>
 </details>
 
 **方法 2：当点击或轻触 UI 元素（由 CSS 选择器定义，例如 #id_of_element 或 .class_name）时，将显示此菜单。**
 
-这可以说是使用滑动菜单的最佳和最常用的方法。\在本指南中，我们将重点介绍替换网站的默认汉堡菜单。\您还可以通过查找和使用其他 CSS 选择器来创造性地应用此方法以触发菜单。
+这可以说是使用Hamburger Menu的最佳和最常用的方法。\在本指南中，我们将重点介绍替换网站的默认汉堡菜单。\您还可以通过查找和使用其他 CSS 选择器来创造性地应用此方法以触发菜单。
 
-<details><summary>如何用 Navi+ 滑动菜单替换您网站的默认汉堡菜单（<strong>热门指南）？</strong></summary>
-<p>在大多数 Shopify 网站上，默认汉堡菜单是通过响应式设计从桌面版本生成的。因此，它通常非常简单，深度较浅，并且缺乏对图标、图像或高级布局的支持。用 Navi+ 滑动菜单替换它是一个常见且实用的选择，以利用 Navi+ 的高级功能。</p>
+<details><summary>如何用 Navi+ Hamburger Menu替换您网站的默认汉堡菜单（<strong>热门指南）？</strong></summary>
+<p>在大多数 Shopify 网站上，默认汉堡菜单是通过响应式设计从桌面版本生成的。因此，它通常非常简单，深度较浅，并且缺乏对图标、图像或高级布局的支持。用 Navi+ Hamburger Menu替换它是一个常见且实用的选择，以利用 Navi+ 的高级功能。</p>
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2FIB9UqVXh9bL1z4AuHAQj%2FHelp.MenuTree.1.1.4.png?alt=media&#x26;token=1bef8174-8a59-4765-b2ea-e669c1d12fd6" alt=""><figcaption></figcaption></figure>
 
 <p>要做到这一点，只需识别您网站汉堡菜单图标的 CSS 选择器并将其输入到文本框中。我们已经为您找到了一些最流行主题的 CSS 选择器，列在下面。</p>
@@ -95,9 +95,9 @@ title: 在 Shopify 上发布
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2FLRuBf54qvUapZFUBiB6Z%2FHelp.MenuTree.1.4.9.png?alt=media&#x26;token=c885d99d-6566-4eb2-a780-6c75be5853b4" alt=""><figcaption></figcaption></figure>
 </details>
 
-#### 2.3. 重要！优化滑动菜单速度，添加加载效果，并防止重复菜单
+#### 2.3. 重要！优化Hamburger Menu速度，添加加载效果，并防止重复菜单
 
-这不是您需要立即修复的事情，但从长远来看，它对 Navi+ 创建的滑动菜单体验很重要。在 Navi+ 完全替换旧的滑动菜单之前，主题的原始菜单仍然处于活动状态。在短暂的时刻——大约半秒钟——如果用户加载菜单并快速点击汉堡按钮（这种情况很少见，但仍然可能），旧主题菜单可能会出现并导致视觉故障。
+这不是您需要立即修复的事情，但从长远来看，它对 Navi+ 创建的Hamburger Menu体验很重要。在 Navi+ 完全替换旧的Hamburger Menu之前，主题的原始菜单仍然处于活动状态。在短暂的时刻——大约半秒钟——如果用户加载菜单并快速点击汉堡按钮（这种情况很少见，但仍然可能），旧主题菜单可能会出现并导致视觉故障。
 
 <details><summary>Navi+ 提供了一个简单的解决方案来优化用户体验和速度，如下步骤</summary>
 <p><strong>为什么您需要这样做？难道 Navi+ 还不够快吗？</strong></p>
@@ -112,8 +112,8 @@ title: 在 Shopify 上发布
 <hr />
 <h4>我的解决方案是什么？</h4>
 <p>目前，Navi+ 在 Shopify 网站上的加载优先级很高。然而，仍然存在一定的延迟。我们将在这里逐一解决这些问题：</p>
-<p><strong>滑动菜单：添加加载效果并锁定触发选择器</strong></p>
-<p>非常简单：只需将您用于滑动菜单的 CSS 选择器输入到 Navi+ 应用的嵌入部分（见下图）。</p>
+<p><strong>Hamburger Menu：添加加载效果并锁定触发选择器</strong></p>
+<p>非常简单：只需将您用于Hamburger Menu的 CSS 选择器输入到 Navi+ 应用的嵌入部分（见下图）。</p>
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2FYlq4CLWLSuRLKnmYmBHj%2F1.1.png?alt=media&#x26;token=c806da22-bcf7-4bfe-b88c-b5e17d95803b" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2FEIocXFLDBcobQR68F7QI%2F1.2.png?alt=media&#x26;token=f7fc10da-d538-4e33-aa46-55b40223f417" alt=""><figcaption></figcaption></figure>

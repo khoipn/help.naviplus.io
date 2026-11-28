@@ -16,7 +16,7 @@ La **sezione Pubblica** controlla come appare il tuo menu sul tuo sito web live:
 | # | Argomento | |
 |---|---|---|
 | 1 | Panoramica dei tipi di menu e dei metodi di distribuzione | [Panoramica Pubblica](/docs/publish/publish-overview/) |
-| 2 | Sticky / FAB — App Embeds (Shopify) o `<head>` (Globale) | [Pubblica Sticky](/docs/publish/publish-sticky/) |
+| 2 | Sticky / Floating Button — App Embeds (Shopify) o `<head>` (Globale) | [Pubblica Sticky](/docs/publish/publish-sticky/) |
 | 3 | Menu a scorrimento — attivazione basata su trigger | [Pubblica Slide](/docs/publish/publish-slide/) |
 | 4 | Sezione / Mega / Griglia — Inserisci/Sostituisci e Blocco App | [Pubblica Sezione](/docs/publish/publish-section/) |
 | 5 | Filtra per dispositivo e parola chiave URL | [Pubblica Filtro](/docs/publish/publish-filter/) |

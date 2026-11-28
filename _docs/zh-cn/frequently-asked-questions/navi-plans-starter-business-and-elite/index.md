@@ -7,7 +7,7 @@ title: 计划与定价比较
 ---
 # 计划与定价比较
 
-所有计划包括每种菜单类型 — Tab Bar、Mega Menu、Slide Menu、Grid Menu 和 FAB。
+所有计划包括每种菜单类型 — Bottom Tab Bar、Mega Menu、Hamburger Menu、Category Grid 和 Floating Button。
 
 <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin:1.75rem 0">
 
@@ -74,7 +74,7 @@ title: 计划与定价比较
 ## Starter — 免费
 
 - 终身使用 — $0/月，无需信用卡
-- 1 个 Navi+ 菜单（任何类型：Tab Bar、Mega Menu、Slide Menu、Grid、FAB）
+- 1 个 Navi+ 菜单（任何类型：Bottom Tab Bar、Mega Menu、Hamburger Menu、Grid、Floating Button）
 - 最多 50,000 次 Navi+ 浏览
 - 数据分析可用 30 天
 - 基础设施 SLA 99.00%

@@ -11,9 +11,9 @@ I menu di Navi+ sono divisi in 3 gruppi di distribuzione, determinati automatica
 
 | Gruppo | Tipi di menu | Metodo |
 |---|---|---|
-| **Sticky** | Tabbar, Mobile Header, FAB | App Embeds (Shopify) o `<head>` codice (Globale) → attiva toggle |
+| **Sticky** | Bottom Tab Bar, Mobile Header, Floating Button | App Embeds (Shopify) o `<head>` codice (Globale) → attiva toggle |
 | **Slide** | Context Slide | App Embeds / `<head>` → attiva toggle → configura trigger |
-| **Section** | Mobile Mega Menu, Mobile Grid, Desktop Mega Menu | Inserisci/Sostituisci (CSS Selector) e/o App Block (Shopify) |
+| **Section** | Top Tab Bar, Category Grid, Desktop Mega Menu | Inserisci/Sostituisci (CSS Selector) e/o App Block (Shopify) |
 
 ---
 

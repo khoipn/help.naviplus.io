@@ -27,8 +27,8 @@ Por favor, preste atenção aos atalhos de teclado abaixo para trabalhar de form
 
 Você pode então colá-lo nas configurações do **Menu de Publicação** para:
 
-* Mega Menu / Grid Menu: para inserir o menu antes, depois ou substituir o seletor CSS de destino
-* Slide Menu: para acionar o slide menu quando o seletor CSS de destino for clicado ou tocado
+* Mega Menu / Category Grid: para inserir o menu antes, depois ou substituir o seletor CSS de destino
+* Hamburger Menu: para acionar o Hamburger Menu quando o seletor CSS de destino for clicado ou tocado
 
 **Atalho 2.** Navegando entre níveis de seletores
 

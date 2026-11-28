@@ -9,4 +9,4 @@ title: Shopify Inbox
 
 Syntax: **open:Inbox**
 
-Shopify Inboxのチャットボックスを開き、デフォルトのフロートボタン（FAB）を隠してスペースを節約します。
+Shopify Inboxのチャットボックスを開き、デフォルトのフロートボタン（Floating Button）を隠してスペースを節約します。

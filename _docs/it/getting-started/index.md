@@ -19,10 +19,10 @@ Scegli tra cinque potenti tipi di menu per soddisfare le tue esigenze:
 
 | Tipo di Menu       | Ideale per                                       |
 | ------------------- | ------------------------------------------------ |
-| **Tab Bar**         | Navigazione mobile-first, sembra un'app nativa   |
+| **Bottom Tab Bar**         | Navigazione mobile-first, sembra un'app nativa   |
 | **Mega Menu**       | Dropdown ricchi con immagini, colonne e link     |
-| **Slide Menu**      | Menu hamburger fluidi con supporto multi-livello |
-| **Grid Menu**       | Navigazione visiva delle categorie — ottimo per l'e-commerce |
+| **Hamburger Menu**      | Menu hamburger fluidi con supporto multi-livello |
+| **Category Grid**       | Navigazione visiva delle categorie — ottimo per l'e-commerce |
 | **Floating Button** | Azioni di accesso rapido sempre a portata di mano |
 
 ## Funziona con la tua piattaforma

@@ -119,16 +119,16 @@ title: 设置可见性规则
 
 **方法:** 通过 Shopify Flow/Customer Segment 标记 VIP 客户组（Segment → Flow "Customer enters segment" → 应用标签）。在项上点击 **Setup the Visibility rules** → 启用 **Customer tag** = `vip`。
 
-### 4. 为 VIP 客户提供高级 Tab Bar（菜单级别）
+### 4. 为 VIP 客户提供高级 Bottom Tab Bar（菜单级别）
 
 您的店铺希望 VIP 客户有不同的导航体验 — 深色背景、闪耀效果、高级感觉 — 而不是与所有人共享标准界面。
 
-**方法:** 建立一个高级深色模板的单独 Tab Bar，发布到您店铺默认使用的同一 Tab Bar 位置。进入 **Setting → Visibility Rules**，启用 **Customer tag** = `vip`（如示例 3 通过 Shopify Flow/Customer Segment 标记）。结果：VIP 标记的客户看到高级 Tab Bar；普通客户仍看到您的标准 Tab Bar。*(Mobile Menu 使用相同方法。)*
+**方法:** 建立一个高级深色模板的单独 Bottom Tab Bar，发布到您店铺默认使用的同一 Bottom Tab Bar 位置。进入 **Setting → Visibility Rules**，启用 **Customer tag** = `vip`（如示例 3 通过 Shopify Flow/Customer Segment 标记）。结果：VIP 标记的客户看到高级 Bottom Tab Bar；普通客户仍看到您的标准 Bottom Tab Bar。*(Mobile Menu 使用相同方法。)*
 
-### 5. 当客户添加第一个商品时 FAB 促进加购（菜单级别）
+### 5. 当客户添加第一个商品时 Floating Button 促进加购（菜单级别）
 
-客户刚添加了第一个产品到购物车 — 关键时刻 — 您想要一个浮动按钮（FAB）显示促销信息来促进他们更快结账（如"多买可获免运费"、赠品等），而不是 FAB 一直显示从一开始就搞乱视图。
+客户刚添加了第一个产品到购物车 — 关键时刻 — 您想要一个浮动按钮（Floating Button）显示促销信息来促进他们更快结账（如"多买可获免运费"、赠品等），而不是 Floating Button 一直显示从一开始就搞乱视图。
 
-**方法:** 建立一个包含促销内容的 FAB（Floating Button）。进入 **Setting → Visibility Rules**，启用 **Cart contents** = `1`（仅在购物车有 1+ 个产品时显示）。结果：FAB 保持隐藏，直到客户将第一个产品添加到购物车。*注：条件仅检查购物车中的产品数量，不检查订单价值 — "50 元免运费"是您在 FAB 内自己编写的营销文案，不是按价格计算的可见性规则。*
+**方法:** 建立一个包含促销内容的 Floating Button（FAB）。进入 **Setting → Visibility Rules**，启用 **Cart contents** = `1`（仅在购物车有 1+ 个产品时显示）。结果：Floating Button 保持隐藏，直到客户将第一个产品添加到购物车。*注：条件仅检查购物车中的产品数量，不检查订单价值 — "50 元免运费"是您在 Floating Button 内自己编写的营销文案，不是按价格计算的可见性规则。*
 
 ---

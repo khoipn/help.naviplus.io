@@ -119,16 +119,16 @@ Vuoi un elemento di menu "Offerte VIP" visibile solo ai clienti contrassegnati c
 
 **Come fare:** Contrassegna il gruppo di clienti VIP tramite Shopify Flow/Customer Segment (Segment → Flow "Customer enters segment" → applica tag). Sull''elemento, fai clic su **Setup the Visibility rules** → abilita **Customer tag** = `vip`.
 
-### 4. Tab Bar Premium per clienti VIP (livello menu)
+### 4. Bottom Tab Bar Premium per clienti VIP (livello menu)
 
 Il tuo negozio vuole che i clienti VIP abbiano un''esperienza di navigazione diversa — sfondo scuro, effetti brillanti, sensazione premium — invece di condividere l''interfaccia standard con tutti gli altri.
 
-**Come fare:** Crea una Tab Bar separata con un modello scuro premium, pubblicala nella stessa posizione di Tab Bar che il tuo negozio utilizza per impostazione predefinita. Vai a **Setting → Visibility Rules**, abilita **Customer tag** = `vip` (contrassegna tramite Shopify Flow/Customer Segment come nell''esempio 3). Risultato: i clienti contrassegnati VIP vedono la Tab Bar premium; i clienti normali vedono ancora la tua Tab Bar standard. *(Mobile Menu utilizza lo stesso approccio.)*
+**Come fare:** Crea una Bottom Tab Bar separata con un modello scuro premium, pubblicala nella stessa posizione di Bottom Tab Bar che il tuo negozio utilizza per impostazione predefinita. Vai a **Setting → Visibility Rules**, abilita **Customer tag** = `vip` (contrassegna tramite Shopify Flow/Customer Segment come nell''esempio 3). Risultato: i clienti contrassegnati VIP vedono la Bottom Tab Bar premium; i clienti normali vedono ancora la tua Bottom Tab Bar standard. *(Mobile Menu utilizza lo stesso approccio.)*
 
-### 5. FAB spinge la vendita aggiuntiva proprio quando il cliente aggiunge il primo articolo (livello menu)
+### 5. Floating Button spinge la vendita aggiuntiva proprio quando il cliente aggiunge il primo articolo (livello menu)
 
-Il cliente ha appena aggiunto il suo primo prodotto al carrello — il momento decisivo — e vuoi che un pulsante mobile (FAB) con informazioni promozionali compaia ("acquista di più per sbloccare la spedizione gratuita", regalo gratuito...) per spingerlo più velocemente verso il checkout, invece che il FAB si visualizzi sempre e confonda la vista dall''inizio.
+Il cliente ha appena aggiunto il suo primo prodotto al carrello — il momento decisivo — e vuoi che un pulsante mobile (Floating Button) con informazioni promozionali compaia ("acquista di più per sbloccare la spedizione gratuita", regalo gratuito...) per spingerlo più velocemente verso il checkout, invece che il Floating Button si visualizzi sempre e confonda la vista dall''inizio.
 
-**Come fare:** Crea un FAB (Floating Button) con contenuto promozionale. Vai a **Setting → Visibility Rules**, abilita **Cart contents** = `1` (mostra solo quando il carrello ha 1+ prodotti). Risultato: il FAB rimane nascosto finché un cliente non aggiunge il primo prodotto al suo carrello. *Nota: la condizione controlla solo il NUMERO di prodotti nel carrello, non il valore dell''ordine — "50€+ sblocca la spedizione gratuita" è il testo di marketing che scrivi all''interno del FAB stesso, non una Visibility Rule che calcola in base al prezzo.*
+**Come fare:** Crea un Floating Button (FAB) con contenuto promozionale. Vai a **Setting → Visibility Rules**, abilita **Cart contents** = `1` (mostra solo quando il carrello ha 1+ prodotti). Risultato: il Floating Button rimane nascosto finché un cliente non aggiunge il primo prodotto al suo carrello. *Nota: la condizione controlla solo il NUMERO di prodotti nel carrello, non il valore dell''ordine — "50€+ sblocca la spedizione gratuita" è il testo di marketing che scrivi all''interno del Floating Button stesso, non una Visibility Rule che calcola in base al prezzo.*
 
 ---

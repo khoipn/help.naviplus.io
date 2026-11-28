@@ -52,8 +52,8 @@ L'IA costruisce solo lo **scheletro della struttura** (elementi, gerarchia, icon
 ## Esempi di descrizioni
 
 - Negozio di moda uomo: Home, Sopra (T-shirt, Camicie, Giacche), Pantaloni, Accessori, Saldi, Contatti.
-- Tab bar di 5 elementi per un'app di consegna cibo: Home, Cerca, Carrello, Ordini, Account.
-- Slide menu per un blog: Articoli recenti, Categorie (Tech, Viaggi, Cibo), Chi siamo, Contatti.
+- Bottom Tab Bar di 5 elementi per un'app di consegna cibo: Home, Cerca, Carrello, Ordini, Account.
+- Hamburger Menu per un blog: Articoli recenti, Categorie (Tech, Viaggi, Cibo), Chi siamo, Contatti.
 - Mega menu per un negozio di elettronica con 4 gruppi: Telefoni, Laptop, Accessori, Promozioni — 4–5 sotto-elementi ciascuno.
 
 ---

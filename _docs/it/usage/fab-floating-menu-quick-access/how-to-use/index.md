@@ -1,5 +1,5 @@
 ---
-description: Un **FAB (Floating Action Button)** è un menu semplice che galleggia sempre in fondo allo schermo, tipicamente usato per supporto. I FAB offrono spesso strumenti di chat...
+description: Un **Floating Button (Floating Action Button)** è un menu semplice che galleggia sempre in fondo allo schermo, tipicamente usato per supporto. I Floating Button offrono spesso strumenti di chat...
 lang: it
 layout: default
 permalink: /it/docs/usage/fab-floating-menu-quick-access/how-to-use/
@@ -7,12 +7,12 @@ title: Come usare?
 ---
 # Come usare?
 
-Un **FAB (Floating Action Button)** è un menu semplice che galleggia sempre in fondo allo schermo, tipicamente usato per supporto. I FAB offrono spesso strumenti di chat come WhatsApp, messaggistica, email, così come link a risorse di supporto e canali social per promuovere il tuo sito web.
+Un **Floating Button (Floating Action Button)** è un menu semplice che galleggia sempre in fondo allo schermo, tipicamente usato per supporto. I Floating Button offrono spesso strumenti di chat come WhatsApp, messaggistica, email, così come link a risorse di supporto e canali social per promuovere il tuo sito web.
 
 **Vantaggi principali:**
 
 * Semplice, solitamente usato per supporto.
-* Può essere usato per raggruppare pulsanti galleggianti di altre app o per attivare un Slide Menu.
+* Può essere usato per raggruppare pulsanti galleggianti di altre app o per attivare un Hamburger Menu.
 * Colloca link importanti a portata di mano per un accesso rapido e conveniente
 * Centralizza la navigazione chiave, aiutando gli utenti e i motori di ricerca a comprendere meglio il tuo sito – ottimo per SEO
 
@@ -53,7 +53,7 @@ Supporto
 
 ```
 
-Questo è un albero del menu a 2 livelli. Puoi creare fino a 3 livelli su un FAB a seconda della tua creatività; tuttavia, per semplicità, 2 livelli sono solitamente la scelta ottimale.
+Questo è un albero del menu a 2 livelli. Puoi creare fino a 3 livelli su un Floating Button a seconda della tua creatività; tuttavia, per semplicità, 2 livelli sono solitamente la scelta ottimale.
 
 Trascorrerai la maggior parte del tuo tempo a costruire questo albero del menu per il tuo sito web, aiutando i clienti a trovare il contenuto che stanno cercando.
 

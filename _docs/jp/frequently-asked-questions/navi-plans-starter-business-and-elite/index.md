@@ -7,7 +7,7 @@ title: プランと価格の比較
 ---
 # プランと価格の比較
 
-すべてのプランには、すべてのメニュータイプが含まれています — Tab Bar、Mega Menu、Slide Menu、Grid Menu、FAB。
+すべてのプランには、すべてのメニュータイプが含まれています — Bottom Tab Bar、Mega Menu、Hamburger Menu、Category Grid、Floating Button。
 
 <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin:1.75rem 0">
 
@@ -74,7 +74,7 @@ title: プランと価格の比較
 ## Starter — 無料
 
 - 生涯使用 — $0/月、クレジットカード不要
-- 1つのNavi+メニュー（任意のタイプ: Tab Bar、Mega Menu、Slide Menu、Grid、FAB）
+- 1つのNavi+メニュー（任意のタイプ: Bottom Tab Bar、Mega Menu、Hamburger Menu、Grid、Floating Button）
 - 最大50,000のNavi+ビュー
 - データ分析は30日間利用可能
 - インフラストラクチャSLA 99.00%

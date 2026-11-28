@@ -10,7 +10,7 @@ title: Changelog / Release Notes
 ### April 2026
 
 - **Menus multilíngues** agora funcionam automaticamente — Navi+ detecta o idioma do visitante e troca os rótulos do menu instantaneamente, sem necessidade de configuração extra.
-- **Tab Slide** — nova opção de layout que agrupa itens de menu em abas horizontais em vez de uma lista plana (por exemplo, abas Men / Women / Sale dentro de um slide menu).
+- **Tab Slide** — nova opção de layout que agrupa itens de menu em abas horizontais em vez de uma lista plana (por exemplo, abas Men / Women / Sale dentro de um Hamburger Menu).
 - **Modelos de cores** — seletor de cores redesenhado com paletas predefinidas. Aplique a cor da sua marca em todo o menu em segundos.
 - **Painel de configurações unificado** — todas as opções avançadas (animações, feedback tátil, ícones, classes CSS reutilizáveis) agora estão em um só lugar.
 - **WordPress** — incorporação mais rápida, menos conflitos com Elementor, Divi e WPBakery.
@@ -37,7 +37,7 @@ title: Changelog / Release Notes
 
 ### January 2026
 
-- **Tipo de menu Slide Horizontal** — projetado para árvores de navegação profundas em dispositivos móveis. Cada nível desliza da direita; o botão de voltar e o cabeçalho são atualizados automaticamente.
+- **Tipo de Hamburger Menu Horizontal** — projetado para árvores de navegação profundas em dispositivos móveis. Cada nível desliza da direita; o botão de voltar e o cabeçalho são atualizados automaticamente.
 - **Modelos de itens** — salve uma estrutura de menu uma vez e reutilize-a em qualquer menu com um clique.
 - **Importação / Exportação AI** — cole uma lista de links ou sitemap e o Navi+ gera a árvore de menu completa. Ou exporte como JSON, edite em uma ferramenta de IA, importe de volta.
 - **Modo de Depuração** — sobrepõe valores de z-index, limites de menu e destaques de seletores CSS no seu site ao vivo diretamente do painel.

@@ -53,10 +53,10 @@ Nel frattempo, lo sviluppatore di Navi+ ha umilmente scelto un numero più picco
 <details><summary><strong>Metodo 3:</strong> Prova e testa in base ai nostri suggerimenti (Esperienza personale)</summary>
 <p>Nella maggior parte dei casi, i problemi di z-index sono rari se non stai utilizzando troppe app. Il problema principale di solito deriva dalle sovrapposizioni tra il tuo menu e altri elementi dell'interfaccia come il Menu Panel o il Cart Panel.</p>
 <ul>
-<li>Per i menu appiccicosi di Navi+ come Tabbar o FAB: Ti consigliamo di mantenere lo z-index basso, intorno a 2 o 3. Questi menu occupano spazio sullo schermo e sarebbe scomodo o fastidioso se coprissero pannelli funzionali come il carrello.</li>
+<li>Per i menu appiccicosi di Navi+ come Bottom Tab Bar o Floating Button: Ti consigliamo di mantenere lo z-index basso, intorno a 2 o 3. Questi menu occupano spazio sullo schermo e sarebbe scomodo o fastidioso se coprissero pannelli funzionali come il carrello.</li>
 <li>Per i menu di sezione di Navi+ come i Mega menu: Se posizionati in alto (nell'intestazione), puoi impostare in sicurezza uno z-index molto alto (ad es. 2000000000) per assicurarti che il sottomenu a discesa non sia nascosto dietro altri componenti.</li>
 <li>Per i menu Grid di Navi+: lo z-index non ha effetto, poiché il menu è piatto e non ha profondità stratificata.</li>
-<li>Per i menu Slide di Navi+: lo z-index dovrebbe essere impostato molto alto (ad es. 2000000000) per evitare di essere nascosto dietro altri elementi.</li>
+<li>Per gli Hamburger Menu di Navi+: lo z-index dovrebbe essere impostato molto alto (ad es. 2000000000) per evitare di essere nascosto dietro altri elementi.</li>
 </ul>
 </details>
 

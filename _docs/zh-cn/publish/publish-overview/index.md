@@ -11,9 +11,9 @@ Navi+ 菜单分为 3 个部署组，由菜单类型 (`menu_kind`) 自动确定�
 
 | 组别 | 菜单类型 | 方法 |
 |---|---|---|
-| **Sticky** | Tabbar, Mobile Header, FAB | App Embeds (Shopify) 或 `<head>` 代码 (Global) → 启用切换 |
+| **Sticky** | Bottom Tab Bar, Mobile Header, Floating Button | App Embeds (Shopify) 或 `<head>` 代码 (Global) → 启用切换 |
 | **Slide** | Context Slide | App Embeds / `<head>` → 启用切换 → 配置触发器 |
-| **Section** | Mobile Mega Menu, Mobile Grid, Desktop Mega Menu | 插入/替换 (CSS 选择器) 和/或 App Block (Shopify) |
+| **Section** | Top Tab Bar, Category Grid, Desktop Mega Menu | 插入/替换 (CSS 选择器) 和/或 App Block (Shopify) |
 
 ---
 

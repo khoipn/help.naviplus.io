@@ -1,13 +1,13 @@
 ---
-description: 在Navi+中配置滑动菜单方向、宽度、关闭按钮和桌面子菜单行为。
+description: 在Navi+中配置Hamburger Menu方向、宽度、关闭按钮和桌面子菜单行为。
 lang: zh-cn
 layout: default
 permalink: /zh-cn/docs/setting/setting-slide/
-title: 设置滑动 — 滑动菜单选项
+title: 设置滑动 — Hamburger Menu选项
 ---
-# 设置滑动 — 滑动菜单选项
+# 设置滑动 — Hamburger Menu选项
 
-这些设置仅适用于**滑动菜单**（上下文滑动/汉堡菜单）。
+这些设置仅适用于**Hamburger Menu**（上下文滑动/汉堡菜单）。
 
 ---
 
@@ -60,7 +60,7 @@ title: 设置滑动 — 滑动菜单选项
 
 **设置 → 桌面 → 子菜单方向**
 
-当滑动菜单作为固定侧边栏显示在桌面上时，子菜单可以向4个方向打开：
+当Hamburger Menu作为固定侧边栏显示在桌面上时，子菜单可以向4个方向打开：
 
 | 值 | 子菜单打开方向 |
 |---|---|

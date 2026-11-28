@@ -7,7 +7,7 @@ title: Publicar seção — Mega menu & grid
 ---
 # Publicar Seção — Mega Menu & Grid
 
-Aplica-se a: **Mobile Mega Menu**, **Mobile Grid**, **Desktop Mega Menu**
+Aplica-se a: **Top Tab Bar**, **Category Grid**, **Desktop Mega Menu**
 
 Os menus de seção **não são flutuantes** — eles são inseridos em uma posição específica no layout da página. Existem dois métodos de implantação, que podem ser usados juntos:
 
@@ -58,7 +58,7 @@ Insira **um** Seletor CSS. O menu será colocado em relação ao elemento corres
 |---|---|---|
 | Desktop Mega | Substituir navegação desktop | `nav.header__inline-menu ul.list-menu` |
 | Desktop Mega | Inserir abaixo do cabeçalho | `header` |
-| Mobile Mega | Inserir abaixo do cabeçalho mobile | `header` |
+| Top Tab Bar | Inserir abaixo do cabeçalho mobile | `header` |
 
 ### Passo 4: Escolher colocação (Inserir/Substituir)
 
@@ -103,10 +103,10 @@ Normalmente, apenas um método é necessário.
 
 | Menu | Dispositivo | Notas |
 |---|---|---|
-| Mobile Mega Menu | Toggle desktop desativado | Apenas mobile |
+| Top Tab Bar | Toggle desktop desativado | Apenas mobile |
 | Mobile Header | Toggle desktop desativado | Apenas mobile |
 | Desktop Mega Menu | Toggle mobile desativado | Apenas desktop |
-| Mobile Grid | Ambos | Sem restrições |
+| Category Grid | Ambos | Sem restrições |
 
 ---
 

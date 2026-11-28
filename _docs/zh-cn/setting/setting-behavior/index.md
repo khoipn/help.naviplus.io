@@ -28,7 +28,7 @@ title: 设置行为 — 动画与交互
 
 ## 动画样式
 
-控制菜单的显示方式。仅适用于 **Slide menu** 和 **Tabbar** — Mega Menu 始终使用淡入效果。
+控制菜单的显示方式。仅适用于 **Hamburger Menu** 和 **Bottom Tab Bar** — Mega Menu 始终使用淡入效果。
 
 | 选项 | 效果 |
 |---|---|
@@ -39,7 +39,7 @@ title: 设置行为 — 动画与交互
 
 ## 展开效果
 
-仅适用于 **Slide menu** — 控制子菜单的打开方式。
+仅适用于 **Hamburger Menu** — 控制子菜单的打开方式。
 
 | 选项 | 效果 |
 |---|---|

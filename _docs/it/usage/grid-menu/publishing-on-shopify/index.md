@@ -113,7 +113,7 @@ Copia l'ID di incorporamento di questo menu, quindi inseriscilo nel blocco chiam
 
 <details><summary>Guida per aggiungere questo menu come sezione/block nel tema Shopify</summary>
 <p>Di seguito è riportata una guida dettagliata su come inserire un menu Navi+ come sezione/block nel tuo tema Shopify. Questo metodo ti consente di aggiungere il menu in un modo standard, supportato da Shopify, anche se non è flessibile come gli altri metodi forniti da Navi+.</p>
-<p>Questo metodo si applica a <strong>Mega Menus</strong> e <strong>Grid Menus</strong>. Non si <strong>APPLICA</strong> a <strong>Tabbar</strong>, <strong>FAB</strong>, o <strong>Slide Menus</strong>.</p>
+<p>Questo metodo si applica a <strong>Mega Menus</strong> e <strong>Category Grids</strong>. Non si <strong>APPLICA</strong> a <strong>Bottom Tab Bar</strong>, <strong>Floating Button</strong>, o <strong>Hamburger Menus</strong>.</p>
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2FcdnKqInMqe14B9NBOTqr%2FHelp.MenuTree.1.1.7.png?alt=media&#x26;token=dcac5183-9433-4a11-bf2e-6508101ab089" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2FF5RAjnmtKv4kXRhIMxaV%2FHelp.MenuTree.1.1.8.png?alt=media&#x26;token=8eb3748c-16c6-4508-aebe-781d00c2a8d0" alt=""><figcaption></figcaption></figure>

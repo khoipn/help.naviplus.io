@@ -48,7 +48,7 @@ Configurato separatamente per mobile e desktop.
 
 ---
 
-### Posizione dello schermo (Solo Sticky / Tabbar)
+### Posizione dello schermo (Solo Sticky / Bottom Tab Bar)
 
 Scegli una posizione da un selettore a pulsante radio con illustrazioni visive.
 

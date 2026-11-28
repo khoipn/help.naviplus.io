@@ -25,9 +25,9 @@ Questo significa che se stai utilizzando più app, Navi+ potrebbe essere caricat
 
 Attualmente, Navi+ ha alta priorità quando viene caricato sui siti web Shopify. Tuttavia, c'è ancora un certo ritardo. Affronteremo questi problemi uno per uno qui:
 
-#### Slide Menu: Aggiungi un effetto di caricamento e blocca il selettore del trigger
+#### Hamburger Menu: Aggiungi un effetto di caricamento e blocca il selettore del trigger
 
-Molto semplice: basta inserire il selettore CSS che usi per il Slide Menu nella sezione di incorporamento dell'app Navi+ (vedi immagine qui sotto).
+Molto semplice: basta inserire il selettore CSS che usi per il Hamburger Menu nella sezione di incorporamento dell'app Navi+ (vedi immagine qui sotto).
 
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2FYlq4CLWLSuRLKnmYmBHj%2F1.1.png?alt=media&#x26;token=c806da22-bcf7-4bfe-b88c-b5e17d95803b" alt=""><figcaption></figcaption></figure>
 

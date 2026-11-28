@@ -40,11 +40,11 @@ Navi+还支持您定义类和属性分配（甚至以id="menu-item-1"的形式�
 ### 4. Navi+菜单之间的通信
 
 从Navi+菜单项，您可以调用打开另一个Navi+ Slide菜单，语法为：`open:NaviMenu.`\
-使用此语法，您可以通过让滑动菜单调用其他滑动菜单来无限扩展菜单级别。
+使用此语法，您可以通过让Hamburger Menu调用其他Hamburger Menu来无限扩展菜单级别。
 
-### 5. 从您网站的任何地方打开滑动菜单
+### 5. 从您网站的任何地方打开Hamburger Menu
 
-使用滑动菜单，除了通过其他Navi+菜单的菜单项打开它们外，您还可以通过调用JavaScript函数：`naviman.openNaviMenu()`来触发Navi+滑动菜单。\
+使用Hamburger Menu，除了通过其他Navi+菜单的菜单项打开它们外，您还可以通过调用JavaScript函数：`naviman.openNaviMenu()`来触发Navi+Hamburger Menu。\
 例如：使用HTML和CSS创建一个浮动按钮，然后将其单击操作分配为打开Navi+ Slide菜单 – 您将立即拥有一个专业外观的菜单。
 
 ### 6. 模拟用户操作（单击、聚焦、滚动等）

@@ -1,5 +1,5 @@
 ---
-description: デスクトップメガメニューが2行目に折り返すのを防ぎ、モバイルへの切り替えを遅延させる2つの設定と、モバイルでスライドメニューとして表示する方法について説明します。
+description: Desktop Mega Menuが2行目に折り返すのを防ぎ、モバイルへの切り替えを遅延させる2つの設定と、モバイルでHamburger Menuとして表示する方法について説明します。
 lang: jp
 layout: default
 permalink: /jp/docs/usage/mega-menu-desktop/faq/
@@ -124,11 +124,11 @@ Desktop Mega Menuのレイアウトを崩す可能性がある2つの状況が�
 | 600px – 768px | Desktop Mega Menu、矢印ボタンがアイテムを1行に保つ |
 | 768px以上 | Desktop Mega Menu、標準的な動作 |
 
-これら2つの設定は独立しており、Desktop Mega Menuにのみ影響します——TabBar、FAB、Slide menu、Mobile Mega Menuには影響しません。
+これら2つの設定は独立しており、Desktop Mega Menuにのみ影響します——Bottom Tab Bar、Floating Button、Hamburger Menu、Top Tab Barには影響しません。
 
 ***
 
-#### 質問2: Desktop Mega Menuをモバイル上でSlide menuとして表示するにはどうすればいいですか？
+#### 質問2: Desktop Mega Menuをモバイル上でHamburger Menuとして表示するにはどうすればいいですか？
 
 時々、古典的なレスポンシブアプローチが必要です。1つのDesktop Mega Menuを構築し、モバイルで自動的にSlide（Hamburger）メニューに折りたたまれるようにします——最初からモバイル用の別のメニューを構築する代わりに。
 
@@ -143,13 +143,13 @@ Desktop Mega Menuのレイアウトを崩す可能性がある2つの状況が�
 </div>
 </div>
 
-ストアのメインナビゲーションでは、最初からモバイル用に設計されたメニュー——専用のSlide、Grid、またはTabBarメニュー——は通常、余分なメンテナンスの価値があります。
+ストアのメインナビゲーションでは、最初からモバイル用に設計されたメニュー——専用のSlide、Grid、またはBottom Tab Barメニュー——は通常、余分なメンテナンスの価値があります。
 
-> 中間的な方法：`Smart responsive`を使用してDesktop Mega MenuをSlide menuにミラーリングし（以下の手順）、それを直接開くTabBarアイテムを追加します。アイテムの`Link To`フィールドを`open:NaviMenu(SF-xxxxxxxxxx)`に設定します（Business / Elite）——Slide menuの埋め込みIDを使用します——モバイル訪問者が非表示のハンバーガーアイコンの代わりに、実際の下部バーのエントリポイントを取得するようにします。
+> 中間的な方法：`Smart responsive`を使用してDesktop Mega MenuをHamburger Menuにミラーリングし（以下の手順）、それを直接開くBottom Tab Barアイテムを追加します。アイテムの`Link To`フィールドを`open:NaviMenu(SF-xxxxxxxxxx)`に設定します（Business / Elite）——Hamburger Menuの埋め込みIDを使用します——モバイル訪問者が非表示のハンバーガーアイコンの代わりに、実際の下部バーのエントリポイントを取得するようにします。
 
 ##### Smart responsiveをセットアップする
 
-Desktop Mega Menu → `Setting → Mobile` → カード`Smart responsive`を開きます。このメニューの生きたリファレンスをSlide menuに埋め込みます——ここのコンテンツのみを編集し続け、モバイルバージョンは自動的に更新されます。
+Desktop Mega Menu → `Setting → Mobile` → カード`Smart responsive`を開きます。このメニューの生きたリファレンスをHamburger Menuに埋め込みます——ここのコンテンツのみを編集し続け、モバイルバージョンは自動的に更新されます。
 
 <div align="center">
 
@@ -193,13 +193,13 @@ Desktop Mega Menu → `Setting → Mobile` → カード`Smart responsive`を開
 </div>
 
 1. `Copy embed item`をクリックして、このメニューアイテムテンプレートをコピーします。
-2. 既存のSlide menuの`level 1`に貼り付けます——またはまだない場合は最初に1つを作成します。
+2. 既存のHamburger Menuの`level 1`に貼り付けます——またはまだない場合は最初に1つを作成します。
 
 マルチカラムレイアウトは自動的にフラット化されます。カラムが1つの垂直リストになり、カラムタイトルは削除され、別のカラムが使用されていた場所に区切り線が挿入されます——訪問者は2回ではなく1回のタップですべてのリンクに到達できます。
 
-埋め込み後、カードは`This menu already shows on mobile`とSlide menuへのリンクを表示するので、いつでもチェックできます。
+埋め込み後、カードは`This menu already shows on mobile`とHamburger Menuへのリンクを表示するので、いつでもチェックできます。
 
 ##### モバイルコピーを微調整する
 
 - **デスクトップ専用アイテムを非表示にします。** Desktop Mega Menuのアイテムを開く → `Visibility` → `Exclude when embedded`をオンにします。デスクトップに留まり、モバイルコピーからのみ消えます。
-- **モバイル専用アイテムを追加します。** Slide menuはリファレンスが持ち込むものに限定されません——デスクトップバーが必要としないもの用に、埋め込まれたものの横に通常のレベル1アイテムを追加します。通話/WhatsAppボタン、営業時間、言語切り替え、またはテーマのヘッダーやフッターに通常存在するリンクなどです。これらはSlide menuに直接存在し、デスクトップバージョンには一切触れません。
+- **モバイル専用アイテムを追加します。** Hamburger Menuはリファレンスが持ち込むものに限定されません——デスクトップバーが必要としないもの用に、埋め込まれたものの横に通常のレベル1アイテムを追加します。通話/WhatsAppボタン、営業時間、言語切り替え、またはテーマのヘッダーやフッターに通常存在するリンクなどです。これらはHamburger Menuに直接存在し、デスクトップバージョンには一切触れません。

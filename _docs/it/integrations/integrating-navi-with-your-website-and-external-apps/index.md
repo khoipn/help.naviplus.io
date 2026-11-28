@@ -37,12 +37,12 @@ Ad esempio, per cambiare il colore di una voce di menu di livello 2:
 
 ### 4. Comunicazione tra menu Navi+
 
-Da una voce del menu Navi+, puoi chiamare per aprire un altro Slide menu Navi+ usando la sintassi: `open:NaviMenu.`\
-Con questa sintassi, puoi espandere infinitamente i livelli del menu facendo chiamare tra loro slide menu.
+Da una voce del menu Navi+, puoi chiamare per aprire un altro Hamburger Menu Navi+ usando la sintassi: `open:NaviMenu.`\
+Con questa sintassi, puoi espandere infinitamente i livelli del menu facendo chiamare tra loro Hamburger Menu.
 
-### 5. Aprire uno Slide Menu da qualsiasi punto del sito
+### 5. Aprire uno Hamburger Menu da qualsiasi punto del sito
 
-Con gli slide menu, oltre ad aprirli tramite voci di menu da altri menu Navi+, puoi anche attivare uno slide menu Navi+ chiamando la funzione JavaScript: `naviman.openNaviMenu()`.
+Con gli Hamburger Menu, oltre ad aprirli tramite voci di menu da altri menu Navi+, puoi anche attivare uno Hamburger Menu Navi+ chiamando la funzione JavaScript: `naviman.openNaviMenu()`.
 
 ### 6. Simulare azioni utente (click, focus, scroll, ecc.)
 

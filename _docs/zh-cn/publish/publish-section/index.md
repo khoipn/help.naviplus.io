@@ -7,7 +7,7 @@ title: 发布部分 — Mega menu & grid
 ---
 # 发布部分 — Mega Menu & Grid
 
-适用于：**移动 Mega Menu**，**移动 Grid**，**桌面 Mega Menu**
+适用于：**Top Tab Bar**，**Category Grid**，**Desktop Mega Menu**
 
 部分菜单是**不浮动**的 — 它们在页面布局中的特定位置插入。有两种部署方法，可以一起使用：
 
@@ -56,9 +56,9 @@ title: 发布部分 — Mega menu & grid
 
 | 菜单类型 | 目的 | 建议的 CSS 选择器 |
 |---|---|---|
-| 桌面 Mega | 替换桌面导航 | `nav.header__inline-menu ul.list-menu` |
-| 桌面 Mega | 在标题下方插入 | `header` |
-| 移动 Mega | 在移动标题下方插入 | `header` |
+| Desktop Mega Menu | 替换桌面导航 | `nav.header__inline-menu ul.list-menu` |
+| Desktop Mega Menu | 在标题下方插入 | `header` |
+| Top Tab Bar | 在移动标题下方插入 | `header` |
 
 ### 步骤 4：选择放置位置（插入/替换）
 
@@ -85,7 +85,7 @@ title: 发布部分 — Mega menu & grid
 
 切换以在滚动时将部分菜单固定在页面顶部。
 
-**何时使用：** 如果主题没有内置的粘性标题，请启用此功能，以便桌面 Mega 菜单在用户向下滚动时保持可见。
+**何时使用：** 如果主题没有内置的粘性标题，请启用此功能，以便Desktop Mega Menu在用户向下滚动时保持可见。
 
 ---
 
@@ -103,10 +103,10 @@ title: 发布部分 — Mega menu & grid
 
 | 菜单 | 设备 | 说明 |
 |---|---|---|
-| 移动 Mega Menu | 禁用桌面切换 | 仅限移动 |
+| Top Tab Bar | 禁用桌面切换 | 仅限移动 |
 | 移动标题 | 禁用桌面切换 | 仅限移动 |
-| 桌面 Mega Menu | 禁用移动切换 | 仅限桌面 |
-| 移动 Grid | 两者 | 无限制 |
+| Desktop Mega Menu | 禁用移动切换 | 仅限桌面 |
+| Category Grid | 两者 | 无限制 |
 
 ---
 

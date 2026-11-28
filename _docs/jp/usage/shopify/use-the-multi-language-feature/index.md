@@ -17,7 +17,7 @@ Navi+ は、**インライン翻訳構文** と **言語スイッチャー** の
 Default-content <language-code-1: Content-1><language-code-2: Content-2>
 ```
 
-**例** — 英語、フランス語、ベトナム語で表示されるタブバー：
+**例** — 英語、フランス語、ベトナム語で表示されるBottom Tab Bar：
 
 ```
 Home <fr: Maison><vi: Trang chủ>

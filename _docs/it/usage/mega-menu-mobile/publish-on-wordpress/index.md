@@ -1,5 +1,5 @@
 ---
-description: Pubblica un Navi+ Mega Menu (Mobile) su WordPress con il plugin Navi+. Inseriscilo dove dovrebbe apparire tramite il shortcode [naviwp embed_id="..."] o blocco Gutenberg.
+description: Pubblica un Navi+ Top Tab Bar su WordPress con il plugin Navi+. Inseriscilo dove dovrebbe apparire tramite il shortcode [naviwp embed_id="..."] o blocco Gutenberg.
 lang: it
 layout: default
 permalink: /it/docs/usage/mega-menu-mobile/publish-on-wordpress/
@@ -7,7 +7,7 @@ title: Pubblica su WordPress
 ---
 # Pubblica su WordPress
 
-A **Mega Menu (Mobile)** è un **menu** di sezione — viene visualizzato nel punto della pagina in cui lo incorpori. Su WordPress, il plugin Navi+ lo posiziona tramite shortcode o blocco Gutenberg; non modifichi mai i file del tema.
+A **Top Tab Bar** è un **menu** di sezione — viene visualizzato nel punto della pagina in cui lo incorpori. Su WordPress, il plugin Navi+ lo posiziona tramite shortcode o blocco Gutenberg; non modifichi mai i file del tema.
 
 > Altre piattaforme (Wix, Squarespace, Webflow, siti personalizzati): vedi [Pubblica su Wix / Squarespace / Altri]({{ site.baseurl }}/docs/usage/mega-menu-mobile/publish-on-wordpress-woocommerce-wix-others/).
 
@@ -16,7 +16,7 @@ A **Mega Menu (Mobile)** è un **menu** di sezione — viene visualizzato nel pu
 ## Passi
 
 1. **Installa il plugin** — vedi [Installa il plugin Navi+]({{ site.baseurl }}/docs/integrations/wordpress-woocommerce/install-plugin/).
-2. **Crea il tuo Mega Menu (Mobile)** in **Aspetto → Naviplus Menu Builder**. Vedi [Mega Menu (Mobile) — Come usare]({{ site.baseurl }}/docs/usage/mega-menu-mobile/how-to-use/).
+2. **Crea il tuo Top Tab Bar** in **Aspetto → Naviplus Menu Builder**. Vedi [Top Tab Bar — Come usare]({{ site.baseurl }}/docs/usage/mega-menu-mobile/how-to-use/).
 3. **Copia l'ID di incorporamento** (ad es. `SF-123456789`).
 4. **Incorpora** utilizzando uno dei metodi qui sotto.
 
@@ -32,7 +32,7 @@ A **Mega Menu (Mobile)** è un **menu** di sezione — viene visualizzato nel pu
 
 Incolla questo in qualsiasi post, pagina o widget compatibile con shortcode.
 
-Se desideri che il mega menu mobile si trovi nell'intestazione del tuo sito, il posto più pulito è l'area **intestazione mobile** nel tuo tema — o una parte del modello di Full Site Editing limitata al mobile.
+Se desideri che la Top Tab Bar si trovi nell'intestazione del tuo sito, il posto più pulito è l'area **intestazione mobile** nel tuo tema — o una parte del modello di Full Site Editing limitata al mobile.
 
 ### Opzione 2 — Blocco Gutenberg
 
@@ -51,9 +51,9 @@ Usa un widget **Shortcode** con `[naviwp embed_id="SF-..."]`, o un widget **HTML
 ## Suggerimenti mobile-first
 
 - Rendi i target di tocco almeno 44 × 44 px — usa i controlli di spaziatura e padding dell'editor; visualizza su un dispositivo reale.
-- Evita più di 2 livelli di nidificazione — i sottomenu profondi sono frustranti sugli schermi touch. Per alberi più profondi considera un [Slide Menu]({{ site.baseurl }}/docs/usage/slide-menu-hamburger-menu/) invece.
-- Abbina questo a un [Mega Menu (Desktop)]({{ site.baseurl }}/docs/usage/mega-menu-desktop/publish-on-wordpress/) e usa **Regole di visualizzazione → Dispositivo** per visualizzare ogni menu solo sul suo breakpoint target.
-- Fai attenzione alla sovrapposizione con elementi fissi (Tab Bar, FAB, widget di chat). Vedi [Menu che sovrappone altri elementi]({{ site.baseurl }}/docs/troubleshooting/menu-overlapping/).
+- Evita più di 2 livelli di nidificazione — i sottomenu profondi sono frustranti sugli schermi touch. Per alberi più profondi considera un [Hamburger Menu]({{ site.baseurl }}/docs/usage/slide-menu-hamburger-menu/) invece.
+- Abbina questo a un [Desktop Mega Menu]({{ site.baseurl }}/docs/usage/mega-menu-desktop/publish-on-wordpress/) e usa **Regole di visualizzazione → Dispositivo** per visualizzare ogni menu solo sul suo breakpoint target.
+- Fai attenzione alla sovrapposizione con elementi fissi (Bottom Tab Bar, Floating Button, widget di chat). Vedi [Menu che sovrappone altri elementi]({{ site.baseurl }}/docs/troubleshooting/menu-overlapping/).
 
 ---
 
@@ -67,4 +67,4 @@ Le modifiche nell'editor si applicano al successivo caricamento della pagina fro
 
 - [WordPress / WooCommerce — panoramica]({{ site.baseurl }}/docs/integrations/wordpress-woocommerce/)
 - [Pubblica i tuoi menu su WordPress]({{ site.baseurl }}/docs/integrations/wordpress-woocommerce/publish-menus/)
-- [Mega Menu (Mobile) — Come usare]({{ site.baseurl }}/docs/usage/mega-menu-mobile/how-to-use/)
+- [Top Tab Bar — Come usare]({{ site.baseurl }}/docs/usage/mega-menu-mobile/how-to-use/)

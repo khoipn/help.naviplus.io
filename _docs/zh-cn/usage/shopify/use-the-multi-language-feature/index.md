@@ -17,7 +17,7 @@ Navi+ 以两种方式支持多语言：**行内翻译语法**和直接内置于�
 Default-content <language-code-1: Content-1><language-code-2: Content-2>
 ```
 
-**示例** — 一个以英语、法语和越南语显示的标签栏：
+**示例** — 一个以英语、法语和越南语显示的Bottom Tab Bar：
 
 ```
 Home <fr: Maison><vi: Trang chủ>

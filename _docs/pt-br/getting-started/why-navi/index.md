@@ -1,5 +1,5 @@
 ---
-description: Descubra por que o Navi+ é o construtor de menus sem código para Shopify, WordPress e Wix. Crie Mega Menu, Tab Bar, FAB, Slide Menu e Grid Menu — sem desenvolvedor.
+description: Descubra por que o Navi+ é o construtor de menus sem código para Shopify, WordPress e Wix. Crie Mega Menu, Bottom Tab Bar, Floating Button, Hamburger Menu e Category Grid — sem desenvolvedor.
 lang: pt-br
 layout: default
 permalink: /pt-br/docs/getting-started/why-navi/
@@ -45,7 +45,7 @@ Um menu profissional não é apenas uma questão de "ter uma aparência melhor."
 
 ### 1. Capaz — e capaz de contar uma história
 
-Um menu profissional precisa de formatos de apresentação suficientes para se adequar a cada contexto: **Mega Menu** para desktop quando você tem muitas categorias, **Tab Bar** para mobile para que os clientes naveguem como se estivessem usando um aplicativo nativo, **Slide Menu** para um painel hamburger limpo, **FAB** para ações urgentes (chat, ligar, agendar), **Grid Menu** para páginas de destino visuais.
+Um menu profissional precisa de formatos de apresentação suficientes para se adequar a cada contexto: **Mega Menu** para desktop quando você tem muitas categorias, **Bottom Tab Bar** para mobile para que os clientes naveguem como se estivessem usando um aplicativo nativo, **Hamburger Menu** para um painel hamburger limpo, **Floating Button** para ações urgentes (chat, ligar, agendar), **Category Grid** para páginas de destino visuais.
 
 Mais importante, o menu deve **guiar a jornada de compra** — não apenas listar categorias, mas sugerir públicos-alvo, casos de uso, ocasiões e mais vendidos. O menu deve ser um vendedor silencioso, não um sumário.
 
@@ -65,7 +65,7 @@ Um menu profissional deve carregar rápido o suficiente, funcionar em conexões 
 
 Este é um fator crítico que quase ninguém acerta. Você não pode otimizar o que não pode medir — e os menus são um dos componentes mais difíceis de medir com precisão com ferramentas padrão.
 
-O Google Analytics informa quantas vezes um link foi clicado, mas **não sabe de onde veio esse clique** — foi do menu principal, de um submenu de segundo nível, de um banner dentro de um mega menu ou de uma barra de abas inferior? Você não consegue comparar: para o mesmo produto, quantos cliques a posição A recebe em relação à posição B?
+O Google Analytics informa quantas vezes um link foi clicado, mas **não sabe de onde veio esse clique** — foi do menu principal, de um submenu de segundo nível, de um banner dentro de um mega menu ou de uma Bottom Tab Bar? Você não consegue comparar: para o mesmo produto, quantos cliques a posição A recebe em relação à posição B?
 
 Um menu profissional deve medir duas coisas separadamente para cada item: **quantas vezes ele foi exibido** (impressões) e **quantas vezes foi clicado**. Com isso, você pode comparar posições, tipos de menu, variantes A/B — e saber quais escolhas realmente geram resultados ao longo do tempo.
 
@@ -125,10 +125,10 @@ Os ativos do Navi+ são entregues via **Cloudflare CDN** com ~52ms de tempo méd
 Você não precisa escolher entre "este menu ou aquele" — o Navi+ oferece os cinco, e você os combina conforme necessário:
 
 - **Mega Menu** — dropdowns multi-colunas com imagens, banners e badges, projetados para desktop quando você tem muitas categorias para apresentar visualmente.
-- **Tab Bar** — uma barra de navegação inferior fixa para mobile, dando aos visitantes a sensação de um aplicativo nativo em vez de um site.
-- **Slide Menu** — um painel hamburger que desliza pela lateral, limpo e familiar, com suporte a níveis de aninhamento ilimitados.
-- **FAB (Floating Action Button)** — um botão flutuante para ações urgentes como chat, ligação, "voltar ao topo" ou agendamento.
-- **Grid Menu** — uma grade visual de imagens para páginas iniciais, páginas de destino ou como alternativa visual a menus tradicionais.
+- **Bottom Tab Bar** — uma barra de navegação inferior fixa para mobile, dando aos visitantes a sensação de um aplicativo nativo em vez de um site.
+- **Hamburger Menu** — um painel hamburger que desliza pela lateral, limpo e familiar, com suporte a níveis de aninhamento ilimitados.
+- **Floating Button (Floating Action Button)** — um botão flutuante para ações urgentes como chat, ligação, "voltar ao topo" ou agendamento.
+- **Category Grid** — uma grade visual de imagens para páginas iniciais, páginas de destino ou como alternativa visual a menus tradicionais.
 
 Tudo é projetado por meio de uma **interface drag-and-drop** — sem código, sem necessidade de desenvolvedor.
 
@@ -185,7 +185,7 @@ Tudo configurável sem código — apenas alguns toques no painel.
 
 ### Totalmente nas suas mãos — você é o dono do seu menu
 
-Cada mudança é feita pelo painel drag-and-drop do Navi+. Promoção chegando? Troque o banner do mega menu em 2 minutos. Novo lançamento de coleção? Adicione à Tab Bar e publique imediatamente. Quer fazer um teste A/B com um layout diferente? Crie uma segunda versão, meça os resultados, fique com o vencedor.
+Cada mudança é feita pelo painel drag-and-drop do Navi+. Promoção chegando? Troque o banner do mega menu em 2 minutos. Novo lançamento de coleção? Adicione à Bottom Tab Bar e publique imediatamente. Quer fazer um teste A/B com um layout diferente? Crie uma segunda versão, meça os resultados, fique com o vencedor.
 
 Sem deploys. Sem aguardar um desenvolvedor. Sem risco de quebrar seu tema.
 

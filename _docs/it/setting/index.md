@@ -27,4 +27,4 @@ La sezione **Impostazioni** controlla come il tuo menu **comporta** e **visualiz
 - **Comportamento** — velocità dell'animazione, stile di espansione, feedback tattile
 - **Layout** — padding/margine, z-index, larghezza del sottomenu
 - **Regole di Visualizzazione** — mostra per parola chiave URL, dispositivo, tipo di pagina Shopify
-- **Slide** — direzione, larghezza, pulsante di chiusura *(Slide menu solo)*
+- **Slide** — direzione, larghezza, pulsante di chiusura *(Hamburger Menu solo)*

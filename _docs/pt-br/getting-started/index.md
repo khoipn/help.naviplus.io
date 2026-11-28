@@ -15,14 +15,14 @@ Se os visitantes do seu site estão tendo dificuldades para encontrar o que proc
 
 O Navi+ é um **construtor de navegação sem código** que facilita a criação de menus bonitos e de alta conversão para qualquer site. Seja você o dono de uma loja online ou de um site de negócios, pode configurar uma navegação profissional em **apenas minutos**.
 
-Escolha entre cinco tipos de menu poderosos para atender às suas necessidades:
+Escolha entre mais de 10 tipos de menu poderosos para atender às suas necessidades:
 
 | Tipo de Menu         | Melhor Para                                         |
 | ------------------- | -------------------------------------------------- |
-| **Tab Bar**         | Navegação mobile-first, parece um aplicativo nativo |
+| **Bottom Tab Bar**         | Navegação mobile-first, parece um aplicativo nativo |
 | **Mega Menu**       | Dropdowns ricos com imagens, colunas e links       |
-| **Slide Menu**      | Menus de hambúrguer suaves com suporte a múltiplos níveis |
-| **Grid Menu**       | Navegação visual por categorias — ótimo para e-commerce |
+| **Hamburger Menu**      | Menus de hambúrguer suaves com suporte a múltiplos níveis |
+| **Category Grid**       | Navegação visual por categorias — ótimo para e-commerce |
 | **Floating Button** | Ações de acesso rápido sempre ao seu alcance        |
 
 ## Funciona com sua plataforma

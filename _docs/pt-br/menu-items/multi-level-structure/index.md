@@ -45,8 +45,8 @@ O limite de profundidade depende do **tipo de menu**, não do plano.
 | Tipo de menu | Níveis máximos |
 |---|:---:|
 | Grade Móvel | 1 (sem aninhamento) |
-| FAB | 2 |
-| Tab Bar, Mega Menu, Slide Menu, Desktop Mega Menu | 3 |
+| Floating Button | 2 |
+| Bottom Tab Bar, Mega Menu, Hamburger Menu, Desktop Mega Menu | 3 |
 
 > Se você tentar indentar além do limite, o editor bloqueará e mostrará uma mensagem.
 

@@ -66,6 +66,6 @@ Abilita **Aggiungi badge** per mostrare un piccolo punto badge nell'angolo dell'
 
 Abilita **"Mostra badge (+n) quando gli articoli sono nel carrello"** per visualizzare automaticamente il numero di prodotti nel carrello.
 
-Perfetto per un elemento Carrello nella Tab Bar:
+Perfetto per un elemento Carrello nella Bottom Tab Bar:
 - Carrello vuoto → badge nascosto.
 - 3 articoli nel carrello → badge mostra **3**.

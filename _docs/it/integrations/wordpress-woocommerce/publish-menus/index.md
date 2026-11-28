@@ -11,18 +11,18 @@ Navi+ ha due modalità di pubblicazione — **sticky** e **section** — e il pl
 
 | Tipo di menu | Modalità | Dove appare |
 | --- | --- | --- |
-| Tab Bar | Sticky | Ancorato alla viewport, su tutto il sito |
-| FAB | Sticky | Pulsante flottante, su tutto il sito |
-| Slide Menu | Sticky / contestuale | Attivato toccando qualsiasi elemento |
-| Mega Menu (Desktop) | Section | Nella posizione in cui lo incorpori |
-| Mega Menu (Mobile) | Section | Nella posizione in cui lo incorpori |
-| Grid Menu | Section | Nella posizione in cui lo incorpori |
+| Bottom Tab Bar | Sticky | Ancorato alla viewport, su tutto il sito |
+| Floating Button | Sticky | Pulsante flottante, su tutto il sito |
+| Hamburger Menu | Sticky / contestuale | Attivato toccando qualsiasi elemento |
+| Desktop Mega Menu | Section | Nella posizione in cui lo incorpori |
+| Top Tab Bar | Section | Nella posizione in cui lo incorpori |
+| Category Grid | Section | Nella posizione in cui lo incorpori |
 
 Vedi [Pubblica panoramica]({{ site.baseurl }}/docs/publish/publish-overview/) per il confronto completo sticky-vs-section.
 
 ---
 
-## Menu sticky — Tab Bar, FAB, Slide
+## Menu sticky — Bottom Tab Bar, Floating Button, Slide
 
 Con il plugin installato e il tuo primo menu salvato, i menu sticky contrassegnati come **Pubblicati** nell'editor vengono visualizzati automaticamente su ogni pagina del tuo sito.
 

@@ -43,11 +43,11 @@ Navi+ include cinque formati di navigazione che puoi utilizzare indipendentement
 
 | Tipo           | Ideale per                                                        |
 | -------------- | --------------------------------------------------------------- |
-| **Tab Bar**    | Navigazione fissa in basso per mobile — sempre visibile, sempre accessibile |
+| **Bottom Tab Bar**    | Navigazione fissa in basso per mobile — sempre visibile, sempre accessibile |
 | **Mega Menu**  | Menu desktop ricchi con colonne, immagini e link in evidenza     |
-| **Slide Menu** | Pannelli multi-livello per cataloghi profondi e gerarchie complesse    |
-| **Grid Menu**  | Navigazione visiva per negozi con molte categorie o immagini in primo piano        |
-| **FAB**        | Accesso rapido flottante — chat, WhatsApp, supporto, azioni personalizzate |
+| **Hamburger Menu** | Pannelli multi-livello per cataloghi profondi e gerarchie complesse    |
+| **Category Grid**  | Navigazione visiva per negozi con molte categorie o immagini in primo piano        |
+| **Floating Button**        | Accesso rapido flottante — chat, WhatsApp, supporto, azioni personalizzate |
 
 Non "scegli uno e vivi con esso." Usali insieme — abbinati al contesto giusto, al dispositivo giusto, al cliente giusto.
 

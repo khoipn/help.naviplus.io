@@ -42,25 +42,25 @@ Passo 3: Selecione o método de exibição
 
 **Método 1: Abra este menu a partir de outro item de menu do Navi+ usando a sintaxe open:NaviMenu**
 
-Este método permite que você abra um slide menu quando o usuário clica ou toca em um item de menu de outro menu do Navi+ (por exemplo: em uma tab bar, um FAB no canto inferior da tela, ou um mega menu). Principais propósitos deste método:
+Este método permite que você abra um Hamburger Menu quando o usuário clica ou toca em um item de menu de outro menu do Navi+ (por exemplo: em uma tab bar, um Floating Button no canto inferior da tela, ou um mega menu). Principais propósitos deste método:
 
-<details><summary>Propósito 1: Melhor visibilidade e experiência do usuário ao mostrar o mapa do site completo no slide menu enquanto mantém fácil acesso.</summary>
-<p>O slide menu é ideal para exibir o mapa completo do seu site graças ao seu grande espaço e layout flexível, tornando-o perfeito para mostrar todo o catálogo de produtos, links para páginas principais, blogs, ferramentas de suporte, etc. No entanto, o slide menu é frequentemente menos visível por padrão. Para melhorar a descobribilidade, você pode usar outro menu do Navi+ (como uma tab bar) para apresentar seus links mais importantes e reconhecíveis, e colocar um item de menu destacado que aciona o slide menu. Isso garante melhor visibilidade e engajamento do usuário para o slide menu.</p>
+<details><summary>Propósito 1: Melhor visibilidade e experiência do usuário ao mostrar o mapa do site completo no Hamburger Menu enquanto mantém fácil acesso.</summary>
+<p>O Hamburger Menu é ideal para exibir o mapa completo do seu site graças ao seu grande espaço e layout flexível, tornando-o perfeito para mostrar todo o catálogo de produtos, links para páginas principais, blogs, ferramentas de suporte, etc. No entanto, o Hamburger Menu é frequentemente menos visível por padrão. Para melhorar a descobribilidade, você pode usar outro menu do Navi+ (como uma tab bar) para apresentar seus links mais importantes e reconhecíveis, e colocar um item de menu destacado que aciona o Hamburger Menu. Isso garante melhor visibilidade e engajamento do usuário para o Hamburger Menu.</p>
 </details>
 
 <details><summary>Propósito 2: <strong>Profundidade de menu ilimitada com uma estrutura de menu grande e flexível (Apenas Navi+)</strong></summary>
-<p>Em vez de mostrar um popup com espaço limitado quando um item de menu é clicado, você pode abrir outro slide menu com três níveis e várias maneiras de apresentar informações. Isso pode ser repetido para outros itens de menu—ou até mesmo para o mesmo slide menu—permitindo que você crie uma profundidade virtualmente ilimitada para seus menus do Navi+.</p>
+<p>Em vez de mostrar um popup com espaço limitado quando um item de menu é clicado, você pode abrir outro Hamburger Menu com três níveis e várias maneiras de apresentar informações. Isso pode ser repetido para outros itens de menu—ou até mesmo para o mesmo Hamburger Menu—permitindo que você crie uma profundidade virtualmente ilimitada para seus menus do Navi+.</p>
 </details>
 
 **Método 2: Quando um elemento de UI (definido por um seletor CSS como #id
 t_of_element ou .class_name) é clicado ou tocado, este menu será exibido.**
 
-Este é, sem dúvida, o melhor e mais comumente usado método com o Slide Menu.\
+Este é, sem dúvida, o melhor e mais comumente usado método com o Hamburger Menu.\
 Neste guia, vamos nos concentrar em substituir o menu hamburger padrão do site em dispositivos móveis.\
 Você também pode aplicar este método de forma criativa, encontrando e usando outros seletores CSS para acionar o menu.
 
-<details><summary>Como substituir o menu hamburger padrão do seu site pelo Navi+ Slide Menu (<strong>Guia Popular)?</strong></summary>
-<p>Na maioria dos sites Shopify, o menu hamburger padrão é gerado a partir da versão desktop via design responsivo. Como resultado, geralmente é muito simples, tem profundidade rasa e não suporta ícones, imagens ou layouts avançados. Substituí-lo por um Navi+ Slide Menu é uma escolha comum e prática para aproveitar os recursos avançados do Navi+.</p>
+<details><summary>Como substituir o menu hamburger padrão do seu site pelo Navi+ Hamburger Menu (<strong>Guia Popular)?</strong></summary>
+<p>Na maioria dos sites Shopify, o menu hamburger padrão é gerado a partir da versão desktop via design responsivo. Como resultado, geralmente é muito simples, tem profundidade rasa e não suporta ícones, imagens ou layouts avançados. Substituí-lo por um Navi+ Hamburger Menu é uma escolha comum e prática para aproveitar os recursos avançados do Navi+.</p>
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2FIB9UqVXh9bL1z4AuHAQj%2FHelp.MenuTree.1.1.4.png?alt=media&#x26;token=1bef8174-8a59-4765-b2ea-e669c1d12fd6" alt=""><figcaption></figcaption></figure>
 
 <p>Para fazer isso, basta identificar o seletor CSS do ícone do menu hamburger do seu site e inseri-lo na caixa de texto. Já encontramos os seletores CSS para alguns dos temas mais populares para você, listados abaixo.</p>
@@ -99,9 +99,9 @@ No entanto, (1) isso ajudará você a entender a ideia central, e (2) se você q
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2FLRuBf54qvUapZFUBiB6Z%2FHelp.MenuTree.1.4.9.png?alt=media&#x26;token=c885d99d-6566-4eb2-a780-6c75be5853b4" alt=""><figcaption></figcaption></figure>
 </details>
 
-#### 2.3. Importante! Otimize a velocidade do slide menu, adicione um efeito de carregamento e previna menus duplicados
+#### 2.3. Importante! Otimize a velocidade do Hamburger Menu, adicione um efeito de carregamento e previna menus duplicados
 
-Não é algo que você precisa corrigir imediatamente, mas a longo prazo é importante para a experiência do slide menu criada pelo Navi+. Antes que o Navi+ substitua completamente o antigo slide menu, o menu original do tema ainda está ativo. Por um breve momento—cerca de meio segundo—se um usuário carrega o menu e rapidamente toca no botão hamburger (um caso raro, mas ainda possível), o menu antigo do tema pode aparecer e causar um erro visual.
+Não é algo que você precisa corrigir imediatamente, mas a longo prazo é importante para a experiência do Hamburger Menu criada pelo Navi+. Antes que o Navi+ substitua completamente o antigo Hamburger Menu, o menu original do tema ainda está ativo. Por um breve momento—cerca de meio segundo—se um usuário carrega o menu e rapidamente toca no botão hamburger (um caso raro, mas ainda possível), o menu antigo do tema pode aparecer e causar um erro visual.
 
 <details><summary>O Navi+ fornece uma solução simples para otimizar a experiência do usuário e a velocidade conforme os seguintes passos</summary>
 <p><strong>Por que você precisa fazer isso? O Navi+ já não é rápido?</strong></p>
@@ -116,8 +116,8 @@ Não é algo que você precisa corrigir imediatamente, mas a longo prazo é impo
 <hr />
 <h4>Qual é a minha solução?</h4>
 <p>Atualmente, o Navi+ tem alta prioridade ao carregar em sites Shopify. No entanto, ainda há um certo atraso. Vamos abordar esses problemas um por um aqui:</p>
-<p><strong>Slide Menu: Adicione um efeito de carregamento e bloqueie o seletor de acionamento</strong></p>
-<p>Muito simples: basta inserir o seletor CSS que você usa para o Slide Menu na seção de embed do aplicativo Navi+ (veja a imagem abaixo).</p>
+<p><strong>Hamburger Menu: Adicione um efeito de carregamento e bloqueie o seletor de acionamento</strong></p>
+<p>Muito simples: basta inserir o seletor CSS que você usa para o Hamburger Menu na seção de embed do aplicativo Navi+ (veja a imagem abaixo).</p>
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2FYlq4CLWLSuRLKnmYmBHj%2F1.1.png?alt=media&#x26;token=c806da22-bcf7-4bfe-b88c-b5e17d95803b" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2FEIocXFLDBcobQR68F7QI%2F1.2.png?alt=media&#x26;token=f7fc10da-d538-4e33-aa46-55b40223f417" alt=""><figcaption></figcaption></figure>
@@ -131,7 +131,7 @@ Não é algo que você precisa corrigir imediatamente, mas a longo prazo é impo
 <li>Não deixe sufixo se você quiser que se aplique em ambas as plataformas.</li>
 </ul>
 <p><strong>Atualização: Visualização instantânea do esqueleto de carregamento</strong></p>
-<p>Assim que o usuário toca o acionador enquanto Navi+ ainda está carregando, um gaveta esqueleto leve aparece imediatamente — um painel de espaço reservado com barras de brilho animadas — em vez de deixar o toque sem feedback visível. Ela desaparece automaticamente e passa o controle para o Slide Menu real no momento em que Navi+ termina de carregar. Tocar no botão fechar ou no fundo escurecido cancela o toque pendente, para que o menu não se abra repentinamente depois.</p>
+<p>Assim que o usuário toca o acionador enquanto Navi+ ainda está carregando, um gaveta esqueleto leve aparece imediatamente — um painel de espaço reservado com barras de brilho animadas — em vez de deixar o toque sem feedback visível. Ela desaparece automaticamente e passa o controle para o Hamburger Menu real no momento em que Navi+ termina de carregar. Tocar no botão fechar ou no fundo escurecido cancela o toque pendente, para que o menu não se abra repentinamente depois.</p>
 <p>Você pode personalizar a aparência do esqueleto adicionando opções extras dentro dos mesmos parênteses usados para <strong>(M)</strong>/<strong>(D)</strong> acima, separadas por <code>|</code>:</p>
 <pre class="codehilite"><code>.your-hamburger-selector (Device:M,D | Color:#1a1a1a | Direction:left | Width:85%)
 </code></pre>

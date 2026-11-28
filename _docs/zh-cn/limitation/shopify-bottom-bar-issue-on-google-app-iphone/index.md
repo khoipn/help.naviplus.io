@@ -20,7 +20,7 @@ title: Shopify底部栏在iPhone Google应用中的显示问题
 问题仅在以下条件下发生：
 
 * 网站运行在 **Shopify** 上
-* 存在**底部导航栏**（Navi+或其他应用），或**悬浮操作按钮（FAB）**（如聊天小部件、积分按钮等）
+* 存在**底部导航栏**（Navi+或其他应用），或**悬浮操作按钮（Floating Button）**（如聊天小部件、积分按钮等）
 * 用户**通过iPhone上的Google应用打开网站**（通常是搜索后点击进入网站）
 
 使用以下浏览器打开网站时**不会**出现此问题：
@@ -54,13 +54,13 @@ Google应用使用特殊方式渲染网站（Apple的WebView）。这个渲染�
 不是。\
 这是**iPhone上Google应用**的固有bug，已经存在多年。
 
-即使禁用Navi+，其他显示底部栏或FAB的Shopify应用在Google应用内仍会遇到相同问题。
+即使禁用Navi+，其他显示底部栏或Floating Button的Shopify应用在Google应用内仍会遇到相同问题。
 
 ***
 
 ### 4. 此问题无法完全修复的证据
 
-* 许多包含底部栏或FAB的Shopify应用都遇到完全相同的问题。
+* 许多包含底部栏或Floating Button的Shopify应用都遇到完全相同的问题。
 * 即使是Shopify内置功能在Google应用内也表现出类似行为。
 * 这是开发者社区中众所周知的问题，但Google应用尚未解决。
 * 用户**点击屏幕任意位置**后问题消失 → Google应用强制重新渲染并重新计算正确高度。

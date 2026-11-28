@@ -62,10 +62,10 @@ CSSセレクターは、ウェブページ上の特定のHTML要素をターゲ�
 
 ステップ3: CSSセレクターを入力し、以下の3つの公開オプションのいずれかを選択します。
 
-<details><summary>オプション1: 前に挿入（グリッドメニューに最も一般的）</summary>
+<details><summary>オプション1: 前に挿入（Category Gridに最も一般的）</summary>
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2FFdsoRiQZP0I26RofqljL%2FHelp.MenuTree.1.4.2.png?alt=media&#x26;token=51fec431-31e7-4bce-8c22-50a84664ee65" alt=""><figcaption></figcaption></figure>
 <p>Navi+メニューを選択した要素の<strong>前</strong>に即座に挿入します。</p>
-<p><strong>例:</strong> CSSセレクター <code>main</code> → グリッドメニューがページのメインコンテンツエリアの上に表示されます。</p>
+<p><strong>例:</strong> CSSセレクター <code>main</code> → Category Gridがページのメインコンテンツエリアの上に表示されます。</p>
 <p>Shopifyテーマ（Dawn、Sense、Savor、Horizon）用の一般的なCSSセレクター:</p>
 <ul>
 <li><code>main</code> — ほとんどのShopifyテーマ</li>
@@ -76,7 +76,7 @@ CSSセレクターは、ウェブページ上の特定のHTML要素をターゲ�
 
 <details><summary>オプション2: 後に挿入</summary>
 <p>Navi+メニューを選択した要素の<strong>後</strong>に即座に挿入します。</p>
-<p><strong>例:</strong> CSSセレクター <code>header</code> → グリッドメニューがヘッダーのすぐ下に表示されます。</p>
+<p><strong>例:</strong> CSSセレクター <code>header</code> → Category Gridがヘッダーのすぐ下に表示されます。</p>
 <p>Shopifyテーマ（Dawn、Sense、Savor、Horizon）用の一般的なCSSセレクター:</p>
 <ul>
 <li><code>header</code> — ほとんどのShopifyテーマ</li>
@@ -86,7 +86,7 @@ CSSセレクターは、ウェブページ上の特定のHTML要素をターゲ�
 </details>
 
 <details><summary>オプション3: 置換</summary>
-<p>ほとんどのShopifyストアには置き換えるための組み込みのグリッドメニュー要素がありません。前に挿入 <code>main</code> が推奨されるアプローチです。</p>
+<p>ほとんどのShopifyストアには置き換えるための組み込みのCategory Grid要素がありません。前に挿入 <code>main</code> が推奨されるアプローチです。</p>
 <p>テーマに置き換えたいグリッドスタイルの要素がある場合は、<a href="/docs/usage/debug-mode-find-css-selectors/">デバッグモード</a>または<a href="/docs/usage/general/find-css-selector/">ブラウザDevTools</a>を使用してそのセレクターを見つけてください。</p>
 </details>
 
@@ -113,7 +113,7 @@ CSSセレクターがモバイル、デスクトップ、または両方に適�
 
 <details><summary>Shopifyテーマにこのメニューをセクション/ブロックとして追加するためのガイド</summary>
 <p>以下は、ShopifyテーマにNavi+メニューをセクション/ブロックとして挿入するための詳細なガイドです。この方法では、標準的でShopifyがサポートする方法でメニューを追加できますが、Navi+が提供する他の方法ほど柔軟ではありません。</p>
-<p>この方法は<strong>メガメニュー</strong>と<strong>グリッドメニュー</strong>に適用されます。<strong>タブバー</strong>、<strong>FAB</strong>、または<strong>スライドメニュー</strong>には<strong>適用されません</strong>。</p>
+<p>この方法は<strong>メガメニュー</strong>と<strong>Category Grid</strong>に適用されます。<strong>Bottom Tab Bar</strong>、<strong>Floating Button</strong>、または<strong>Hamburger Menu</strong>には<strong>適用されません</strong>。</p>
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2FcdnKqInMqe14B9NBOTqr%2FHelp.MenuTree.1.1.7.png?alt=media&#x26;token=dcac5183-9433-4a11-bf2e-6508101ab089" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2FF5RAjnmtKv4kXRhIMxaV%2FHelp.MenuTree.1.1.8.png?alt=media&#x26;token=8eb3748c-16c6-4508-aebe-781d00c2a8d0" alt=""><figcaption></figcaption></figure>

@@ -1,5 +1,5 @@
 ---
-description: '**Tab Bar** - conosciuta anche come Bottom Navigation Bar, Bottom Nav, o Tab Navigation - è uno stile di navigazione moderno utilizzato da marchi globali come Shein, ASOS, Zara, E...'
+description: '**Bottom Tab Bar** - conosciuta anche come Bottom Navigation Bar, Bottom Nav, o Tab Navigation - è uno stile di navigazione moderno utilizzato da marchi globali come Shein, ASOS, Zara, E...'
 lang: it
 layout: default
 permalink: /it/docs/usage/tabbar-bottom-navigation/how-to-use/
@@ -7,7 +7,7 @@ title: Come si usa?
 ---
 # Come si usa?
 
-**Tab Bar** - conosciuta anche come Bottom Navigation Bar, Bottom Nav, o Tab Navigation - è uno stile di navigazione moderno utilizzato da marchi globali come Shein, ASOS, Zara, Etsy, H&M, Nike e Uniqlo per migliorare l'esperienza utente mobile. Funziona bene per siti web di tutte le dimensioni ed è efficace sia su mobile che su desktop.
+**Bottom Tab Bar** - conosciuta anche come Bottom Navigation Bar, Bottom Nav, o Tab Navigation - è uno stile di navigazione moderno utilizzato da marchi globali come Shein, ASOS, Zara, Etsy, H&M, Nike e Uniqlo per migliorare l'esperienza utente mobile. Funziona bene per siti web di tutte le dimensioni ed è efficace sia su mobile che su desktop.
 
 **Vantaggi principali:**
 

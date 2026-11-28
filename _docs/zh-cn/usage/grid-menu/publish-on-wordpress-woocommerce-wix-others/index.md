@@ -17,7 +17,7 @@ title: 在Squarespace / 其他平台上发布
 
 ### 1. 在您的网站上嵌入Navi+
 
-此实施方法适用于Navi+当前支持的所有菜单类型，包括：Tabbar、Mega menu、Slide menu、FAB和Grid menu。此代码只需使用一次即可适用于所有菜单。
+此实施方法适用于Navi+当前支持的所有菜单类型，包括：Bottom Tab Bar、Mega menu、Hamburger Menu、Floating Button和Category Grid。此代码只需使用一次即可适用于所有菜单。
 
 ```html
 <!-- 将此代码插入到网站的<head>中。 (c) naviplus.io -->
@@ -81,8 +81,8 @@ CSS选择器是一种定位网页上特定HTML元素的方法。Navi+使用它�
 
 <details><summary>选项1：插入之前</summary>
 <p>在所选元素<strong>之前</strong>立即插入Navi+菜单。</p>
-<p><strong>示例：</strong> CSS选择器 <code>main</code> → 网格菜单出现在页面的主要内容区域上方，显示为完整部分。</p>
-<p>这是在非Shopify平台上设置网格菜单的最常见方式。</p>
+<p><strong>示例：</strong> CSS选择器 <code>main</code> → Category Grid出现在页面的主要内容区域上方，显示为完整部分。</p>
+<p>这是在非Shopify平台上设置Category Grid的最常见方式。</p>
 <p>此选项的常见CSS选择器：</p>
 <ul>
 <li><code>main</code> — 适用于大多数平台（Webflow、Magento、自定义网站）</li>
@@ -94,7 +94,7 @@ CSS选择器是一种定位网页上特定HTML元素的方法。Navi+使用它�
 
 <details><summary>选项2：插入之后</summary>
 <p>在所选元素<strong>之后</strong>立即插入Navi+菜单。</p>
-<p><strong>示例：</strong> CSS选择器 <code>header</code> → 网格菜单出现在标题下方。</p>
+<p><strong>示例：</strong> CSS选择器 <code>header</code> → Category Grid出现在标题下方。</p>
 <p>此选项的常见CSS选择器：</p>
 <ul>
 <li><code>header</code> — 适用于大多数平台</li>
@@ -106,7 +106,7 @@ CSS选择器是一种定位网页上特定HTML元素的方法。Navi+使用它�
 
 <details><summary>选项3：替换</summary>
 <p>完全用Navi+菜单替换所选元素。原始元素被隐藏，Navi+取而代之。</p>
-<p>大多数平台没有内置的网格菜单，因此替换模式很少适用于此菜单类型。插入之前 <code>main</code> 是推荐的方法。</p>
+<p>大多数平台没有内置的Category Grid，因此替换模式很少适用于此菜单类型。插入之前 <code>main</code> 是推荐的方法。</p>
 <p>如果您的平台确实有一个您想要替换的网格样式导航元素，请使用 <a href="/docs/usage/debug-mode-find-css-selectors/">调试模式</a> 或 <a href="/docs/usage/general/find-css-selector/">浏览器开发者工具</a> 查找其CSS选择器。</p>
 </details>
 
@@ -125,7 +125,7 @@ CSS选择器是一种定位网页上特定HTML元素的方法。Navi+使用它�
 - `main(M)` — 仅在移动设备上插入
 - `main` — 同时在两个平台上插入
 
-这在您希望网格菜单仅在某些设备上出现时，或在移动设备与桌面之间需要不同位置时非常有用。
+这在您希望Category Grid仅在某些设备上出现时，或在移动设备与桌面之间需要不同位置时非常有用。
 
 ***
 

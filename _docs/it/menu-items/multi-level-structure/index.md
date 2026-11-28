@@ -45,8 +45,8 @@ Il limite di profondità dipende dal **tipo di menu**, non dal piano.
 | Tipo di menu | Livelli max |
 |---|:---:|
 | Griglia Mobile | 1 (nessuna nidificazione) |
-| FAB | 2 |
-| Tab Bar, Mega Menu, Slide Menu, Desktop Mega Menu | 3 |
+| Floating Button | 2 |
+| Bottom Tab Bar, Mega Menu, Hamburger Menu, Desktop Mega Menu | 3 |
 
 > Se provi a indentare oltre il limite, l'editor lo bloccherà e mostrerà un messaggio.
 

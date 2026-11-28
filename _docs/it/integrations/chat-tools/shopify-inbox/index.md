@@ -9,4 +9,4 @@ title: Shopify Inbox
 
 Syntax: **open:Inbox**
 
-Apri la chat di Shopify Inbox e nascondi il pulsante flottante predefinito (FAB) per risparmiare spazio.
+Apri la chat di Shopify Inbox e nascondi il pulsante flottante predefinito (Floating Button) per risparmiare spazio.

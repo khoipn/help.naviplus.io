@@ -24,9 +24,9 @@ title: Navi+のインストール
 
 Navi+は、メニューの種類に応じて**3つの異なる展開方法**を使用します。これを事前に理解することで、セットアップ中の時間を節約できます。
 
-### 1. フローティングメニュー — Tab Bar & FAB
+### 1. フローティングメニュー — Bottom Tab Bar & Floating Button
 
-Tab BarとFABは、ページの上に固定位置で浮かぶ**スティッキーメニュー**です。スクロールしても消えません。
+Bottom Tab BarとFloating Buttonは、ページの上に固定位置で浮かぶ**スティッキーメニュー**です。スクロールしても消えません。
 
 <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:0.75rem;margin:1.25rem 0">
   <div style="background:#fff;border:1px solid var(--color-border);border-radius:var(--radius-md);padding:0.875rem 1rem">
@@ -45,9 +45,9 @@ Tab BarとFABは、ページの上に固定位置で浮かぶ**スティッキ�
 
 **一般的な使用例:** 他のフローティング要素 — WhatsApp、Crisp、Messenger、ライブチャットウィジェット — をNavi+メニューアイテムに統合します。これにより、スクリーンスペースが解放され、複数のフローティングアイコンが重なり合う混乱が解消されます。
 
-### 2. ポジションメニュー — Mega Menu & Grid Menu
+### 2. ポジションメニュー — Mega Menu & Category Grid
 
-Mega MenuとGrid Menuは、ページの**特定の位置に配置する必要があります**。これを行う方法はいくつかあります：
+Mega MenuとCategory Gridは、ページの**特定の位置に配置する必要があります**。これを行う方法はいくつかあります：
 
 <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:0.75rem;margin:1.25rem 0">
   <div style="background:#fff;border:1px solid var(--color-border);border-radius:var(--radius-md);padding:0.875rem 1rem">
@@ -66,9 +66,9 @@ Mega MenuとGrid Menuは、ページの**特定の位置に配置する必要が
 
 > **CSSセレクタ**は、ウェブページ上の任意のポイントを特定する方法です — ブラウザが特定の要素をターゲットにする方法です。Navi+は、メニューを正確にどこに挿入するかを知るためにこれを使用します。自分でCSSを書く必要はありません; Navi+には、セレクタを見つけるためのビジュアルピッカーがあります。
 
-### 3. トリガーメニュー — Slide Menu
+### 3. トリガーメニュー — Hamburger Menu
 
-Slide Menuは**自動的には表示されません**。何かがそれをトリガーするまで隠れています：
+Hamburger Menuは**自動的には表示されません**。何かがそれをトリガーするまで隠れています：
 
 <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:0.75rem;margin:1.25rem 0">
   <div style="background:#fff;border:1px solid var(--color-border);border-radius:var(--radius-md);padding:0.875rem 1rem">
@@ -81,11 +81,11 @@ Slide Menuは**自動的には表示されません**。何かがそれをトリ
   </div>
   <div style="background:#fff;border:1px solid var(--color-border);border-radius:var(--radius-md);padding:0.875rem 1rem">
     <div style="font-size:1.4rem;margin-bottom:0.4rem">🔗</div>
-    <strong>別のNavi+メニュー</strong><br>クリックするとSlide Menuが開くTab BarまたはFABアイテム
+    <strong>別のNavi+メニュー</strong><br>クリックするとHamburger Menuが開くBottom Tab BarまたはFloating Buttonアイテム
   </div>
 </div>
 
-これにより、Slide Menuは柔軟性があり、ページに新しい視覚的要素を追加することなく、既存のナビゲーションを置き換えることができます。
+これにより、Hamburger Menuは柔軟性があり、ページに新しい視覚的要素を追加することなく、既存のナビゲーションを置き換えることができます。
 
 ---
 

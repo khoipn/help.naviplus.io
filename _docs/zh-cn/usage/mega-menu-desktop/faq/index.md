@@ -1,5 +1,5 @@
 ---
-description: 两项设置可防止您的桌面大菜单换行或过早切换至移动版本，另一项设置可让您在移动版本中将其显示为侧滑菜单。
+description: 两项设置可防止您的桌面大菜单换行或过早切换至移动版本，另一项设置可让您在移动版本中将其显示为Hamburger Menu。
 lang: zh-cn
 layout: default
 permalink: /zh-cn/docs/usage/mega-menu-desktop/faq/
@@ -124,11 +124,11 @@ title: 常见问题
 | 600px – 768px | 桌面大菜单，箭头按钮保持项目在一行 |
 | 高于 768px | 桌面大菜单，标准行为 |
 
-这两项设置相互独立，仅影响桌面大菜单 — 不影响 Tabbar、FAB、Slide 菜单或移动大菜单。
+这两项设置相互独立，仅影响桌面大菜单 — 不影响 Bottom Tab Bar、Floating Button、Slide 菜单或移动大菜单。
 
 ***
 
-#### 问题 2：如何在移动版本中将桌面大菜单显示为侧滑菜单？
+#### 问题 2：如何在移动版本中将桌面大菜单显示为Hamburger Menu？
 
 有时您想要采用经典的响应式方法：构建一个桌面大菜单，让它在移动设备上自动折叠成 Slide (Hamburger) 菜单，而不是从头开始构建单独的移动菜单。
 
@@ -143,13 +143,13 @@ title: 常见问题
 </div>
 </div>
 
-对于商店的主导航，从一开始为移动设计的菜单 — 专用的 Slide、Grid 或 TabBar 菜单 — 通常值得付出额外的维护工作。
+对于商店的主导航，从一开始为移动设计的菜单 — 专用的 Slide、Grid 或 Bottom Tab Bar 菜单 — 通常值得付出额外的维护工作。
 
-> 折中方案：使用 `Smart responsive` 将桌面大菜单镜像到侧滑菜单（下文步骤），并添加一个可直接打开它的 TabBar 项。将项的 `Link To` 字段设置为 `open:NaviMenu(SF-xxxxxxxxxx)` (Business / Elite) — 使用侧滑菜单的嵌入 ID — 这样移动访问者就能获得真实的底部栏入口点，而不是隐藏的汉堡菜单图标。
+> 折中方案：使用 `Smart responsive` 将桌面大菜单镜像到Hamburger Menu（下文步骤），并添加一个可直接打开它的 Bottom Tab Bar 项。将项的 `Link To` 字段设置为 `open:NaviMenu(SF-xxxxxxxxxx)` (Business / Elite) — 使用Hamburger Menu的嵌入 ID — 这样移动访问者就能获得真实的底部栏入口点，而不是隐藏的汉堡菜单图标。
 
 ##### 设置 Smart responsive
 
-打开您的桌面大菜单 → `Setting → Mobile` → 卡片 `Smart responsive`。它将此菜单的实时引用嵌入到侧滑菜单中 — 您只需在此处编辑内容，移动版本会自动更新。
+打开您的桌面大菜单 → `Setting → Mobile` → 卡片 `Smart responsive`。它将此菜单的实时引用嵌入到Hamburger Menu中 — 您只需在此处编辑内容，移动版本会自动更新。
 
 <div align="center">
 
@@ -193,13 +193,13 @@ title: 常见问题
 </div>
 
 1. 点击 `Copy embed item` 复制此菜单项模板。
-2. 将其粘贴在现有侧滑菜单的 `level 1` — 如果没有，请先创建一个。
+2. 将其粘贴在现有Hamburger Menu的 `level 1` — 如果没有，请先创建一个。
 
 多列布局会自动扁平化：列变成一个竖直列表，列标题被删除，在分开的列原本位置插入分隔线 — 这样访问者只需一次点击就能到达每个链接，而不是两次。
 
-嵌入后，卡片显示 `This menu already shows on mobile` 并提供直接链接到侧滑菜单，您可以随时检查。
+嵌入后，卡片显示 `This menu already shows on mobile` 并提供直接链接到Hamburger Menu，您可以随时检查。
 
 ##### 微调移动副本
 
 - **隐藏仅限桌面的项。** 打开桌面大菜单上的项 → `Visibility` → 打开 `Exclude when embedded`。它保留在桌面上，仅从移动副本中消失。
-- **添加仅限移动的项。** 侧滑菜单不受参考引入内容的限制 — 在嵌入的项旁边添加常规一级项，用于桌面栏不需要的内容：呼叫/WhatsApp 按钮、营业时间、语言切换器或通常位于主题页眉或页脚中的链接。这些项直接存在于侧滑菜单中，完全不影响桌面版本。
+- **添加仅限移动的项。** Hamburger Menu不受参考引入内容的限制 — 在嵌入的项旁边添加常规一级项，用于桌面栏不需要的内容：呼叫/WhatsApp 按钮、营业时间、语言切换器或通常位于主题页眉或页脚中的链接。这些项直接存在于Hamburger Menu中，完全不影响桌面版本。

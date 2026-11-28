@@ -7,7 +7,7 @@ title: Squarespace / その他で公開
 ---
 # Squarespace / その他で公開
 
-> **WordPress をご利用ですか？** 下記の手動埋め込みの代わりに、専用の [Naviplus Menu Builder プラグイン]({{ site.baseurl }}/docs/usage/tabbar-bottom-navigation/publish-on-wordpress/) をご使用ください — テーマの編集が不要で、タブバー用のショートコードも必要ありません。
+> **WordPress をご利用ですか？** 下記の手動埋め込みの代わりに、専用の [Naviplus Menu Builder プラグイン]({{ site.baseurl }}/docs/usage/tabbar-bottom-navigation/publish-on-wordpress/) をご使用ください — テーマの編集が不要で、Bottom Tab Bar用のショートコードも必要ありません。
 
 > **Shopify をご利用ですか？** 専用の [Shopify アプリ](https://apps.shopify.com/pronavi-navigation-design) をインストールしてください — プラットフォームに最適化されており、組み込みの公開オプションが利用できます。
 
@@ -17,7 +17,7 @@ title: Squarespace / その他で公開
 
 ### 1. ウェブサイトに Navi+ を埋め込む
 
-この実装方法は、Navi+ が現在サポートしているすべてのメニュータイプに適しています。タブバー、メガメニュー、スライドメニュー、FAB、グリッドメニューなどが含まれます。このコードは、すべてのメニューに対して 1 回だけ使用する必要があります。
+この実装方法は、Navi+ が現在サポートしているすべてのメニュータイプに適しています。Bottom Tab Bar、メガメニュー、Hamburger Menu、Floating Button、Category Gridなどが含まれます。このコードは、すべてのメニューに対して 1 回だけ使用する必要があります。
 
 ```html
 <!-- ウェブサイトの <head> にこのコードを挿入してください。(c) naviplus.io -->
@@ -59,7 +59,7 @@ title: Squarespace / その他で公開
 
 ### 2. ウェブサイトの任意の位置に Navi+ メニューを挿入する
 
-下記のコードは、異なる挿入情報（特に **埋め込み ID**、例: SF-123456789）を使用して、ウェブサイトで複数回使用できます。ウェブサイトがレンダリングされるとき、条件が満たされると、コードが挿入された位置にメニューが展開されて表示されます。このメニュータイプは Mega メニュー、グリッドメニューなどに適しています。
+下記のコードは、異なる挿入情報（特に **埋め込み ID**、例: SF-123456789）を使用して、ウェブサイトで複数回使用できます。ウェブサイトがレンダリングされるとき、条件が満たされると、コードが挿入された位置にメニューが展開されて表示されます。このメニュータイプは Mega メニュー、Category Gridなどに適しています。
 
 ```html
 <!-- メニュー SF-123456789 が表示される位置にこのコードを挿入してください。(c) naviplus.io -->

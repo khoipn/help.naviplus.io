@@ -54,7 +54,7 @@ checkout, account/login
 
 Il menu è nascosto sulle pagine di checkout e login; visibile ovunque altro.
 
-**Esempio:** Nascondi la Tabbar durante il checkout per evitare di distrarre il cliente.
+**Esempio:** Nascondi la Bottom Tab Bar durante il checkout per evitare di distrarre il cliente.
 
 ---
 

@@ -42,7 +42,7 @@ Passo 3: Seleziona il metodo di visualizzazione
 
 **Metodo 1: Apri questo menu da un altro elemento del menu Navi+ utilizzando la sintassi open:NaviMenu**
 
-Questo metodo consente di aprire un menu a scorrimento quando l'utente fa clic o tocca un elemento del menu di un altro menu Navi+ (ad esempio: su una tabbar, un FAB nell'angolo in basso dello schermo, o un mega menu). Scopi principali di questo metodo:
+Questo metodo consente di aprire un menu a scorrimento quando l'utente fa clic o tocca un elemento del menu di un altro menu Navi+ (ad esempio: su una tabbar, un Floating Button nell'angolo in basso dello schermo, o un mega menu). Scopi principali di questo metodo:
 
 <details><summary>Scopo 1: Maggiore visibilità e esperienza utente mostrando la mappa del sito completa nel menu a scorrimento mantenendola facile da accedere.</summary>
 <p>Il menu a scorrimento è ideale per visualizzare l'intera mappa del sito grazie al suo ampio spazio e layout flessibile, rendendolo perfetto per mostrare l'intero catalogo prodotti, collegamenti a pagine chiave, blog, strumenti di supporto, ecc. Tuttavia, il menu a scorrimento è spesso meno visibile per impostazione predefinita. Per migliorare la scoperta, puoi utilizzare un altro menu Navi+ (come una tabbar) per presentare i tuoi collegamenti più importanti e riconoscibili, e posizionare un elemento di menu evidenziato che attiva il menu a scorrimento. Questo garantisce una migliore visibilità e coinvolgimento degli utenti per il menu a scorrimento.</p>
@@ -133,7 +133,7 @@ Non è qualcosa che devi risolvere immediatamente, ma a lungo termine è importa
 <li>Non lasciare suffisso se vuoi che si applichi su entrambe le piattaforme.</li>
 </ul>
 <p><strong>Aggiornamento: Anteprima istantanea del caricamento dello scheletro</strong></p>
-<p>Non appena l'utente tocca il trigger mentre Navi+ si sta ancora caricando, un cassetto scheletro leggero appare immediatamente — un pannello segnaposto con barre di scintillio animate — invece di lasciare il tocco senza feedback visibile. Svanisce automaticamente e passa al vero Slide Menu nel momento in cui Navi+ termina il caricamento. Toccare il pulsante di chiusura o lo sfondo offuscato annulla il tocco in sospeso, in modo che il menu non si apra improvvisamente dopo.</p>
+<p>Non appena l'utente tocca il trigger mentre Navi+ si sta ancora caricando, un cassetto scheletro leggero appare immediatamente — un pannello segnaposto con barre di scintillio animate — invece di lasciare il tocco senza feedback visibile. Svanisce automaticamente e passa al vero Hamburger Menu nel momento in cui Navi+ termina il caricamento. Toccare il pulsante di chiusura o lo sfondo offuscato annulla il tocco in sospeso, in modo che il menu non si apra improvvisamente dopo.</p>
 <p>Puoi personalizzare l'aspetto dello scheletro aggiungendo opzioni aggiuntive all'interno delle stesse parentesi utilizzate per <strong>(M)</strong>/<strong>(D)</strong> sopra, separate da <code>|</code>:</p>
 <pre class="codehilite"><code>.your-hamburger-selector (Device:M,D | Color:#1a1a1a | Direction:left | Width:85%)
 </code></pre>

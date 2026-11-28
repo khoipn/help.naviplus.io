@@ -3,9 +3,9 @@ description: '- 如何使用？'
 lang: zh-cn
 layout: default
 permalink: /zh-cn/docs/usage/slide-menu-hamburger-menu/
-title: 滑动菜单（汉堡菜单）
+title: Hamburger Menu（汉堡菜单）
 ---
-# 滑动菜单（汉堡菜单）
+# Hamburger Menu（汉堡菜单）
 
 - [如何使用？](https://help.shopifas.com/manual/website/help.naviplus.io/usage/slide-menu-hamburger-menu/how-to-use.md "How to use?")
 - [发布示例](https://help.shopifas.com/manual/website/help.naviplus.io/usage/slide-menu-hamburger-menu/publishing-examples.md "Publishing examples")

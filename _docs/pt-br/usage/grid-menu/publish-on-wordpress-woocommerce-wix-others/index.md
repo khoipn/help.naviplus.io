@@ -17,7 +17,7 @@ Esta página cobre o método de **incorporação de script manual**, que é o ca
 
 ### 1. Incorporar Navi+ no Seu Site
 
-Este método de implementação é adequado para todos os tipos de menu que o Navi+ atualmente suporta, incluindo: Tabbar, Mega menu, Slide menu, FAB e Grid menu. Este código só precisa ser usado uma vez para todos os menus.
+Este método de implementação é adequado para todos os tipos de menu que o Navi+ atualmente suporta, incluindo: Bottom Tab Bar, Mega menu, Hamburger Menu, Floating Button e Category Grid. Este código só precisa ser usado uma vez para todos os menus.
 
 ```html
 <!-- Insira este código no <head> do site. (c) naviplus.io -->

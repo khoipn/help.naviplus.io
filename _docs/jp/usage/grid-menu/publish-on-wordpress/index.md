@@ -1,5 +1,5 @@
 ---
-description: Navi+メニュービルダープラグインを使用して、WordPressにNavi+グリッドメニューを公開します。[naviwp embed_id="..."]ショートコードまたはGutenbergブロックを使用して、表示される場所に挿入します。
+description: Navi+メニュービルダープラグインを使用して、WordPressにNavi+Category Gridを公開します。[naviwp embed_id="..."]ショートコードまたはGutenbergブロックを使用して、表示される場所に挿入します。
 lang: jp
 layout: default
 permalink: /jp/docs/usage/grid-menu/publish-on-wordpress/
@@ -7,7 +7,7 @@ title: WordPressに公開
 ---
 # WordPressに公開
 
-**グリッドメニュー**は**セクション**メニューです — 埋め込んだページの場所にレンダリングされます。カテゴリショートカット、ハブページ、そして"何をしたいですか？"パネルに最適です。WordPressでは、Navi+メニュービルダープラグインがショートコードまたはGutenbergブロックを介して配置され、テーマファイルを編集する必要はありません。
+**Category Grid**は**セクション**メニューです — 埋め込んだページの場所にレンダリングされます。カテゴリショートカット、ハブページ、そして"何をしたいですか？"パネルに最適です。WordPressでは、Navi+メニュービルダープラグインがショートコードまたはGutenbergブロックを介して配置され、テーマファイルを編集する必要はありません。
 
 > 他のプラットフォーム（Wix、Squarespace、Webflow、カスタムサイト）：[Wix / Squarespace / その他に公開]({{ site.baseurl }}/docs/usage/grid-menu/publish-on-wordpress-woocommerce-wix-others/)を参照してください。
 
@@ -16,7 +16,7 @@ title: WordPressに公開
 ## ステップ
 
 1. **プラグインをインストール** — [Navi+メニュービルダープラグインをインストール]({{ site.baseurl }}/docs/integrations/wordpress-woocommerce/install-plugin/)を参照してください。
-2. **外観 → Naviplusメニュービルダー**で**グリッドメニューを作成**します。[グリッドメニュー — 使用方法]({{ site.baseurl }}/docs/usage/grid-menu/how-to-use/)と[レスポンシブグリッドメニュー]({{ site.baseurl }}/docs/usage/grid-menu/responsive-grid-menu/)を参照してください。
+2. **外観 → Naviplusメニュービルダー**で**Category Gridを作成**します。[Category Grid — 使用方法]({{ site.baseurl }}/docs/usage/grid-menu/how-to-use/)と[レスポンシブCategory Grid]({{ site.baseurl }}/docs/usage/grid-menu/responsive-grid-menu/)を参照してください。
 3. **埋め込みIDをコピー**します（例：`SF-123456789`）。
 4. **以下のいずれかの方法を使用して埋め込みます**。
 
@@ -67,9 +67,9 @@ CSSセレクターは、ページ上の特定のHTML要素をターゲットに�
 Navi+アプリで：**ウェブサイトに公開**をクリック → **"挿入/置き換え方式でメニューを公開"**をオンにする → CSSセレクターを入力し、1つのオプションを選択します：
 
 <details><summary>オプションA: 前に挿入</summary>
-<p>選択した要素の直前にグリッドメニューを<strong>挿入</strong>します。フルセクションとして表示されます。</p>
-<p><strong>例：</strong> <code>main</code> → グリッドメニューがメインコンテンツエリアの上に表示されます。</p>
-<p>これはWordPressでのグリッドメニューの最も一般的な設定です。</p>
+<p>選択した要素の直前にCategory Gridを<strong>挿入</strong>します。フルセクションとして表示されます。</p>
+<p><strong>例：</strong> <code>main</code> → Category Gridがメインコンテンツエリアの上に表示されます。</p>
+<p>これはWordPressでのCategory Gridの最も一般的な設定です。</p>
 <p>WordPressテーマの一般的なセレクター：</p>
 <ul>
 <li><code>main</code> — ほとんどのテーマ</li>
@@ -80,8 +80,8 @@ Navi+アプリで：**ウェブサイトに公開**をクリック → **"挿入
 </details>
 
 <details><summary>オプションB: 後に挿入</summary>
-<p>選択した要素の直後にグリッドメニューを<strong>挿入</strong>します。</p>
-<p><strong>例：</strong> <code>header</code> → グリッドメニューがヘッダーのすぐ下に表示されます。</p>
+<p>選択した要素の直後にCategory Gridを<strong>挿入</strong>します。</p>
+<p><strong>例：</strong> <code>header</code> → Category Gridがヘッダーのすぐ下に表示されます。</p>
 <p>WordPressテーマの一般的なセレクター：</p>
 <ul>
 <li><code>header</code> — ほとんどのテーマ</li>
@@ -91,7 +91,7 @@ Navi+アプリで：**ウェブサイトに公開**をクリック → **"挿入
 </details>
 
 <details><summary>オプションC: 置き換え</summary>
-<p>ほとんどのWordPressサイトには置き換えるための組み込みのグリッドメニュー要素がありません。前に挿入する<code>main</code>が推奨されるアプローチです。</p>
+<p>ほとんどのWordPressサイトには置き換えるための組み込みのCategory Grid要素がありません。前に挿入する<code>main</code>が推奨されるアプローチです。</p>
 <p>テーマに置き換えたいグリッドスタイルの要素がある場合は、<a href="/docs/usage/debug-mode-find-css-selectors/">デバッグモード</a>または<a href="/docs/usage/general/find-css-selector/">ブラウザDevTools</a>を使用してそのセレクターを見つけてください。</p>
 </details>
 
@@ -105,13 +105,13 @@ Navi+アプリで：**ウェブサイトに公開**をクリック → **"挿入
 | `(D)` | デスクトップのみ |
 | *(なし)* | 両方 |
 
-例：`main(D)` — グリッドメニューをデスクトップのみに挿入します。
+例：`main(D)` — Category Gridをデスクトップのみに挿入します。
 
 ---
 
 ## モバイルのヒント
 
-- **[レスポンシブグリッドメニュー]({{ site.baseurl }}/docs/usage/grid-menu/responsive-grid-menu/)**を使用して、ブレークポイントごとに列数を切り替えます — 例：デスクトップで4列、モバイルで2列。
+- **[レスポンシブCategory Grid]({{ site.baseurl }}/docs/usage/grid-menu/responsive-grid-menu/)**を使用して、ブレークポイントごとに列数を切り替えます — 例：デスクトップで4列、モバイルで2列。
 - タイルの内容は短く保ちます — アイコン、1語または2語のラベル、オプションで小さな説明。長いラベルは予測不可能に折り返されます。
 - パディングを含めて、タップターゲットは少なくとも44 × 44 pxを目指します。
 
@@ -127,4 +127,4 @@ Navi+アプリで：**ウェブサイトに公開**をクリック → **"挿入
 
 - [WordPress / WooCommerce — 概要]({{ site.baseurl }}/docs/integrations/wordpress-woocommerce/)
 - [WordPressでメニューを公開する]({{ site.baseurl }}/docs/integrations/wordpress-woocommerce/publish-menus/)
-- [レスポンシブグリッドメニュー]({{ site.baseurl }}/docs/usage/grid-menu/responsive-grid-menu/)
+- [レスポンシブCategory Grid]({{ site.baseurl }}/docs/usage/grid-menu/responsive-grid-menu/)

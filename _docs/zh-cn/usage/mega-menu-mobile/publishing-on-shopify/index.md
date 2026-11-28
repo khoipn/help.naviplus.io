@@ -96,7 +96,7 @@ title: 在 Shopify 上发布
 
 <details><summary>在 Shopify 主题中将此菜单作为部分/区块添加的指南</summary>
 <p>以下是将 Navi+ 菜单作为部分/区块插入到您的 Shopify 主题中的详细指南。此方法允许您以标准的、 Shopify 支持的方式添加菜单，尽管它不如 Navi+ 提供的其他方法灵活。</p>
-<p>此方法适用于<strong>Mega Menus</strong>和<strong>Grid Menus</strong>。它<strong>不适用于</strong><strong>Tabbar</strong>、<strong>FAB</strong>或<strong>Slide Menus</strong>。</p>
+<p>此方法适用于<strong>Mega Menus</strong>和<strong>Category Grids</strong>。它<strong>不适用于</strong><strong>Bottom Tab Bar</strong>、<strong>Floating Button</strong>或<strong>Hamburger Menus</strong>。</p>
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2FcdnKqInMqe14B9NBOTqr%2FHelp.MenuTree.1.1.7.png?alt=media&#x26;token=dcac5183-9433-4a11-bf2e-6508101ab089" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2FF5RAjnmtKv4kXRhIMxaV%2FHelp.MenuTree.1.1.8.png?alt=media&#x26;token=8eb3748c-16c6-4508-aebe-781d00c2a8d0" alt=""><figcaption></figcaption></figure>

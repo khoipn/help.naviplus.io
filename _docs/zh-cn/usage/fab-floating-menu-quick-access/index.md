@@ -3,9 +3,9 @@ description: '- 如何使用？'
 lang: zh-cn
 layout: default
 permalink: /zh-cn/docs/usage/fab-floating-menu-quick-access/
-title: FAB - 浮动菜单 / 快速访问
+title: Floating Button - 浮动菜单 / 快速访问
 ---
-# FAB - 浮动菜单 / 快速访问
+# Floating Button - 浮动菜单 / 快速访问
 
 - [如何使用？](https://help.shopifas.com/manual/website/help.naviplus.io/usage/fab-floating-menu-quick-access/how-to-use.md "How to use?")
 - [在 Shopify 上发布](https://help.shopifas.com/manual/website/help.naviplus.io/usage/fab-floating-menu-quick-access/publishing-on-shopify.md "Publishing on Shopify")

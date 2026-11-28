@@ -18,7 +18,7 @@ Navi+ 在 Wix 上作为**原生 Wix 应用市场应用**运行。**移动大型�
 ## 步骤
 
 1. **从 [Wix 应用市场](https://www.wix.com/app-market)安装 Navi+** ——它在你的 Wix 仪表板内打开，已连接到你的网站。
-2. **构建你的移动大型菜单** ——请参见[大型菜单（移动）——如何使用]({{ site.baseurl }}/docs/usage/mega-menu-mobile/how-to-use/)。
+2. **构建你的移动大型菜单** ——请参见[Top Tab Bar——如何使用]({{ site.baseurl }}/docs/usage/mega-menu-mobile/how-to-use/)。
 3. **发布** ——编辑器的发布面板为你自动定位现有汉堡菜单按钮；只需发布（状态：已发布）。
 
 Navi+ 通过 Wix 的嵌入脚本自动嵌入并自动连接触发器——无需代码，无需主题编辑。
@@ -39,5 +39,5 @@ Wix 上的 Navi+ 通过 **Wix** 计费——免费版本加上 **Starter、Busin
 
 ## 相关
 
-- [大型菜单（移动）——如何使用]({{ site.baseurl }}/docs/usage/mega-menu-mobile/how-to-use/)
+- [Top Tab Bar——如何使用]({{ site.baseurl }}/docs/usage/mega-menu-mobile/how-to-use/)
 - [安装 Navi+]({{ site.baseurl }}/docs/how-to-install-navi/)

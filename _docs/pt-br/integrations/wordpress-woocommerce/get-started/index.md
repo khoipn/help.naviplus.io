@@ -36,7 +36,7 @@ Você **não** precisa criar uma conta Navi+ antes de instalar o plugin — a pr
 
 ## 3. Desenhe o layout
 
-Dentro do editor, escolha um tipo de menu (Tab Bar, Slide / hamburger, Mega Menu, Grid, FAB), e então desenhe o layout. Documentos do editor:
+Dentro do editor, escolha um tipo de menu (Bottom Tab Bar, Hamburger Menu, Mega Menu, Grid, Floating Button), e então desenhe o layout. Documentos do editor:
 
 - [Visão geral dos tipos de menu]({{ site.baseurl }}/docs/usage/explore-common-menus/)
 - [Itens de menu — itens, links, ícones, badges]({{ site.baseurl }}/docs/menu-items/item-overview/)
@@ -48,7 +48,7 @@ A estrutura e os estilos do menu são armazenados no serviço Navi+; o WordPress
 
 ## 4. Verifique a conexão
 
-Abra a parte frontal do seu site. Menus fixos (Tab Bar, FAB) que você marcar como **Publicado** no editor aparecem automaticamente em todo o site.
+Abra a parte frontal do seu site. Menus fixos (Bottom Tab Bar, Floating Button) que você marcar como **Publicado** no editor aparecem automaticamente em todo o site.
 
 Para confirmar que o runtime está carregando, use:
 
@@ -59,4 +59,4 @@ Para confirmar que o runtime está carregando, use:
 
 ## Próximo passo
 
-Para Mega Menu e Grid Menu — colocados em locais específicos em uma página — veja **[Publique seus menus]({{ site.baseurl }}/docs/integrations/wordpress-woocommerce/publish-menus/)** para o `[naviwp]` shortcode e bloco Gutenberg.
+Para Mega Menu e Category Grid — colocados em locais específicos em uma página — veja **[Publique seus menus]({{ site.baseurl }}/docs/integrations/wordpress-woocommerce/publish-menus/)** para o `[naviwp]` shortcode e bloco Gutenberg.

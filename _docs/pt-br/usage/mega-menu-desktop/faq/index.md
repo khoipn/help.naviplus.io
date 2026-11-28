@@ -1,5 +1,5 @@
 ---
-description: Duas configurações impedem que seu Menu Mega Desktop quebre em uma segunda linha ou mude para mobile muito cedo, e uma permite exibi-lo como um menu Slide no mobile.
+description: Duas configurações impedem que seu Desktop Mega Menu quebre em uma segunda linha ou mude para mobile muito cedo, e uma permite exibi-lo como um Hamburger Menu no mobile.
 lang: pt-br
 layout: default
 permalink: /pt-br/docs/usage/mega-menu-desktop/faq/
@@ -7,7 +7,7 @@ title: FAQ
 ---
 # FAQ
 
-#### Pergunta 1: Como faço para impedir que meu Menu Mega Desktop quebre em uma segunda linha?
+#### Pergunta 1: Como faço para impedir que meu Desktop Mega Menu quebre em uma segunda linha?
 
 Existem duas situações que podem quebrar o layout de uma barra de Menu Mega desktop: muitos itens de nível superior ou o site visualizado em uma janela mais estreita que um desktop padrão. Duas configurações em `Setting → Layout → Desktop` resolvem isso — nenhum código necessário.
 
@@ -121,16 +121,16 @@ Exemplo: ponto de quebra = `600` com navegação de overflow do menu ativada:
 | Largura da tela | Comportamento |
 |---|---|
 | Abaixo de 600px | Mobile / menu de hambúrguer |
-| 600px – 768px | Menu Mega Desktop, botão de seta mantém os itens em uma linha |
-| Acima de 768px | Menu Mega Desktop, comportamento padrão |
+| 600px – 768px | Desktop Mega Menu, botão de seta mantém os itens em uma linha |
+| Acima de 768px | Desktop Mega Menu, comportamento padrão |
 
-Essas duas configurações são independentes e afetam apenas o Menu Mega Desktop — não o Tabbar, FAB, menu Slide ou Mobile Mega Menu.
+Essas duas configurações são independentes e afetam apenas o Desktop Mega Menu — não o Bottom Tab Bar, Floating Button, Hamburger Menu ou Top Tab Bar.
 
 ***
 
-#### Pergunta 2: Como posso exibir meu Menu Mega Desktop como um menu Slide no mobile?
+#### Pergunta 2: Como posso exibir meu Desktop Mega Menu como um Hamburger Menu no mobile?
 
-Às vezes você quer a abordagem responsiva clássica: construir um Menu Mega Desktop e deixá-lo se colapsar em um menu Slide (Hamburger) no mobile automaticamente, em vez de construir um menu mobile separado do zero.
+Às vezes você quer a abordagem responsiva clássica: construir um Desktop Mega Menu e deixá-lo se colapsar em um Hamburger Menu (Hamburger) no mobile automaticamente, em vez de construir um menu mobile separado do zero.
 
 <div style="display:flex;gap:1rem;flex-wrap:wrap;margin:1.25rem 0;">
 <div style="flex:1 1 260px;border-left:3px solid #1a7a4f;background:#e6f4ed;padding:0.85rem 1.1rem;border-radius:0 8px 8px 0;">
@@ -143,13 +143,13 @@ Essas duas configurações são independentes e afetam apenas o Menu Mega Deskto
 </div>
 </div>
 
-Para a navegação principal de uma loja, um menu projetado para mobile desde o início — um menu Slide, Grid ou TabBar dedicado — geralmente vale a pena o esforço adicional de manutenção.
+Para a navegação principal de uma loja, um menu projetado para mobile desde o início — um Hamburger Menu, Grid ou Bottom Tab Bar dedicado — geralmente vale a pena o esforço adicional de manutenção.
 
-> Caminho do meio: espelhe o Menu Mega Desktop em um menu Slide com `Smart responsive` (etapas abaixo) e adicione um item TabBar que o abre diretamente. Defina o campo `Link To` do item como `open:NaviMenu(SF-xxxxxxxxxx)` (Business / Elite) — usando o ID de incorporação do menu Slide — para que os visitantes mobile recebam um ponto de entrada real na barra inferior em vez de um ícone de hambúrguer oculto.
+> Caminho do meio: espelhe o Desktop Mega Menu em um Hamburger Menu com `Smart responsive` (etapas abaixo) e adicione um item Bottom Tab Bar que o abre diretamente. Defina o campo `Link To` do item como `open:NaviMenu(SF-xxxxxxxxxx)` (Business / Elite) — usando o ID de incorporação do Hamburger Menu — para que os visitantes mobile recebam um ponto de entrada real na barra inferior em vez de um ícone de hambúrguer oculto.
 
 ##### Configurar responsivo inteligente
 
-Abra seu Menu Mega Desktop → `Setting → Mobile` → card `Smart responsive`. Ele incorpora uma referência ativa deste menu em um menu Slide — você continua editando conteúdo apenas aqui, e a versão mobile se atualiza automaticamente.
+Abra seu Desktop Mega Menu → `Setting → Mobile` → card `Smart responsive`. Ele incorpora uma referência ativa deste menu em um Hamburger Menu — você continua editando conteúdo apenas aqui, e a versão mobile se atualiza automaticamente.
 
 <div align="center">
 
@@ -193,13 +193,13 @@ Abra seu Menu Mega Desktop → `Setting → Mobile` → card `Smart responsive`.
 </div>
 
 1. Clique em `Copy embed item` para copiar este modelo de item de menu.
-2. Cole-o em `level 1` de um menu Slide existente — ou crie um primeiro se você não tiver um ainda.
+2. Cole-o em `level 1` de um Hamburger Menu existente — ou crie um primeiro se você não tiver um ainda.
 
 Os layouts multi-coluna são achatados automaticamente: as colunas se tornam uma lista vertical, os títulos das colunas são removidos e uma linha divisória é inserida onde as colunas separadas costumavam estar — para que os visitantes alcancem cada link em um toque em vez de dois.
 
-Uma vez incorporado, o card mostra `This menu already shows on mobile` com um link direto para o menu Slide, para que você possa verificá-lo a qualquer momento.
+Uma vez incorporado, o card mostra `This menu already shows on mobile` com um link direto para o Hamburger Menu, para que você possa verificá-lo a qualquer momento.
 
 ##### Ajustar a cópia mobile
 
-- **Ocultar itens apenas para desktop.** Abra o item no Menu Mega Desktop → `Visibility` → ative `Exclude when embedded`. Ele permanece no desktop e desaparece apenas da cópia mobile.
-- **Adicionar itens apenas para mobile.** O menu Slide não se limita ao que a referência traz — adicione itens regulares de nível 1 ao lado do incorporado para coisas que a barra desktop não precisa: um botão de chamada/WhatsApp, horário da loja, um alternador de idioma ou links que normalmente vivem no cabeçalho ou rodapé do tema. Estes vivem diretamente no menu Slide e não tocam na versão desktop.
+- **Ocultar itens apenas para desktop.** Abra o item no Desktop Mega Menu → `Visibility` → ative `Exclude when embedded`. Ele permanece no desktop e desaparece apenas da cópia mobile.
+- **Adicionar itens apenas para mobile.** O Hamburger Menu não se limita ao que a referência traz — adicione itens regulares de nível 1 ao lado do incorporado para coisas que a barra desktop não precisa: um botão de chamada/WhatsApp, horário da loja, um alternador de idioma ou links que normalmente vivem no cabeçalho ou rodapé do tema. Estes vivem diretamente no Hamburger Menu e não tocam na versão desktop.

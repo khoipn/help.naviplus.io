@@ -66,6 +66,6 @@ Ative **Adicionar Distintivo** para mostrar um pequeno ponto distintivo no canto
 
 Ative **"Mostrar distintivo (+n) quando itens estiverem no carrinho"** para exibir automaticamente o número de produtos no carrinho.
 
-Perfeito para um item de Carrinho na Tab Bar:
+Perfeito para um item de Carrinho na Bottom Tab Bar:
 - Carrinho vazio → distintivo oculto.
 - 3 itens no carrinho → distintivo mostra **3**.

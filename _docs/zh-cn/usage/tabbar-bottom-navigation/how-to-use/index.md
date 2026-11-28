@@ -1,5 +1,5 @@
 ---
-description: '**Tab Bar** - 也称为底部导航栏、底部导航或标签导航 - 是一种现代导航风格，被全球品牌如 Shein、ASOS、Zara、E... 使用，以增强移动用户体验。'
+description: '**Bottom Tab Bar** - 也称为底部导航栏、底部导航或标签导航 - 是一种现代导航风格，被全球品牌如 Shein、ASOS、Zara、E... 使用，以增强移动用户体验。'
 lang: zh-cn
 layout: default
 permalink: /zh-cn/docs/usage/tabbar-bottom-navigation/how-to-use/
@@ -7,7 +7,7 @@ title: 如何使用？
 ---
 # 如何使用？
 
-**Tab Bar** - 也称为底部导航栏、底部导航或标签导航 - 是一种现代导航风格，被全球品牌如 Shein、ASOS、Zara、Etsy、H&M、Nike 和 Uniqlo 使用，以增强移动用户体验。它适用于所有规模的网站，并在移动和桌面上都有效。
+**Bottom Tab Bar** - 也称为底部导航栏、底部导航或标签导航 - 是一种现代导航风格，被全球品牌如 Shein、ASOS、Zara、Etsy、H&M、Nike 和 Uniqlo 使用，以增强移动用户体验。它适用于所有规模的网站，并在移动和桌面上都有效。
 
 **主要好处：**
 

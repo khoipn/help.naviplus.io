@@ -1,5 +1,5 @@
 ---
-description: Navi+ 是一个可以在任何网站上使用的菜单构建器——Shopify、WordPress、WooCommerce、Wix、Webflow 等等。它让您可以添加 Tab Bars、Mega Menus、Slide Menu...
+description: Navi+ 是一个可以在任何网站上使用的菜单构建器——Shopify、WordPress、WooCommerce、Wix、Webflow 等等。它让您可以添加 Bottom Tab Bars、Mega Menus、Hamburger Menu...
 lang: zh-cn
 layout: default
 permalink: /zh-cn/docs/common-first-questions/
@@ -11,7 +11,7 @@ title: 常见的第一个问题
 
 #### 什么是 Navi+？
 
-Navi+ 是一个可以在任何网站上使用的菜单构建器——Shopify、WordPress、WooCommerce、Wix、Webflow 等等。它让您可以添加 Tab Bars、Mega Menus、Slide Menus、Grid Menus 和 FABs，而无需编写代码。
+Navi+ 是一个可以在任何网站上使用的菜单构建器——Shopify、WordPress、WooCommerce、Wix、Webflow 等等。它让您可以添加 Bottom Tab Bars、Mega Menus、Hamburger Menus、Category Grids 和 Floating Buttons，而无需编写代码。
 
 #### Navi+ 支持哪些平台？
 
@@ -32,7 +32,7 @@ Navi+ 是一个可以在任何网站上使用的菜单构建器——Shopify、W
 
 #### Navi+ 提供多少种菜单类型？
 
-六种：Tab Bar、Slide Menu、FAB、Grid Menu、Mega Menu（移动）和 Mega Menu（桌面）。您可以在同一网站上同时使用多种类型。
+六种：Bottom Tab Bar、Hamburger Menu、Floating Button、Category Grid、Top Tab Bar和 Desktop Mega Menu。您可以在同一网站上同时使用多种类型。
 
 #### 我可以创建多少个菜单？
 

@@ -52,8 +52,8 @@ AI 只构建 **结构框架**（项目、层级、图标）。您应该检查并
 ## 示例描述
 
 - 男装时尚商店：Home、Tops（T 恤、衬衫、夹克）、Pants、Accessories、Sale、Contact。
-- 外卖应用的 5 项标签栏：Home、Search、Cart、Orders、Account。
-- 博客的滑动菜单：最新文章、分类（科技、旅行、美食）、About、Contact。
+- 外卖应用的 5 项Bottom Tab Bar：Home、Search、Cart、Orders、Account。
+- 博客的Hamburger Menu：最新文章、分类（科技、旅行、美食）、About、Contact。
 - 电子产品商店的大菜单，包含 4 个分组：手机、笔记本电脑、配件、Promotions — 每组 4–5 个子项目。
 
 ---

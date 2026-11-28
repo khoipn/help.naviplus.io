@@ -17,7 +17,7 @@ title: Squarespace / その他での公開
 
 ### 1. ウェブサイトにNavi+を埋め込む
 
-この実装方法は、Navi+が現在サポートしているすべてのメニュータイプに適しています。これには、Tabbar、Mega menu、Slide menu、FAB、Grid menuが含まれます。このコードは、すべてのメニューに対して一度だけ使用する必要があります。
+この実装方法は、Navi+が現在サポートしているすべてのメニュータイプに適しています。これには、Bottom Tab Bar、Mega menu、Hamburger Menu、Floating Button、Category Gridが含まれます。このコードは、すべてのメニューに対して一度だけ使用する必要があります。
 
 ```html
 <!-- Insert this code to the <head> of website. (c) naviplus.io -->
@@ -94,7 +94,7 @@ CSSセレクタは、ウェブページ上の特定のHTML要素をターゲッ�
 <details><summary>オプション2：後に挿入</summary>
 <p>Navi+メニューを選択した要素の<strong>後</strong>に即座に挿入します。</p>
 <p><strong>例：</strong> CSSセレクタ<code>header</code> → メニューがヘッダーのすぐ下に表示されます。</p>
-<p>これはデスクトップMega Menuの最も一般的な設定です。</p>
+<p>これはDesktop Mega Menuの最も一般的な設定です。</p>
 <p>このオプションの一般的なCSSセレクタ：</p>
 <ul>
 <li><code>header</code> — ほとんどのプラットフォームで機能します</li>

@@ -1,5 +1,5 @@
 ---
-description: Navi+は、Shopify、WordPress、WooCommerce、Wix、Webflowなど、あらゆるウェブサイトで機能するメニュービルダーです。Tab Bars、Mega Menus、Slide Menuなどを追加できます。
+description: Navi+は、Shopify、WordPress、WooCommerce、Wix、Webflowなど、あらゆるウェブサイトで機能するメニュービルダーです。Bottom Tab Bars、Mega Menus、Hamburger Menuなどを追加できます。
 lang: jp
 layout: default
 permalink: /jp/docs/common-first-questions/
@@ -11,7 +11,7 @@ title: 一般的な最初の質問
 
 #### Navi+とは？
 
-Navi+は、Shopify、WordPress、WooCommerce、Wix、Webflowなど、あらゆるウェブサイトで機能するメニュービルダーです。Tab Bars、Mega Menus、Slide Menus、Grid Menus、FABsをコードを書くことなく追加できます。
+Navi+は、Shopify、WordPress、WooCommerce、Wix、Webflowなど、あらゆるウェブサイトで機能するメニュービルダーです。Bottom Tab Bars、Mega Menus、Hamburger Menus、Category Grids、Floating Buttonsをコードを書くことなく追加できます。
 
 #### Navi+はどのプラットフォームをサポートしていますか？
 
@@ -32,7 +32,7 @@ Navi+は、Shopify、WordPress、WooCommerce、Wix、Webflowなど、あらゆ�
 
 #### Navi+は何種類のメニューを提供していますか？
 
-6種類：Tab Bar、Slide Menu、FAB、Grid Menu、Mega Menu（モバイル）、Mega Menu（デスクトップ）。同じサイトで複数のタイプを一緒に使用できます。
+6種類：Bottom Tab Bar、Hamburger Menu、Floating Button、Category Grid、Top Tab Bar、Desktop Mega Menu。同じサイトで複数のタイプを一緒に使用できます。
 
 #### いくつのメニューを作成できますか？
 

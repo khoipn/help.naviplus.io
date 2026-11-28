@@ -62,10 +62,10 @@ CSS 选择器是一种在您的网页上定位特定 HTML 元素的方法。Navi
 
 步骤 3：输入您的 CSS 选择器并选择以下三种发布选项之一。
 
-<details><summary>选项 1：插入之前（最常见于网格菜单）</summary>
+<details><summary>选项 1：插入之前（最常见于Category Grid）</summary>
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2FFdsoRiQZP0I26RofqljL%2FHelp.MenuTree.1.4.2.png?alt=media&#x26;token=51fec431-31e7-4bce-8c22-50a84664ee65" alt=""><figcaption></figcaption></figure>
 <p>在所选元素<strong>之前</strong>立即插入 Navi+ 菜单。</p>
-<p><strong>示例：</strong> CSS 选择器 <code>main</code> → 网格菜单出现在页面的主要内容区域上方。</p>
+<p><strong>示例：</strong> CSS 选择器 <code>main</code> → Category Grid出现在页面的主要内容区域上方。</p>
 <p>适用于 Shopify 主题的常见 CSS 选择器（Dawn、Sense、Savor、Horizon）：</p>
 <ul>
 <li><code>main</code> — 大多数 Shopify 主题</li>
@@ -76,7 +76,7 @@ CSS 选择器是一种在您的网页上定位特定 HTML 元素的方法。Navi
 
 <details><summary>选项 2：插入之后</summary>
 <p>在所选元素<strong>之后</strong>立即插入 Navi+ 菜单。</p>
-<p><strong>示例：</strong> CSS 选择器 <code>header</code> → 网格菜单出现在标题下方。</p>
+<p><strong>示例：</strong> CSS 选择器 <code>header</code> → Category Grid出现在标题下方。</p>
 <p>适用于 Shopify 主题的常见 CSS 选择器（Dawn、Sense、Savor、Horizon）：</p>
 <ul>
 <li><code>header</code> — 大多数 Shopify 主题</li>
@@ -86,7 +86,7 @@ CSS 选择器是一种在您的网页上定位特定 HTML 元素的方法。Navi
 </details>
 
 <details><summary>选项 3：替换</summary>
-<p>在大多数 Shopify 商店中，没有内置的网格菜单元素可以替换。推荐的方法是插入之前 <code>main</code>。</p>
+<p>在大多数 Shopify 商店中，没有内置的Category Grid元素可以替换。推荐的方法是插入之前 <code>main</code>。</p>
 <p>如果您的主题确实有您想要替换的网格样式元素，请使用 <a href="/docs/usage/debug-mode-find-css-selectors/">调试模式</a> 或 <a href="/docs/usage/general/find-css-selector/">浏览器开发工具</a> 找到其选择器。</p>
 </details>
 
@@ -113,7 +113,7 @@ CSS 选择器是一种在您的网页上定位特定 HTML 元素的方法。Navi
 
 <details><summary>在 Shopify 主题中将此菜单作为部分/区块添加的指南</summary>
 <p>以下是将 Navi+ 菜单作为部分/区块插入到您的 Shopify 主题中的详细指南。此方法允许您以标准的、Shopify 支持的方式添加菜单，尽管它不如 Navi+ 提供的其他方法灵活。</p>
-<p>此方法适用于 <strong>Mega Menus</strong> 和 <strong>Grid Menus</strong>。它 <strong>不适用于</strong> <strong>Tabbar</strong>、<strong>FAB</strong> 或 <strong>Slide Menus</strong>。</p>
+<p>此方法适用于 <strong>Mega Menus</strong> 和 <strong>Category Grids</strong>。它 <strong>不适用于</strong> <strong>Bottom Tab Bar</strong>、<strong>Floating Button</strong> 或 <strong>Hamburger Menus</strong>。</p>
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2FcdnKqInMqe14B9NBOTqr%2FHelp.MenuTree.1.1.7.png?alt=media&#x26;token=dcac5183-9433-4a11-bf2e-6508101ab089" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2FF5RAjnmtKv4kXRhIMxaV%2FHelp.MenuTree.1.1.8.png?alt=media&#x26;token=8eb3748c-16c6-4508-aebe-781d00c2a8d0" alt=""><figcaption></figcaption></figure>

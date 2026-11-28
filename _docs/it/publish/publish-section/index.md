@@ -7,7 +7,7 @@ title: Pubblica sezione — Mega menu & grid
 ---
 # Pubblica Sezione — Mega Menu & Grid
 
-Si applica a: **Mobile Mega Menu**, **Mobile Grid**, **Desktop Mega Menu**
+Si applica a: **Top Tab Bar**, **Category Grid**, **Desktop Mega Menu**
 
 I menu delle sezioni **non sono fluttuanti** — vengono inseriti in una posizione specifica nel layout della pagina. Ci sono due metodi di distribuzione, che possono essere utilizzati insieme:
 
@@ -103,10 +103,10 @@ Tipicamente è necessario solo un metodo.
 
 | Menu | Dispositivo | Note |
 |---|---|---|
-| Mobile Mega Menu | Interruttore desktop disabilitato | Solo mobile |
+| Top Tab Bar | Interruttore desktop disabilitato | Solo mobile |
 | Intestazione Mobile | Interruttore desktop disabilitato | Solo mobile |
 | Desktop Mega Menu | Interruttore mobile disabilitato | Solo desktop |
-| Mobile Grid | Entrambi | Nessuna restrizione |
+| Category Grid | Entrambi | Nessuna restrizione |
 
 ---
 

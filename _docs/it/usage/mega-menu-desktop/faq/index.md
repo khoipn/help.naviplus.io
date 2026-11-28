@@ -1,5 +1,5 @@
 ---
-description: Due impostazioni impediscono al Desktop Mega Menu di andare a capo o di passare al mobile troppo presto, e una ti permette di mostrarlo come menu Slide su mobile.
+description: Due impostazioni impediscono al Desktop Mega Menu di andare a capo o di passare al mobile troppo presto, e una ti permette di mostrarlo come Hamburger Menu su mobile.
 lang: it
 layout: default
 permalink: /it/docs/usage/mega-menu-desktop/faq/
@@ -124,13 +124,13 @@ Esempio: breakpoint = `600` con Menu overflow navigation attivato:
 | 600px – 768px | Desktop Mega Menu, il pulsante freccia mantiene gli elementi su una sola riga |
 | Sopra 768px | Desktop Mega Menu, comportamento standard |
 
-Queste due impostazioni sono indipendenti e influiscono solo sul Desktop Mega Menu — non su Tabbar, FAB, menu Slide o Mobile Mega Menu.
+Queste due impostazioni sono indipendenti e influiscono solo sul Desktop Mega Menu — non su Bottom Tab Bar, Floating Button, Hamburger Menu o Top Tab Bar.
 
 ***
 
-#### Domanda 2: Come posso mostrare il mio Desktop Mega Menu come menu Slide su mobile?
+#### Domanda 2: Come posso mostrare il mio Desktop Mega Menu come Hamburger Menu su mobile?
 
-A volte vuoi l'approccio classico responsive: crea un Desktop Mega Menu e lascialo collassare automaticamente in un menu Slide (Hamburger) su mobile, invece di creare un menu mobile separato da zero.
+A volte vuoi l'approccio classico responsive: crea un Desktop Mega Menu e lascialo collassare automaticamente in un Hamburger Menu (Hamburger) su mobile, invece di creare un menu mobile separato da zero.
 
 <div style="display:flex;gap:1rem;flex-wrap:wrap;margin:1.25rem 0;">
 <div style="flex:1 1 260px;border-left:3px solid #1a7a4f;background:#e6f4ed;padding:0.85rem 1.1rem;border-radius:0 8px 8px 0;">
@@ -143,13 +143,13 @@ A volte vuoi l'approccio classico responsive: crea un Desktop Mega Menu e lascia
 </div>
 </div>
 
-Per la navigazione principale di un negozio, un menu progettato per mobile fin dall'inizio — un menu Slide, Grid o TabBar dedicato — di solito vale la manutenzione extra.
+Per la navigazione principale di un negozio, un menu progettato per mobile fin dall'inizio — un Hamburger Menu, Grid o Bottom Tab Bar dedicato — di solito vale la manutenzione extra.
 
-> Via di mezzo: rispecchia il Desktop Mega Menu in un menu Slide con `Smart responsive` (passaggi sotto), e aggiungi un elemento TabBar che lo apre direttamente. Imposta il campo `Link To` dell'elemento su `open:NaviMenu(SF-xxxxxxxxxx)` (Business / Elite) — usando l'ID embed del menu Slide — così i visitatori mobile hanno un punto di accesso diretto dalla barra inferiore, anziché ricorrere a un'icona hamburger nascosta.
+> Via di mezzo: rispecchia il Desktop Mega Menu in un Hamburger Menu con `Smart responsive` (passaggi sotto), e aggiungi un elemento Bottom Tab Bar che lo apre direttamente. Imposta il campo `Link To` dell'elemento su `open:NaviMenu(SF-xxxxxxxxxx)` (Business / Elite) — usando l'ID embed del Hamburger Menu — così i visitatori mobile hanno un punto di accesso diretto dalla barra inferiore, anziché ricorrere a un'icona hamburger nascosta.
 
 ##### Configura Smart responsive
 
-Apri il tuo Desktop Mega Menu → `Setting → Mobile` → scheda `Smart responsive`. Incorpora un riferimento live di questo menu in un menu Slide — continui a modificare i contenuti solo qui, e la versione mobile si aggiorna automaticamente.
+Apri il tuo Desktop Mega Menu → `Setting → Mobile` → scheda `Smart responsive`. Incorpora un riferimento live di questo menu in un Hamburger Menu — continui a modificare i contenuti solo qui, e la versione mobile si aggiorna automaticamente.
 
 <div align="center">
 
@@ -193,13 +193,13 @@ Apri il tuo Desktop Mega Menu → `Setting → Mobile` → scheda `Smart respons
 </div>
 
 1. Fai clic su `Copy embed item` per copiare questo modello di elemento menu.
-2. Incollalo a `level 1` di un menu Slide esistente — o creane uno prima se non ne hai uno ancora.
+2. Incollalo a `level 1` di un Hamburger Menu esistente — o creane uno prima se non ne hai uno ancora.
 
 I layout multi-colonna vengono appiattiti automaticamente: le colonne diventano un elenco verticale, i titoli delle colonne vengono eliminati e viene inserita una linea divisoria dove le colonne separate si trovavano in precedenza — in modo che i visitatori raggiungono ogni collegamento con un tocco invece di due.
 
-Una volta incorporato, la scheda mostra `This menu already shows on mobile` con un collegamento diretto al menu Slide, in modo da poterlo controllare in qualsiasi momento.
+Una volta incorporato, la scheda mostra `This menu already shows on mobile` con un collegamento diretto al Hamburger Menu, in modo da poterlo controllare in qualsiasi momento.
 
 ##### Perfeziona la copia mobile
 
 - **Nascondi elementi solo desktop.** Apri l'elemento nel Desktop Mega Menu → `Visibility` → attiva `Exclude when embedded`. Rimane su desktop e scompare solo dalla copia mobile.
-- **Aggiungi elementi solo mobile.** Il menu Slide non è limitato a quello che il riferimento porta — aggiungi elementi level-1 regolari proprio accanto a quello incorporato per cose che la barra desktop non ha bisogno: un pulsante call/WhatsApp, orari di negozio, un selezionatore di lingua o collegamenti che normalmente vivono nell'intestazione o nel piè di pagina del tema. Questi vivono direttamente nel menu Slide e non toccano affatto la versione desktop.
+- **Aggiungi elementi solo mobile.** Il Hamburger Menu non è limitato a quello che il riferimento porta — aggiungi elementi level-1 regolari proprio accanto a quello incorporato per cose che la barra desktop non ha bisogno: un pulsante call/WhatsApp, orari di negozio, un selezionatore di lingua o collegamenti che normalmente vivono nell'intestazione o nel piè di pagina del tema. Questi vivono direttamente nel Hamburger Menu e non toccano affatto la versione desktop.

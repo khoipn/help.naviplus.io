@@ -39,7 +39,7 @@ title: 如何使用？
 
 **菜单树** 是任何菜单中最重要的部分——它定义了结构。
 
-这里是一个完整桌面 Mega Menu 的菜单树示例：
+这里是一个完整Desktop Mega Menu 的菜单树示例：
 
 ```
 [+] 菜单  
@@ -111,7 +111,7 @@ title: 如何使用？
 
 #### **1.5. 重要！** “是否为多列菜单项”属性（仅适用于桌面和 Mega 菜单）。
 
-这是一个专门为桌面 Mega 菜单设计的高度专业化功能。当你需要一个具有多列的全屏菜单项时使用。每列可以配置自定义宽度（例如，3/12、4/12、6/12...）。多列菜单项在构建复杂菜单布局时极其强大和灵活，能够满足你的需求。
+这是一个专门为Desktop Mega Menu设计的高度专业化功能。当你需要一个具有多列的全屏菜单项时使用。每列可以配置自定义宽度（例如，3/12、4/12、6/12...）。多列菜单项在构建复杂菜单布局时极其强大和灵活，能够满足你的需求。
 
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2FybsBSjopbkXc3LeUUO11%2FHelp.MenuTree.1.4.3.png?alt=media&#x26;token=a04b3a4a-bbea-40f1-83d6-6dadd0b3288c" alt=""><figcaption></figcaption></figure>
 

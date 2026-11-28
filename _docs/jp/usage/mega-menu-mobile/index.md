@@ -3,9 +3,9 @@ description: '- 使い方は？'
 lang: jp
 layout: default
 permalink: /jp/docs/usage/mega-menu-mobile/
-title: メガメニュー (モバイル)
+title: Top Tab Bar
 ---
-# メガメニュー (モバイル)
+# Top Tab Bar
 
 - [使い方は？](https://help.shopifas.com/manual/website/help.naviplus.io/usage/mega-menu-mobile/how-to-use.md "How to use?")
 - [Shopifyでの公開](https://help.shopifas.com/manual/website/help.naviplus.io/usage/mega-menu-mobile/publishing-on-shopify.md "Publishing on Shopify")

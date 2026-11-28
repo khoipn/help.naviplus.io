@@ -27,8 +27,8 @@ Si prega di prestare attenzione alle scorciatoie da tastiera qui sotto per lavor
 
 Puoi quindi incollarlo nelle impostazioni del **Publish Menu** per:
 
-* Mega Menu / Grid Menu: per inserire il menu prima, dopo o sostituire il selettore CSS target
-* Slide Menu: per attivare il menu a scorrimento quando il selettore CSS target viene cliccato o toccato
+* Mega Menu / Category Grid: per inserire il menu prima, dopo o sostituire il selettore CSS target
+* Hamburger Menu: per attivare il menu a scorrimento quando il selettore CSS target viene cliccato o toccato
 
 **Scorciatoia 2.** Navigare tra i livelli di selettore
 

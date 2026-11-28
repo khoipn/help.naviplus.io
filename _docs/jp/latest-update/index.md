@@ -10,7 +10,7 @@ title: Changelog / Release Notes
 ### April 2026
 
 - **Multi-language menus** now work automatically — Navi+ detects the visitor's language and switches menu labels instantly, no extra setup needed.
-- **Tab Slide** — new layout option that groups menu items into horizontal tabs instead of a flat list (e.g. Men / Women / Sale tabs inside a slide menu).
+- **Tab Slide** — new layout option that groups menu items into horizontal tabs instead of a flat list (e.g. Men / Women / Sale tabs inside a Hamburger Menu).
 - **Color templates** — redesigned color picker with preset palettes. Apply your brand color to the entire menu in seconds.
 - **Unified settings panel** — all advanced options (animations, touch feedback, icons, reusable CSS classes) are now in one place.
 - **WordPress** — faster embed, fewer conflicts with Elementor, Divi, and WPBakery.
@@ -20,7 +20,7 @@ title: Changelog / Release Notes
 ### March 2026
 
 - **Section headers** can now both link to a page and expand children at the same time — tap to expand, click the arrow to navigate.
-- **Grid Menu** layout edge cases on small screens fixed for consistent rendering across all phone sizes.
+- **Category Grid** layout edge cases on small screens fixed for consistent rendering across all phone sizes.
 - **Custom separator colors** — separator lines and touch-highlight colors inside menus can now be set to any color.
 
 ---

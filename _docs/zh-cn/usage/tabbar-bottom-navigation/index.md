@@ -3,9 +3,9 @@ description: '- 如何使用？'
 lang: zh-cn
 layout: default
 permalink: /zh-cn/docs/usage/tabbar-bottom-navigation/
-title: Tabbar (Bottom Navigation)
+title: Bottom Tab Bar (Bottom Navigation)
 ---
-# Tabbar (Bottom Navigation)
+# Bottom Tab Bar (Bottom Navigation)
 
 - [如何使用？](https://help.shopifas.com/manual/website/help.naviplus.io/usage/tabbar-bottom-navigation/how-to-use.md "How to use?")
 - [在 Shopify 上发布](https://help.shopifas.com/manual/website/help.naviplus.io/usage/tabbar-bottom-navigation/publishing-on-shopify.md "Publishing on Shopify")

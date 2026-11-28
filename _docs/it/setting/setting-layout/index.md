@@ -21,7 +21,7 @@ Controlla lo spazio esterno e interno dell'**intero contenitore del menu** — d
 | **Padding Superiore / Destro / Inferiore / Sinistro (px)** | Spazio all'interno del contenitore del menu, prima che gli elementi vengano visualizzati |
 
 **Quando utilizzare:**
-- Spingere un Tabbar sopra la barra di navigazione del browser su iOS: `Margine Inferiore = 34`
+- Spingere un Bottom Tab Bar sopra la barra di navigazione del browser su iOS: `Margine Inferiore = 34`
 - Aggiungere spazio tra un Mega Menu e l'intestazione: `Margine Superiore = 8`
 
 ---
@@ -44,7 +44,7 @@ Valori di riferimento comuni: le intestazioni del tema sono solitamente `1000–
 
 ## Larghezza del Sottomenu
 
-Si applica ai sottomenu a discesa (Tabbar, Mega Menu a colonna singola).
+Si applica ai sottomenu a discesa (Bottom Tab Bar, Mega Menu a colonna singola).
 
 | Campo | Descrizione | Predefinito |
 |---|---|---|

@@ -27,4 +27,4 @@ The **Setting** section controls how your menu **behaves** and **displays**. The
 - **Behavior** — animation speed, expand style, touch feedback
 - **Layout** — padding/margin, z-index, submenu width
 - **Display Rules** — show by URL keyword, device, Shopify page type
-- **Slide** — direction, width, close button *(Slide menu only)*
+- **Slide** — direction, width, close button *(Hamburger Menu only)*

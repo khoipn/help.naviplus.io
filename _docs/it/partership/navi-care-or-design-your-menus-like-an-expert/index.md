@@ -21,7 +21,7 @@ Non tutti sono esperti di tecnologia o design UI/UX, il che rende difficile crea
 
 ### Perché questo servizio è giusto per te?
 
-Scegliere il menu giusto per il tuo sito può essere impegnativo — una barra inferiore per mobile, un menu a griglia per la homepage, un mega menu per desktop, un pulsante di azione flottante (FAB) per il supporto, e un menu a scorrimento per la navigazione completa?
+Scegliere il menu giusto per il tuo sito può essere impegnativo — una barra inferiore per mobile, una Category Grid per la homepage, un mega menu per desktop, un pulsante di azione flottante (Floating Button) per il supporto, e un menu a scorrimento per la navigazione completa?
 
 * Potresti aver bisogno di personalizzare i colori, i font e lo stile del menu per corrispondere al design del tuo sito, ma non essere familiare con gli strumenti.
 * Potresti aver bisogno del parere di esperti UI/UX sull'aspetto visivo e l'ottimizzazione del design del menu.

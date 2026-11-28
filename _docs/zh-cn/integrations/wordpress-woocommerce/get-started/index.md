@@ -36,7 +36,7 @@ title: 创建您的第一个菜单
 
 ## 3. 设计布局
 
-在编辑器中，选择一种菜单类型（Tab Bar、Slide / hamburger、Mega Menu、Grid、FAB），然后设计布局。编辑器文档：
+在编辑器中，选择一种菜单类型（Bottom Tab Bar、Hamburger Menu、Mega Menu、Grid、Floating Button），然后设计布局。编辑器文档：
 
 - [菜单类型概述]({{ site.baseurl }}/docs/usage/explore-common-menus/)
 - [菜单项 — 项目、链接、图标、徽章]({{ site.baseurl }}/docs/menu-items/item-overview/)
@@ -48,7 +48,7 @@ title: 创建您的第一个菜单
 
 ## 4. 验证连接
 
-打开您网站的前端。您在编辑器中标记为**已发布**的粘性菜单（Tab Bar、FAB）会自动出现在整个网站上。
+打开您网站的前端。您在编辑器中标记为**已发布**的粘性菜单（Bottom Tab Bar、Floating Button）会自动出现在整个网站上。
 
 要确认运行时正在加载，可以使用：
 
@@ -59,4 +59,4 @@ title: 创建您的第一个菜单
 
 ## 下一步
 
-对于Mega Menu和Grid Menu——放置在页面的特定位置——请参见 **[发布您的菜单]({{ site.baseurl }}/docs/integrations/wordpress-woocommerce/publish-menus/)** 以获取 `[naviwp]` 短代码和Gutenberg块。
+对于Mega Menu和Category Grid——放置在页面的特定位置——请参见 **[发布您的菜单]({{ site.baseurl }}/docs/integrations/wordpress-woocommerce/publish-menus/)** 以获取 `[naviwp]` 短代码和Gutenberg块。

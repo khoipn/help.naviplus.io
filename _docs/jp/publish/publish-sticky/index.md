@@ -1,13 +1,13 @@
 ---
-description: Navi+でスティッキーメニュー（Tabbar、モバイルヘッダー、FAB）を公開 — Shopifyのアプリ埋め込みまたはグローバルサイトのスクリプトインジェクションを使用。
+description: Navi+でスティッキーメニュー（Bottom Tab Bar、モバイルヘッダー、Floating Button）を公開 — Shopifyのアプリ埋め込みまたはグローバルサイトのスクリプトインジェクションを使用。
 lang: jp
 layout: default
 permalink: /jp/docs/publish/publish-sticky/
-title: 公開スティッキー — Tabbar & FAB
+title: 公開スティッキー — Bottom Tab Bar & Floating Button
 ---
-# 公開スティッキー — Tabbar & FAB
+# 公開スティッキー — Bottom Tab Bar & Floating Button
 
-適用対象: **Tabbar**, **モバイルヘッダー**, **FAB / サポートバー**
+適用対象: **Bottom Tab Bar**, **モバイルヘッダー**, **Floating Button / サポートバー**
 
 スティッキーメニューは浮遊しており — 常に画面に表示され、固定されたDOM位置に付随しません。埋め込み方法は最も簡単で、単一のスクリプトでサイト全体を有効にします。
 
@@ -65,8 +65,8 @@ Shopifyと同様 — トグルを有効にします。
 | メニュー | 制限 |
 |---|---|
 | モバイルヘッダー | デスクトップトグル無効 — モバイルのみ |
-| FAB / サポートバー | 位置セレクタなし（FABは設定タブで独自の位置決めを持っています） |
-| Tabbar | フルモバイル + デスクトップオプションが利用可能 |
+| Floating Button / サポートバー | 位置セレクタなし（Floating Buttonは設定タブで独自の位置決めを持っています） |
+| Bottom Tab Bar | フルモバイル + デスクトップオプションが利用可能 |
 
 ---
 

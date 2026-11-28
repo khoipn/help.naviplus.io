@@ -7,7 +7,7 @@ title: Pubblica su Squarespace / Altri
 ---
 # Pubblica su Squarespace / Altri
 
-> **Sei su WordPress?** Usa il plugin dedicato [Naviplus Menu Builder]({{ site.baseurl }}/docs/usage/fab-floating-menu-quick-access/publish-on-wordpress/) invece dell'embed manuale qui sotto — nessuna modifica al tema, il FAB si rende automaticamente su tutto il sito una volta pubblicato nell'editor.
+> **Sei su WordPress?** Usa il plugin dedicato [Naviplus Menu Builder]({{ site.baseurl }}/docs/usage/fab-floating-menu-quick-access/publish-on-wordpress/) invece dell'embed manuale qui sotto — nessuna modifica al tema, il Floating Button si rende automaticamente su tutto il sito una volta pubblicato nell'editor.
 
 > **Sei su Shopify?** Installa l'app dedicata [Shopify](https://apps.shopify.com/pronavi-navigation-design) — è ottimizzata per la piattaforma con opzioni di pubblicazione integrate.
 
@@ -17,7 +17,7 @@ Questa pagina copre il metodo **embed manuale dello script**, che è il percorso
 
 ### 1. Inserisci Navi+ nel Tuo Sito Web
 
-Questo metodo di implementazione è adatto per tutti i tipi di menu che Navi+ attualmente supporta, inclusi: Tabbar, Mega menu, Slide menu, FAB, e Grid menu. Questo codice deve essere utilizzato solo una volta per tutti i menu.
+Questo metodo di implementazione è adatto per tutti i tipi di menu che Navi+ attualmente supporta, inclusi: Bottom Tab Bar, Mega menu, Hamburger Menu, Floating Button, e Category Grid. Questo codice deve essere utilizzato solo una volta per tutti i menu.
 
 ```html
 <!-- Inserisci questo codice nell'<head> del sito web. (c) naviplus.io -->

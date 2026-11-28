@@ -53,10 +53,10 @@ title: Z-index
 <details><summary><strong>方法3：</strong>根据我们的建议尝试和测试（个人经验）</summary>
 <p>在大多数情况下，如果您没有使用太多应用程序，z-index问题是很少见的。主要问题通常来自于您的菜单与其他界面元素（如菜单面板或购物车面板）之间的重叠。</p>
 <ul>
-<li>对于Navi+的粘性菜单，如Tabbar或FAB：我们建议保持z-index较低，约为2或3。这些菜单占用屏幕空间，如果它们覆盖了功能面板（如购物车），会感觉破损或烦人。</li>
+<li>对于Navi+的粘性菜单，如Bottom Tab Bar或Floating Button：我们建议保持z-index较低，约为2或3。这些菜单占用屏幕空间，如果它们覆盖了功能面板（如购物车），会感觉破损或烦人。</li>
 <li>对于Navi+的部分菜单，如Mega菜单：如果放置在顶部（在标题中），您可以安全地设置一个非常高的z-index（例如2000000000），以确保下拉子菜单不会被其他组件隐藏。</li>
-<li>对于Navi+的网格菜单：z-index没有效果，因为菜单是平面的，没有分层深度。</li>
-<li>对于Navi+的滑动菜单：z-index应设置得非常高（例如2000000000），以避免被其他元素隐藏。</li>
+<li>对于Navi+的Category Grid：z-index没有效果，因为菜单是平面的，没有分层深度。</li>
+<li>对于Navi+的Hamburger Menu：z-index应设置得非常高（例如2000000000），以避免被其他元素隐藏。</li>
 </ul>
 </details>
 

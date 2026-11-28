@@ -11,7 +11,7 @@ Navi+ 完全支持多语言，分为两个部分：
 
 **1) 使用语法自动显示正确的语言。**
 
-例如，想象一下您在网站上显示的 Navi+ Tabbar 有 3 种语言：英语（默认）、法语和越南语。法语的短代码是 `fr`，越南语的短代码是 `vi`。
+例如，想象一下您在网站上显示的 Navi+ Bottom Tab Bar 有 3 种语言：英语（默认）、法语和越南语。法语的短代码是 `fr`，越南语的短代码是 `vi`。
 
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2F6k6V0wCgNOrg7o30S7PT%2FHelp.MenuTree.1.1.2.png?alt=media&#x26;token=5eb3293f-9f55-4917-87e1-dacff684ca9e" alt=""><figcaption></figcaption></figure>
 
@@ -21,7 +21,7 @@ Navi+ 完全支持多语言，分为两个部分：
 Home <fr: Maison> <vi: Trang chủ>
 ```
 
-当您的 Tabbar 显示时，Navi+ 将自动检查当前语言。
+当您的 Bottom Tab Bar 显示时，Navi+ 将自动检查当前语言。
 
 * 如果默认语言是英语，它显示 **Home**。
 * 如果选择法语，它显示 **Maison**。

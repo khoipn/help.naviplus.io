@@ -25,9 +25,9 @@ Navi+ 非常快。它完全部署在领先的 CDN 上，延迟非常低（约 10
 
 目前，Navi+ 在 Shopify 网站加载时具有高优先级。然而，仍然存在一定的延迟。我们将在这里逐一解决这些问题：
 
-#### Slide Menu：添加加载效果并锁定触发选择器
+#### Hamburger Menu：添加加载效果并锁定触发选择器
 
-非常简单：只需将您用于 Slide Menu 的 CSS 选择器输入到 Navi+ 应用的嵌入部分（见下图）。
+非常简单：只需将您用于 Hamburger Menu 的 CSS 选择器输入到 Navi+ 应用的嵌入部分（见下图）。
 
 <figure><img src="https://4226540503-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F4y2gLTmg4ToH5vkorG8s%2Fuploads%2FYlq4CLWLSuRLKnmYmBHj%2F1.1.png?alt=media&#x26;token=c806da22-bcf7-4bfe-b88c-b5e17d95803b" alt=""><figcaption></figcaption></figure>
 

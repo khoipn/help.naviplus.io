@@ -24,9 +24,9 @@ title: 安装 Navi+
 
 Navi+ 使用 **三种不同的部署方法**，具体取决于菜单类型。提前了解这一点可以节省设置时间。
 
-### 1. 浮动菜单 — Tab Bar & FAB
+### 1. 浮动菜单 — Bottom Tab Bar & Floating Button
 
-Tab Bar 和 FAB 是 **粘性菜单**，在页面上以固定位置浮动。它们不会滚动消失。
+Bottom Tab Bar 和 Floating Button 是 **粘性菜单**，在页面上以固定位置浮动。它们不会滚动消失。
 
 <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:0.75rem;margin:1.25rem 0">
   <div style="background:#fff;border:1px solid var(--color-border);border-radius:var(--radius-md);padding:0.875rem 1rem">
@@ -45,9 +45,9 @@ Tab Bar 和 FAB 是 **粘性菜单**，在页面上以固定位置浮动。它�
 
 **一个常见的用例：** 将其他浮动元素——WhatsApp、Crisp、Messenger、实时聊天小部件——整合到 Navi+ 菜单项中。这可以释放屏幕空间，并消除多个浮动图标重叠的杂乱。
 
-### 2. 定位菜单 — Mega Menu & Grid Menu
+### 2. 定位菜单 — Mega Menu & Category Grid
 
-Mega Menu 和 Grid Menu 需要在页面上的 **特定位置** 放置。有几种方法可以做到这一点：
+Mega Menu 和 Category Grid 需要在页面上的 **特定位置** 放置。有几种方法可以做到这一点：
 
 <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:0.75rem;margin:1.25rem 0">
   <div style="background:#fff;border:1px solid var(--color-border);border-radius:var(--radius-md);padding:0.875rem 1rem">
@@ -66,9 +66,9 @@ Mega Menu 和 Grid Menu 需要在页面上的 **特定位置** 放置。有几�
 
 > **CSS 选择器** 是识别网页上任何点的一种方式——它是浏览器定位特定元素的方式。Navi+ 使用它来准确知道在哪里注入您的菜单。您无需自己编写 CSS；Navi+ 有一个可视化选择器，可以为您找到选择器。
 
-### 3. 触发菜单 — Slide Menu
+### 3. 触发菜单 — Hamburger Menu
 
-Slide Menu **不会自行出现**。它保持隐藏，直到某个事件触发它：
+Hamburger Menu **不会自行出现**。它保持隐藏，直到某个事件触发它：
 
 <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:0.75rem;margin:1.25rem 0">
   <div style="background:#fff;border:1px solid var(--color-border);border-radius:var(--radius-md);padding:0.875rem 1rem">
@@ -81,11 +81,11 @@ Slide Menu **不会自行出现**。它保持隐藏，直到某个事件触发�
   </div>
   <div style="background:#fff;border:1px solid var(--color-border);border-radius:var(--radius-md);padding:0.875rem 1rem">
     <div style="font-size:1.4rem;margin-bottom:0.4rem">🔗</div>
-    <strong>另一个 Navi+ 菜单</strong><br>点击时打开 Slide Menu 的 Tab Bar 或 FAB 项
+    <strong>另一个 Navi+ 菜单</strong><br>点击时打开 Hamburger Menu 的 Bottom Tab Bar 或 Floating Button 项
   </div>
 </div>
 
-这使得 Slide Menu 灵活——它可以在不视觉上向页面添加任何新内容的情况下替换您现有的导航。
+这使得 Hamburger Menu 灵活——它可以在不视觉上向页面添加任何新内容的情况下替换您现有的导航。
 
 ---
 

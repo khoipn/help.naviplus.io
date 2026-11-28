@@ -1,13 +1,13 @@
 ---
-description: 在 Navi+ 中发布粘性菜单（Tabbar、移动头部、FAB） — 使用 Shopify 的应用嵌入或全球网站的脚本注入。
+description: 在 Navi+ 中发布粘性菜单（Bottom Tab Bar、移动头部、Floating Button） — 使用 Shopify 的应用嵌入或全球网站的脚本注入。
 lang: zh-cn
 layout: default
 permalink: /zh-cn/docs/publish/publish-sticky/
-title: 发布粘性 — Tabbar & FAB
+title: 发布粘性 — Bottom Tab Bar & Floating Button
 ---
-# 发布粘性 — Tabbar & FAB
+# 发布粘性 — Bottom Tab Bar & Floating Button
 
-适用于: **Tabbar**, **移动头部**, **FAB / 支持栏**
+适用于: **Bottom Tab Bar**, **移动头部**, **Floating Button / 支持栏**
 
 粘性菜单是浮动的 — 它们始终出现在屏幕上，并且不附加到固定的 DOM 位置。嵌入方法是最简单的：通过单个脚本在全站激活。
 
@@ -65,8 +65,8 @@ title: 发布粘性 — Tabbar & FAB
 | 菜单 | 限制 |
 |---|---|
 | 移动头部 | 桌面切换禁用 — 仅限移动 |
-| FAB / 支持栏 | 无位置选择器 (FAB 在设置选项卡中有自己的定位) |
-| Tabbar | 提供完整的移动 + 桌面选项 |
+| Floating Button / 支持栏 | 无位置选择器 (Floating Button 在设置选项卡中有自己的定位) |
+| Bottom Tab Bar | 提供完整的移动 + 桌面选项 |
 
 ---
 

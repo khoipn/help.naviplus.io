@@ -3,11 +3,11 @@ description: Menus de Slide (Contexto) em Navi+ — habilite o toggle e configur
 lang: pt-br
 layout: default
 permalink: /pt-br/docs/publish/publish-slide/
-title: Publicar slide — Menu de slide de contexto
+title: Publicar slide — Hamburger Menu
 ---
-# Publicar Slide — Menu de Slide de Contexto
+# Publicar Slide — Hamburger Menu
 
-Aplica-se a: **Menu de Slide de Contexto**
+Aplica-se a: **Hamburger Menu**
 
 Menus de slide são **diferentes de Sticky**: após a publicação, o menu **não aparece automaticamente** na página. Ele só se abre quando acionado por uma ação. Esta é a principal distinção em relação aos menus Sticky.
 
@@ -66,15 +66,15 @@ open:NaviMenu(ABC123)
 Requer **plano Business ou superior** (necessita de 2+ menus).
 
 **Móvel — casos de uso comuns:**
-- Um Tabbar com um primeiro item como "☰ Menu" que abre o menu de Slide — **a configuração mais comum**
-- Um menu FAB & Suporte com um único item que abre o menu de Slide
-- Um Mega menu Móvel com um item "☰ Menu" sob o cabeçalho
+- Um Bottom Tab Bar com um primeiro item como "☰ Menu" que abre o Hamburger Menu — **a configuração mais comum**
+- Um menu Floating Button & Suporte com um único item que abre o Hamburger Menu
+- Um Top Tab Bar com um item "☰ Menu" sob o cabeçalho
 
 **Desktop — casos de uso comuns:**
 - Um Mega menu Desktop com um item "☰ Menu" — mantém uma experiência consistente com o móvel
 - Um Mega menu Desktop com um único item "☰" colocado antes do logo — espelha o hambúrguer móvel no desktop (requer algum CSS; [entre em contato conosco](mailto:support@naviplus.io) se precisar de ajuda)
-- Um menu FAB & Suporte com um único item que abre o menu de Slide
-- Um Tabbar com um item "☰ Menu"
+- Um menu Floating Button & Suporte com um único item que abre o Hamburger Menu
+- Um Bottom Tab Bar com um item "☰ Menu"
 
 ---
 
@@ -107,7 +107,7 @@ Uma vez configurado, adicione um indicador de carregamento ao elemento substitu�
 
 ### Avançado (Desktop): Sidebar Fixo
 
-Em vez de abrir/fechar, o menu de Slide pode ser exibido como uma barra lateral sempre visível no desktop.
+Em vez de abrir/fechar, o Hamburger Menu pode ser exibido como uma barra lateral sempre visível no desktop.
 
 **Como habilitar:** Vá para **Avançado** → **Direção de Slide-in** → selecione a opção Sidebar Fixa → habilite "Exibir um menu fixo no desktop".
 
@@ -123,7 +123,7 @@ Chame esta função de qualquer lugar no código da página:
 naviman.openNaviMenu('EMBED_ID')
 ```
 
-Adequado para integrar o menu de Slide em UI personalizada sem um seletor fixo.
+Adequado para integrar o Hamburger Menu em UI personalizada sem um seletor fixo.
 
 ---
 

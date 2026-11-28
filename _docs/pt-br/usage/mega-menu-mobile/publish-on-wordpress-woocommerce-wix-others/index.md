@@ -17,7 +17,7 @@ Esta página cobre o método de **incorporação de script manual**, que é o ca
 
 ### 1. Incorpore o Navi+ no Seu Site
 
-Este método de implementação é adequado para todos os tipos de menu que o Navi+ atualmente suporta, incluindo: Tabbar, Mega menu, Slide menu, FAB e Grid menu. Este código só precisa ser usado uma vez para todos os menus.
+Este método de implementação é adequado para todos os tipos de menu que o Navi+ atualmente suporta, incluindo: Bottom Tab Bar, Mega menu, Hamburger Menu, Floating Button e Category Grid. Este código só precisa ser usado uma vez para todos os menus.
 
 ```html
 <!-- Insira este código no <head> do site. (c) naviplus.io -->
@@ -94,7 +94,7 @@ Passo 3: Insira seu Seletor CSS e escolha uma das três opções de publicação
 <details><summary>Opção 2: Inserir Depois</summary>
 <p>Insere o menu Navi+ imediatamente <strong>depois</strong> do elemento selecionado.</p>
 <p><strong>Exemplo:</strong> Seletor CSS <code>header</code> → o menu aparece logo abaixo do cabeçalho.</p>
-<p>Esta é a configuração mais comum para um Mega Menu mobile.</p>
+<p>Esta é a configuração mais comum para um Top Tab Bar.</p>
 <p>Seletores CSS comuns para esta opção:</p>
 <ul>
 <li><code>header</code> — funciona na maioria das plataformas</li>

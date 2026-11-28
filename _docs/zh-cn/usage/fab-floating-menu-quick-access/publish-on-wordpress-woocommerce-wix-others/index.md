@@ -7,7 +7,7 @@ title: 在Squarespace / 其他平台上发布
 ---
 # 在Squarespace / 其他平台上发布
 
-> **在WordPress上？** 使用专用的 [Naviplus Menu Builder plugin]({{ site.baseurl }}/docs/usage/fab-floating-menu-quick-access/publish-on-wordpress/) 而不是下面的手动嵌入 — 无需编辑主题，FAB在编辑器中发布后会自动在整个网站上呈现。
+> **在WordPress上？** 使用专用的 [Naviplus Menu Builder plugin]({{ site.baseurl }}/docs/usage/fab-floating-menu-quick-access/publish-on-wordpress/) 而不是下面的手动嵌入 — 无需编辑主题，Floating Button在编辑器中发布后会自动在整个网站上呈现。
 
 > **在Shopify上？** 安装专用的 [Shopify app](https://apps.shopify.com/pronavi-navigation-design) — 它针对该平台进行了优化，具有内置的发布选项。
 
@@ -17,7 +17,7 @@ title: 在Squarespace / 其他平台上发布
 
 ### 1. 在您的网站上嵌入Navi+
 
-此实施方法适用于Navi+当前支持的所有菜单类型，包括：Tabbar、Mega menu、Slide menu、FAB和Grid menu。此代码只需使用一次即可适用于所有菜单。
+此实施方法适用于Navi+当前支持的所有菜单类型，包括：Bottom Tab Bar、Mega menu、Hamburger Menu、Floating Button和Category Grid。此代码只需使用一次即可适用于所有菜单。
 
 ```html
 <!-- 将此代码插入网站的<head>中。 (c) naviplus.io -->
