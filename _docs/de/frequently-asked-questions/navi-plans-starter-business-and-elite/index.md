@@ -16,8 +16,8 @@ Alle Pläne beinhalten jeden Menütetyp — Bottom Tab Bar, Mega Menu, Hamburger
 <div style="font-size:1.75rem;font-weight:700;line-height:1;margin-bottom:0.25rem">$0</div>
 <div style="font-size:0.8rem;color:var(--color-muted);margin-bottom:1rem">kostenlos für immer</div>
 <div style="display:flex;flex-direction:column;gap:0.45rem;font-size:0.875rem">
-<div>1 Menü</div>
-<div>50.000 Ansichten</div>
+<div>1 Menü live in deinem Shop</div>
+<div>Unbegrenzte Aufrufe</div>
 <div>E-Mail-Support</div>
 <div>SLA 99.00%</div>
 </div>
@@ -28,8 +28,8 @@ Alle Pläne beinhalten jeden Menütetyp — Bottom Tab Bar, Mega Menu, Hamburger
 <div style="font-size:1.75rem;font-weight:700;line-height:1;margin-bottom:0.25rem">$6.25</div>
 <div style="font-size:0.8rem;color:var(--color-muted);margin-bottom:1rem">/ Monat &nbsp;·&nbsp; $62.5/Jahr</div>
 <div style="display:flex;flex-direction:column;gap:0.45rem;font-size:0.875rem">
-<div>Bis zu 4 Menüs</div>
-<div>500.000 Ansichten/Monat</div>
+<div>Bis zu 4 Menüs live</div>
+<div>Unbegrenzte Aufrufe</div>
 <div>Mehrsprachig</div>
 <div>Basic SEO — Menülinks, die Google lesen und indizieren kann</div>
 <div>Bild-Upload</div>
@@ -74,21 +74,20 @@ Alle Pläne beinhalten jeden Menütetyp — Bottom Tab Bar, Mega Menu, Hamburger
 ## Starter — Kostenlos
 
 - Lebenslange Nutzung — $0/Monat, keine Kreditkarte erforderlich
-- 1 Navi+ Menü (jeder Typ: Bottom Tab Bar, Mega Menu, Hamburger Menu, Grid, Floating Button)
-- Bis zu 50.000 Navi+ Ansichten
+- 1 Navi+ Menü live in deinem Shop (jeder Typ: Bottom Tab Bar, Mega Menu, Hamburger Menu, Grid, Floating Button) — beliebig viele Entwürfe möglich
+- Unbegrenzte Navi+ Aufrufe — niemals Werbung
 - Datenanalysen für 30 Tage verfügbar
 - Infrastruktur SLA 99.00%
 - E-Mail-Support
 - Bild-Upload nicht verfügbar — verwenden Sie stattdessen Icons
 - Erweiterte Konfiguration eingeschränkt (Touch-Feedback, Navigationssymbole, Animation, Wiederverwendbare Klassen, Attribute)
-- Werbung kann erscheinen, wenn die Nutzung die Grenze erheblich überschreitet — Sie erhalten eine E-Mail-Benachrichtigung, bevor dies geschieht
 
 ## Business — $6.25/Monat
 
 Alles im Starter, plus:
 
-- Bis zu 4 Navi+ Menüs
-- Bis zu 500.000 Navi+ Ansichten/Monat
+- Bis zu 4 Navi+ Menüs live in deinem Shop
+- Unbegrenzte Navi+ Aufrufe
 - Vollständige Unterstützung für mehrere Sprachen
 - Standard-Bild-Upload — JPG, PNG, dynamisches GIF
 - Statistiken und Datenanalysen
@@ -97,7 +96,6 @@ Alles im Starter, plus:
 - Erweiterte Konfiguration: Touch-Feedback, Navigationssymbole, Animationsstil & -geschwindigkeit, Wiederverwendbare Klassen, Attribute
 - Gutes CDN — hervorragende Leistung für Nordamerika, Europa und Asien
 - 24/7 Support
-- Werbung kann erscheinen, wenn die Nutzung die Grenze erheblich überschreitet — Sie erhalten eine E-Mail-Benachrichtigung, bevor dies geschieht
 
 ## Elite — $15/Monat
 
@@ -130,15 +128,20 @@ Care wird pro Projekt berechnet — erzählen Sie uns, was Sie brauchen, und wir
 
 [Erfahren Sie mehr über Care →](https://naviplus.io/de/pricing/plan-care/)
 
+## Gibt es eine Begrenzung der Aufrufe?
 
-## Was passiert, wenn Sie eine Grenze überschreiten?
+**Nein.** Menüaufrufe sind in jedem Plan unbegrenzt, auch im kostenlosen Starter-Plan. Keine Aufrufgrenze, keine Werbung.
 
-**Navi+ wird niemals Ihre Menüs deaktivieren oder entfernen.** Wir wissen, dass Ihre Navigation für Ihre Besucher entscheidend ist — wir werden eine Live-Website nicht unterbrechen.
+## Was passiert, wenn ich mein Menülimit erreiche?
 
-Hier ist, was tatsächlich passiert:
+Die einzige Planbegrenzung ist, wie viele Menüs **gleichzeitig live in deinem Shop** sind: 1 bei Starter, 4 bei Business, unbegrenzt bei Elite und Care. Du kannst beliebig viele Menüs erstellen und als Entwürfe behalten.
 
-1. **E-Mail-Benachrichtigung** — wir senden Ihnen eine Vorwarnung, bevor wir Maßnahmen ergreifen.
-2. **Werbung kann erscheinen** — wenn Sie über die Grenze bleiben, ohne ein Upgrade durchzuführen, können kleine "Powered by Navi+" Anzeigen in Ihren Menüs erscheinen. Sie beeinträchtigen nicht die Interaktion, sind aber für die Benutzer sichtbar genug, um sie zu bemerken.
-3. **Keine versteckten Funktionen** — Ihre Menüs funktionieren weiterhin genau wie konfiguriert.
+Wenn du ein Menü mehr einschaltest, als dein Plan erlaubt:
 
-Dies gilt für: Starter, der 50.000 Ansichten überschreitet · Business, das 500.000 Ansichten/Monat überschreitet · Herabstufung, während mehr Menüs vorhanden sind, als Ihr Plan erlaubt.
+1. **Deine Änderungen werden gespeichert** — nichts geht verloren.
+2. **Dieses Menü bleibt aus** — eine Meldung lässt dich die Pläne ansehen oder später entscheiden.
+3. **Live-Menüs laufen weiter** — Navi+ deaktiviert oder entfernt niemals ein Live-Menü.
+
+Um es anzuzeigen, schalte ein anderes Menü aus oder führe ein Upgrade durch.
+
+**Du nutzt Navi+ schon vor dem 1. Dezember 2026?** Für deinen Shop ändert sich nichts — deine Menüs funktionieren genau wie heute.

@@ -16,8 +16,8 @@ title: 计划与定价比较
 <div style="font-size:1.75rem;font-weight:700;line-height:1;margin-bottom:0.25rem">$0</div>
 <div style="font-size:0.8rem;color:var(--color-muted);margin-bottom:1rem">免费永久</div>
 <div style="display:flex;flex-direction:column;gap:0.45rem;font-size:0.875rem">
-<div>1 个菜单</div>
-<div>50,000 次浏览</div>
+<div>店铺上线 1 个菜单</div>
+<div>浏览量不限</div>
 <div>电子邮件支持</div>
 <div>SLA 99.00%</div>
 </div>
@@ -28,8 +28,8 @@ title: 计划与定价比较
 <div style="font-size:1.75rem;font-weight:700;line-height:1;margin-bottom:0.25rem">$6.25</div>
 <div style="font-size:0.8rem;color:var(--color-muted);margin-bottom:1rem">/ 月 &nbsp;·&nbsp; $62.5/年</div>
 <div style="display:flex;flex-direction:column;gap:0.45rem;font-size:0.875rem">
-<div>最多 4 个菜单</div>
-<div>每月 500,000 次浏览</div>
+<div>最多 4 个上线菜单</div>
+<div>浏览量不限</div>
 <div>多语言</div>
 <div>Basic SEO — Google可以读取和索引的菜单链接</div>
 <div>图片上传</div>
@@ -74,21 +74,20 @@ title: 计划与定价比较
 ## Starter — 免费
 
 - 终身使用 — $0/月，无需信用卡
-- 1 个 Navi+ 菜单（任何类型：Bottom Tab Bar、Mega Menu、Hamburger Menu、Grid、Floating Button）
-- 最多 50,000 次 Navi+ 浏览
+- 店铺可上线 1 个 Navi+ 菜单（任意类型：Bottom Tab Bar、Mega Menu、Hamburger Menu、Grid、Floating Button）— 草稿数量不限
+- Navi+ 浏览量不限 — 永无广告
 - 数据分析可用 30 天
 - 基础设施 SLA 99.00%
 - 电子邮件支持
 - 不支持图片上传 — 请使用图标
 - 高级配置有限（触摸反馈、导航图标、动画、可重用类、属性）
-- 如果使用量显著超过限制，可能会出现广告 — 在此之前您会收到电子邮件通知
 
 ## Business — $6.25/月
 
 Starter 中的所有内容，外加：
 
-- 最多 4 个 Navi+ 菜单
-- 每月最多 500,000 次 Navi+ 浏览
+- 店铺最多可上线 4 个 Navi+ 菜单
+- Navi+ 浏览量不限
 - 完全支持多语言
 - 标准照片上传 — JPG、PNG、动态 GIF
 - 统计和数据分析
@@ -97,7 +96,6 @@ Starter 中的所有内容，外加：
 - 高级配置：触摸反馈、导航图标、动画样式和速度、可重用类、属性
 - 良好的 CDN — 在北美、欧洲和亚洲的卓越性能
 - 24/7 支持
-- 如果使用量显著超过限制，可能会出现广告 — 在此之前您会收到电子邮件通知
 
 ## Elite — $15/月
 
@@ -130,15 +128,20 @@ Care按项目报价 — 告诉我们您的需求，我们会给您报价。您�
 
 [了解更多关于Care →](https://naviplus.io/zh-cn/pricing/plan-care/)
 
+## 浏览量有限制吗？
 
-## 超出限制时会发生什么？
+**没有。** 所有方案（包括免费的 Starter 方案）的菜单浏览量均不限。没有浏览上限，也没有广告。
 
-**Navi+ 永远不会禁用或删除您的菜单。** 我们知道您的导航对访问者至关重要 — 我们不会破坏一个在线网站。
+## 达到菜单数量上限时会怎样？
 
-实际发生的情况是：
+方案唯一的限制是**店铺同时上线的菜单数量**：Starter 为 1 个，Business 为 4 个，Elite 和 Care 不限。您可以创建任意数量的菜单并保存为草稿。
 
-1. **电子邮件通知** — 在采取任何行动之前，我们会提前通知您。
-2. **可能会出现广告** — 如果您在不升级的情况下超过限制，可能会在您的菜单中出现小的 "Powered by Navi+" 广告。它们不会影响交互，但足够明显让用户注意到。
-3. **没有隐藏功能** — 您的菜单将按配置正常工作。
+如果您开启的菜单超出方案允许的数量：
 
-这适用于：Starter 超过 50,000 次浏览 · Business 超过 500,000 次浏览/月 · 降级时菜单数量超过计划允许的数量。
+1. **您的更改会被保存** — 不会丢失任何内容。
+2. **该菜单保持关闭** — 您会看到提示，可选择查看方案或稍后决定。
+3. **已上线的菜单照常运行** — Navi+ 绝不会停用或删除已上线的菜单。
+
+如需显示该菜单，请关闭其他菜单或升级方案。
+
+**2026 年 12 月 1 日之前就已使用 Navi+？** 您的店铺不会有任何变化——菜单将照常运行。

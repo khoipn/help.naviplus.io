@@ -16,8 +16,8 @@ Tutti i piani includono ogni tipo di menu — Bottom Tab Bar, Mega Menu, Hamburg
 <div style="font-size:1.75rem;font-weight:700;line-height:1;margin-bottom:0.25rem">$0</div>
 <div style="font-size:0.8rem;color:var(--color-muted);margin-bottom:1rem">gratuito per sempre</div>
 <div style="display:flex;flex-direction:column;gap:0.45rem;font-size:0.875rem">
-<div>1 menu</div>
-<div>50.000 visualizzazioni</div>
+<div>1 menu attivo nel negozio</div>
+<div>Visualizzazioni illimitate</div>
 <div>Supporto via email</div>
 <div>SLA 99.00%</div>
 </div>
@@ -28,8 +28,8 @@ Tutti i piani includono ogni tipo di menu — Bottom Tab Bar, Mega Menu, Hamburg
 <div style="font-size:1.75rem;font-weight:700;line-height:1;margin-bottom:0.25rem">$6.25</div>
 <div style="font-size:0.8rem;color:var(--color-muted);margin-bottom:1rem">/ mese &nbsp;·&nbsp; $62.5/anno</div>
 <div style="display:flex;flex-direction:column;gap:0.45rem;font-size:0.875rem">
-<div>Fino a 4 menu</div>
-<div>500.000 visualizzazioni/mese</div>
+<div>Fino a 4 menu attivi</div>
+<div>Visualizzazioni illimitate</div>
 <div>Multi-lingua</div>
 <div>Basic SEO — link di menu che Google può leggere e indicizzare</div>
 <div>Caricamento immagini</div>
@@ -74,21 +74,20 @@ Tutti i piani includono ogni tipo di menu — Bottom Tab Bar, Mega Menu, Hamburg
 ## Starter — Gratuito
 
 - Utilizzo a vita — $0/mese, nessuna carta di credito necessaria
-- 1 menu Navi+ (qualsiasi tipo: Bottom Tab Bar, Mega Menu, Hamburger Menu, Grid, Floating Button)
-- Fino a 50.000 visualizzazioni Navi+
+- 1 menu Navi+ attivo nel tuo negozio (qualsiasi tipo: Bottom Tab Bar, Mega Menu, Hamburger Menu, Grid, Floating Button) — tutte le bozze che vuoi
+- Visualizzazioni Navi+ illimitate — mai pubblicità
 - Analisi dei dati disponibili per 30 giorni
 - SLA infrastruttura 99.00%
 - Supporto via email
 - Caricamento immagini non disponibile — usa invece le icone
 - Configurazione avanzata limitata (Feedback tattile, Icone di navigazione, Animazione, Classi riutilizzabili, Attributi)
-- Gli annunci possono apparire se l'uso supera significativamente il limite — riceverai una notifica via email prima che ciò accada
 
 ## Business — $6.25/mese
 
 Tutto in Starter, più:
 
-- Fino a 4 menu Navi+
-- Fino a 500.000 visualizzazioni Navi+/mese
+- Fino a 4 menu Navi+ attivi nel tuo negozio
+- Visualizzazioni Navi+ illimitate
 - Supporto completo multi-lingua
 - Caricamento foto standard — JPG, PNG, GIF dinamico
 - Statistiche e analisi dei dati
@@ -97,7 +96,6 @@ Tutto in Starter, più:
 - Configurazione avanzata: Feedback tattile, Icone di navigazione, Stile e velocità di animazione, Classi riutilizzabili, Attributi
 - Buon CDN — prestazioni eccellenti per Nord America, Europa e Asia
 - Supporto 24/7
-- Gli annunci possono apparire se l'uso supera significativamente il limite — riceverai una notifica via email prima che ciò accada
 
 ## Elite — $15/mese
 
@@ -130,15 +128,20 @@ Care viene quotato per progetto — raccontaci cosa hai bisogno e ti torneremo c
 
 [Scopri di più su Care →](https://naviplus.io/it/pricing/plan-care/)
 
+## Ci sono limiti alle visualizzazioni?
 
-## Cosa succede quando superi un limite?
+**No.** Le visualizzazioni del menu sono illimitate in ogni piano, incluso il piano Starter gratuito. Nessun tetto di visualizzazioni, nessuna pubblicità.
 
-**Navi+ non disabiliterà mai o rimuoverà i tuoi menu.** Sappiamo che la tua navigazione è fondamentale per i tuoi visitatori — non interromperemo un sito attivo.
+## Cosa succede quando raggiungo il limite di menu?
 
-Ecco cosa succede realmente:
+L'unico limite del piano è quanti menu sono **attivi nel negozio contemporaneamente**: 1 con Starter, 4 con Business, illimitati con Elite e Care. Puoi creare tutti i menu che vuoi e tenerli come bozze.
 
-1. **Notifica via email** — ti inviamo un avviso prima di intraprendere qualsiasi azione.
-2. **Gli annunci possono apparire** — se rimani oltre il limite senza aggiornare, piccoli "Powered by Navi+" annunci possono apparire nei tuoi menu. Non influenzano l'interazione ma sono abbastanza visibili per gli utenti.
-3. **Nessuna funzionalità nascosta** — i tuoi menu continuano a funzionare esattamente come configurati.
+Se attivi un menu in più rispetto a quanto consente il tuo piano:
 
-Questo si applica a: Starter che supera 50.000 visualizzazioni · Business che supera 500.000 visualizzazioni/mese · Downgrade mentre si hanno più menu di quanti il tuo piano consenta.
+1. **Le modifiche vengono salvate** — non si perde nulla.
+2. **Quel menu resta disattivato** — un messaggio ti permette di vedere i piani o decidere più tardi.
+3. **I menu già attivi continuano a funzionare** — Navi+ non disattiva né rimuove mai un menu attivo.
+
+Per mostrarlo, disattiva un altro menu o passa a un piano superiore.
+
+**Usavi già Navi+ prima del 1° dicembre 2026?** Per il tuo negozio non cambia nulla: i tuoi menu funzionano esattamente come oggi.

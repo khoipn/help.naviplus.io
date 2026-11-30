@@ -16,8 +16,8 @@ Tất cả các gói đều bao gồm mọi loại menu — Bottom Tab Bar, Mega
 <div style="font-size:1.75rem;font-weight:700;line-height:1;margin-bottom:0.25rem">$0</div>
 <div style="font-size:0.8rem;color:var(--color-muted);margin-bottom:1rem">miễn phí mãi mãi</div>
 <div style="display:flex;flex-direction:column;gap:0.45rem;font-size:0.875rem">
-<div>1 menu</div>
-<div>50,000 lượt xem</div>
+<div>1 menu hiện trên cửa hàng</div>
+<div>Không giới hạn lượt xem</div>
 <div>Hỗ trợ qua email</div>
 <div>SLA 99.00%</div>
 </div>
@@ -28,8 +28,8 @@ Tất cả các gói đều bao gồm mọi loại menu — Bottom Tab Bar, Mega
 <div style="font-size:1.75rem;font-weight:700;line-height:1;margin-bottom:0.25rem">$6.25</div>
 <div style="font-size:0.8rem;color:var(--color-muted);margin-bottom:1rem">/ tháng &nbsp;·&nbsp; $62.5/năm</div>
 <div style="display:flex;flex-direction:column;gap:0.45rem;font-size:0.875rem">
-<div>Tối đa 4 menu</div>
-<div>500,000 lượt xem/tháng</div>
+<div>Tối đa 4 menu hiện trên cửa hàng</div>
+<div>Không giới hạn lượt xem</div>
 <div>Hỗ trợ đa ngôn ngữ</div>
 <div>Basic SEO — các liên kết menu mà Google có thể đọc và lập chỉ mục</div>
 <div>Tải lên hình ảnh</div>
@@ -74,21 +74,20 @@ Tất cả các gói đều bao gồm mọi loại menu — Bottom Tab Bar, Mega
 ## Starter — Miễn phí
 
 - Sử dụng trọn đời — $0/tháng, không cần thẻ tín dụng
-- 1 menu Navi+ (bất kỳ loại nào: Bottom Tab Bar, Mega Menu, Hamburger Menu, Grid, Floating Button)
-- Tối đa 50,000 lượt xem Navi+
+- 1 menu Navi+ hiện trên cửa hàng (bất kỳ loại nào: Bottom Tab Bar, Mega Menu, Hamburger Menu, Grid, Floating Button) — tạo bao nhiêu bản nháp cũng được
+- Không giới hạn lượt xem Navi+ — không bao giờ có quảng cáo
 - Phân tích dữ liệu có sẵn trong 30 ngày
 - SLA hạ tầng 99.00%
 - Hỗ trợ qua email
 - Không có tùy chọn tải lên hình ảnh — sử dụng biểu tượng thay thế
 - Cấu hình nâng cao bị giới hạn (Phản hồi chạm, Biểu tượng điều hướng, Hoạt ảnh, Lớp tái sử dụng, Thuộc tính)
-- Quảng cáo có thể xuất hiện nếu sử dụng vượt quá giới hạn — bạn sẽ nhận được thông báo qua email trước khi điều này xảy ra
 
 ## Business — $6.25/tháng
 
 Mọi thứ trong Starter, cộng với:
 
-- Tối đa 4 menu Navi+
-- Tối đa 500,000 lượt xem Navi+/tháng
+- Tối đa 4 menu Navi+ hiện trên cửa hàng
+- Không giới hạn lượt xem Navi+
 - Hỗ trợ đa ngôn ngữ đầy đủ
 - Tải lên hình ảnh tiêu chuẩn — JPG, PNG, GIF động
 - Thống kê và phân tích dữ liệu
@@ -97,7 +96,6 @@ Mọi thứ trong Starter, cộng với:
 - Cấu hình nâng cao: Phản hồi chạm, Biểu tượng điều hướng, Kiểu & tốc độ hoạt ảnh, Lớp tái sử dụng, Thuộc tính
 - CDN tốt — hiệu suất xuất sắc cho Bắc Mỹ, Châu Âu và Châu Á
 - Hỗ trợ 24/7
-- Quảng cáo có thể xuất hiện nếu sử dụng vượt quá giới hạn — bạn sẽ nhận được thông báo qua email trước khi điều này xảy ra
 
 ## Elite — $15/tháng
 
@@ -130,15 +128,20 @@ Care được báo giá theo dự án — hãy cho chúng tôi biết bạn cầ
 
 [Tìm hiểu thêm về Care →](https://naviplus.io/vi/pricing/plan-care/)
 
+## Có giới hạn lượt xem không?
 
-## Điều gì xảy ra khi bạn vượt quá giới hạn?
+**Không.** Mọi gói, kể cả gói Starter miễn phí, đều không giới hạn lượt xem menu. Không có trần lượt xem, không có quảng cáo.
 
-**Navi+ sẽ không bao giờ vô hiệu hóa hoặc xóa menu của bạn.** Chúng tôi biết điều hướng của bạn rất quan trọng đối với khách truy cập của bạn — chúng tôi sẽ không làm hỏng một trang web đang hoạt động.
+## Điều gì xảy ra khi tôi chạm giới hạn số menu?
 
-Dưới đây là những gì thực sự xảy ra:
+Giới hạn duy nhất của gói là số menu **hiện trên cửa hàng cùng lúc**: 1 với Starter, 4 với Business, không giới hạn với Elite và Care. Bạn tạo bao nhiêu menu cũng được và giữ chúng ở dạng bản nháp.
 
-1. **Thông báo qua email** — chúng tôi sẽ gửi cho bạn một thông báo trước khi thực hiện bất kỳ hành động nào.
-2. **Quảng cáo có thể xuất hiện** — nếu bạn ở trên giới hạn mà không nâng cấp, quảng cáo nhỏ "Powered by Navi+" có thể xuất hiện trong các menu của bạn. Chúng không ảnh hưởng đến tương tác nhưng đủ rõ ràng để người dùng nhận thấy.
-3. **Không có tính năng ẩn** — các menu của bạn vẫn hoạt động chính xác như đã cấu hình.
+Nếu bạn bật thêm một menu vượt mức gói cho phép:
 
-Điều này áp dụng cho: Starter vượt quá 50,000 lượt xem · Business vượt quá 500,000 lượt xem/tháng · Hạ cấp trong khi có nhiều menu hơn mức cho phép của gói của bạn.
+1. **Thay đổi của bạn được lưu** — không mất gì.
+2. **Menu đó vẫn tắt** — bạn sẽ thấy thông báo để chọn xem các gói hoặc để sau.
+3. **Các menu đang hiện vẫn chạy bình thường** — Navi+ không bao giờ tắt hay xoá một menu đang hiện.
+
+Muốn hiện menu đó, hãy tắt một menu khác hoặc nâng cấp gói.
+
+**Đã dùng Navi+ từ trước ngày 1/12/2026?** Cửa hàng của bạn không thay đổi gì — các menu vẫn chạy y như hôm nay.

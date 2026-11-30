@@ -15,8 +15,8 @@ All plans include every menu type — Bottom Tab Bar, Mega Menu, Hamburger Menu,
 <div style="font-size:1.75rem;font-weight:700;line-height:1;margin-bottom:0.25rem">$0</div>
 <div style="font-size:0.8rem;color:var(--color-muted);margin-bottom:1rem">free forever</div>
 <div style="display:flex;flex-direction:column;gap:0.45rem;font-size:0.875rem">
-<div>1 menu</div>
-<div>50,000 views</div>
+<div>1 menu live on your store</div>
+<div>Unlimited views</div>
 <div>Email support</div>
 <div>SLA 99.00%</div>
 </div>
@@ -27,8 +27,8 @@ All plans include every menu type — Bottom Tab Bar, Mega Menu, Hamburger Menu,
 <div style="font-size:1.75rem;font-weight:700;line-height:1;margin-bottom:0.25rem">$6.25</div>
 <div style="font-size:0.8rem;color:var(--color-muted);margin-bottom:1rem">/ month &nbsp;·&nbsp; $62.5/yr</div>
 <div style="display:flex;flex-direction:column;gap:0.45rem;font-size:0.875rem">
-<div>Up to 4 menus</div>
-<div>500,000 views/month</div>
+<div>Up to 4 menus live</div>
+<div>Unlimited views</div>
 <div>Multi-language</div>
 <div>Image upload</div>
 <div>24/7 support</div>
@@ -72,21 +72,20 @@ All plans include every menu type — Bottom Tab Bar, Mega Menu, Hamburger Menu,
 ## Starter — Free
 
 - Lifetime usage — $0/month, no credit card needed
-- 1 Navi+ menu (any type: Bottom Tab Bar, Mega Menu, Hamburger Menu, Grid, Floating Button)
-- Up to 50,000 Navi+ views
+- 1 Navi+ menu live on your store (any type: Bottom Tab Bar, Mega Menu, Hamburger Menu, Grid, Floating Button) — build as many drafts as you like
+- Unlimited Navi+ views — no ads, ever
 - Data analytics available for 30 days
 - Infrastructure SLA 99.00%
 - Email support
 - Image upload not available — use icons instead
 - Advanced configuration limited (Touch feedback, Navigation icons, Animation, Reusable Classes, Attributes)
-- Ads may appear if usage significantly exceeds the limit — you'll receive an email notification before this happens
 
 ## Business — $6.25/month
 
 Everything in Starter, plus:
 
-- Up to 4 Navi+ menus
-- Up to 500,000 Navi+ views/month
+- Up to 4 Navi+ menus live on your store
+- Unlimited Navi+ views
 - Multi-language full support
 - Basic SEO — menu links Google can read and index
 - Standard photo upload — JPG, PNG, dynamic GIF
@@ -96,7 +95,6 @@ Everything in Starter, plus:
 - Advanced configuration: Touch feedback, Navigation icons, Animation style & speed, Reusable Classes, Attributes
 - Good CDN — excellent performance for North America, Europe and Asia
 - 24/7 support
-- Ads may appear if usage significantly exceeds the limit — you'll receive an email notification before this happens
 
 ## Elite — $15/month
 
@@ -129,14 +127,20 @@ Care is quoted per project — tell us what you need and we'll come back with a 
 
 ---
 
-## What happens when you exceed a limit?
+## Are there any limits on views?
 
-**Navi+ will never disable or remove your menus.** We know your navigation is critical to your visitors — we won't break a live site.
+**No.** Menu views are unlimited on every plan, including the free Starter plan. There are no view caps and no ads.
 
-Here's what actually happens:
+## What happens when I reach my menu limit?
 
-1. **Email notification** — we send you a heads-up before taking any action.
-2. **Ads may appear** — if you stay over the limit without upgrading, small "Powered by Navi+" ads may appear in your menus. They don't affect interaction but are visible enough for users to notice.
-3. **No hidden features** — your menus keep working exactly as configured.
+The only plan limit is how many menus are **live on your store at the same time**: 1 on Starter, 4 on Business, unlimited on Elite and Care. You can create as many menus as you like and keep them as drafts.
 
-This applies to: Starter exceeding 50,000 views · Business exceeding 500,000 views/month · Downgrading while having more menus than your plan allows.
+If you turn on one more menu than your plan allows:
+
+1. **Your changes are saved** — nothing is lost.
+2. **That menu stays off** — you'll see a message letting you choose to see the plans or decide later.
+3. **Menus that are already live keep working** — Navi+ never disables or removes a live menu.
+
+To show it, turn another menu off or upgrade your plan.
+
+**Already using Navi+ before December 1, 2026?** Nothing changes for your store — your menus keep working exactly as they do today.

@@ -16,8 +16,8 @@ All plans include every menu type — Bottom Tab Bar, Desktop Mega Menu, Hamburg
 <div style="font-size:1.75rem;font-weight:700;line-height:1;margin-bottom:0.25rem">$0</div>
 <div style="font-size:0.8rem;color:var(--color-muted);margin-bottom:1rem">free forever</div>
 <div style="display:flex;flex-direction:column;gap:0.45rem;font-size:0.875rem">
-<div>1 menu</div>
-<div>50,000 views</div>
+<div>1 menu en ligne sur votre boutique</div>
+<div>Vues illimitées</div>
 <div>Email support</div>
 <div>SLA 99.00%</div>
 </div>
@@ -28,8 +28,8 @@ All plans include every menu type — Bottom Tab Bar, Desktop Mega Menu, Hamburg
 <div style="font-size:1.75rem;font-weight:700;line-height:1;margin-bottom:0.25rem">$6.25</div>
 <div style="font-size:0.8rem;color:var(--color-muted);margin-bottom:1rem">/ month &nbsp;·&nbsp; $62.5/yr</div>
 <div style="display:flex;flex-direction:column;gap:0.45rem;font-size:0.875rem">
-<div>Up to 4 menus</div>
-<div>500,000 views/month</div>
+<div>Jusqu'à 4 menus en ligne</div>
+<div>Vues illimitées</div>
 <div>Multi-language</div>
 <div>Basic SEO — menu links that Google can read and index</div>
 <div>Image upload</div>
@@ -74,21 +74,20 @@ All plans include every menu type — Bottom Tab Bar, Desktop Mega Menu, Hamburg
 ## Starter — Free
 
 - Lifetime usage — $0/month, no credit card needed
-- 1 Navi+ menu (any type: Bottom Tab Bar, Desktop Mega Menu, Hamburger Menu, Category Grid, Floating Button…)
-- Up to 50,000 Navi+ views
+- 1 menu Navi+ en ligne sur votre boutique (tout type : Bottom Tab Bar, Mega Menu, Hamburger Menu, Grid, Floating Button) — autant de brouillons que vous voulez
+- Vues Navi+ illimitées — jamais de publicité
 - Data analytics available for 30 days
 - Infrastructure SLA 99.00%
 - Email support
 - Image upload not available — use icons instead
 - Advanced configuration limited (Touch feedback, Navigation icons, Animation, Reusable Classes, Attributes)
-- Ads may appear if usage significantly exceeds the limit — you'll receive an email notification before this happens
 
 ## Business — $6.25/month
 
 Everything in Starter, plus:
 
-- Up to 4 Navi+ menus
-- Up to 500,000 Navi+ views/month
+- Jusqu'à 4 menus Navi+ en ligne sur votre boutique
+- Vues Navi+ illimitées
 - Multi-language full support
 - Standard photo upload — JPG, PNG, dynamic GIF
 - Statistics and data analytics
@@ -97,7 +96,6 @@ Everything in Starter, plus:
 - Advanced configuration: Touch feedback, Navigation icons, Animation style & speed, Reusable Classes, Attributes
 - Good CDN — excellent performance for North America, Europe and Asia
 - 24/7 support
-- Ads may appear if usage significantly exceeds the limit — you'll receive an email notification before this happens
 
 ## Elite — $15/month
 
@@ -130,15 +128,20 @@ Care est devisé par projet — dites-nous ce dont vous avez besoin et nous revi
 
 [En savoir plus sur Care →](https://naviplus.io/fr/pricing/plan-care/)
 
+## Y a-t-il une limite de vues ?
 
-## What happens when you exceed a limit?
+**Non.** Les vues du menu sont illimitées dans tous les plans, y compris le plan Starter gratuit. Aucun plafond de vues, aucune publicité.
 
-**Navi+ will never disable or remove your menus.** We know your navigation is critical to your visitors — we won't break a live site.
+## Que se passe-t-il quand j'atteins ma limite de menus ?
 
-Here's what actually happens:
+La seule limite du plan est le nombre de menus **en ligne sur votre boutique en même temps** : 1 avec Starter, 4 avec Business, illimité avec Elite et Care. Vous pouvez créer autant de menus que vous voulez et les garder en brouillon.
 
-1. **Email notification** — we send you a heads-up before taking any action.
-2. **Ads may appear** — if you stay over the limit without upgrading, small "Powered by Navi+" ads may appear in your menus. They don't affect interaction but are visible enough for users to notice.
-3. **No hidden features** — your menus keep working exactly as configured.
+Si vous activez un menu de plus que ce que votre plan permet :
 
-This applies to: Starter exceeding 50,000 views · Business exceeding 500,000 views/month · Downgrading while having more menus than your plan allows.
+1. **Vos modifications sont enregistrées** — rien n'est perdu.
+2. **Ce menu reste désactivé** — un message vous propose de voir les plans ou de décider plus tard.
+3. **Les menus déjà en ligne continuent de fonctionner** — Navi+ ne désactive ni ne supprime jamais un menu en ligne.
+
+Pour l'afficher, désactivez un autre menu ou passez à un plan supérieur.
+
+**Vous utilisiez déjà Navi+ avant le 1er décembre 2026 ?** Rien ne change pour votre boutique — vos menus fonctionnent exactement comme aujourd'hui.
